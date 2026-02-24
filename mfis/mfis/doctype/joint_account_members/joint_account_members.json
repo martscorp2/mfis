@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2024-05-17 13:42:51.733919",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cltype",
+  "client",
+  "authorize_withdraw",
+  "transaction_message"
+ ],
+ "fields": [
+  {
+   "fieldname": "cltype",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Client Type",
+   "options": "Client\nGuarantors_\nAccount Agent"
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Client",
+   "options": "cltype"
+  },
+  {
+   "default": "1",
+   "fieldname": "authorize_withdraw",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Withdraw"
+  },
+  {
+   "default": "0",
+   "fieldname": "transaction_message",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Messages"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-10-13 09:22:50.663860",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Joint Account Members",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

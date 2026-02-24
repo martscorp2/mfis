@@ -1,0 +1,81 @@
+{
+ "charts": [
+  {
+   "chart_name": "Transactions2",
+   "label": "Charges"
+  }
+ ],
+ "content": "[{\"id\":\"iCGjF1Iq6F\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Charges</span>\",\"col\":12}},{\"id\":\"SAqVkx93EV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Savings Charges\",\"col\":3}},{\"id\":\"cOCAva-3s3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Charges\",\"col\":3}},{\"id\":\"Mbikzc1qtT\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"q09Evdzzxm\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}},{\"id\":\"vYQnICCNA0\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Charges\",\"col\":12}}]",
+ "creation": "2022-11-17 17:18:07.494964",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "integration",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Charges",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Settings",
+   "link_count": 2,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Charge Time Types",
+   "link_count": 0,
+   "link_to": "Charge Time Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Charge Templates",
+   "link_count": 0,
+   "link_to": "Charge",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-09-21 12:33:24.056149",
+ "modified_by": "Administrator",
+ "module": "Charges",
+ "name": "Charges",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Branch Manager"
+  }
+ ],
+ "sequence_id": 6.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Charges",
+   "link_to": "Loan Charge",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Savings Charges",
+   "link_to": "Savings Charges",
+   "type": "DocType"
+  }
+ ],
+ "title": "Charges"
+}

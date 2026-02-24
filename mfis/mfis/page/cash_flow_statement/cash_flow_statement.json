@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-06-05 10:50:23.174192",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-03-25 14:00:54.182325",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "cash-flow-statement",
+ "owner": "Administrator",
+ "page_name": "cash-flow-statement",
+ "roles": [
+  {
+   "role": "Assistant Accountant"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Deposit Vs Repayment"
+}

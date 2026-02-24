@@ -1,0 +1,28 @@
+{
+ "content": null,
+ "creation": "2025-08-27 10:44:06.328852",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-27 10:44:06.328852",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-agreement2",
+ "owner": "Administrator",
+ "page_name": "loan-agreement2",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Credit Manager"
+  },
+  {
+   "role": "Credit Officer"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

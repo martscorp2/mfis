@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 09:45:08.572198",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 09:45:08.572198",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "chart-of-accounts-re",
+ "owner": "Administrator",
+ "page_name": "chart-of-accounts-re",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Chart Of Accounts report"
+}

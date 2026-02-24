@@ -1,0 +1,527 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{DD}{MM}{YY}{#}",
+ "creation": "2024-06-21 09:34:03.081901",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "account",
+  "client_name",
+  "amended_from",
+  "transaction_type",
+  "transaction_type_name",
+  "posting_date",
+  "company",
+  "branch",
+  "parent_transaction",
+  "column_break_7",
+  "to_account",
+  "charge_type",
+  "charge",
+  "charge_name",
+  "deposited_by",
+  "is_representative",
+  "representative",
+  "reversible",
+  "reversed",
+  "amount",
+  "credit",
+  "reference",
+  "receipt",
+  "branch_name",
+  "fees_total",
+  "accounting_dimensions_section",
+  "dimension_col_break",
+  "section_break_13",
+  "description",
+  "debit",
+  "balance",
+  "status",
+  "savings_officer",
+  "is_parent",
+  "allow_charges",
+  "allow_overdraw",
+  "is_charge_paid",
+  "loan_application",
+  "loan",
+  "email",
+  "phone_number",
+  "is_opening",
+  "deposit",
+  "withdraw",
+  "apply_charge",
+  "transfer",
+  "loan_transaction",
+  "overdraft",
+  "overdraft_recovered",
+  "is_inter_branch",
+  "account_branch",
+  "is_import",
+  "is_cancelled",
+  "external_id",
+  "client_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Account",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "account.client_name",
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Client Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Saving Transaction",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "transaction_type",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Transaction Type",
+   "options": "Loan Transaction Type",
+   "permlevel": 1
+  },
+  {
+   "fetch_from": "transaction_type.type_name",
+   "fieldname": "transaction_type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Transaction Type Name",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Datetime",
+   "label": "Date",
+   "permlevel": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.transaction_type_name == \"Pay Charge\"",
+   "fieldname": "parent_transaction",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Parent Transaction",
+   "mandatory_depends_on": "eval:doc.transaction_type_name == \"Pay Charge\"",
+   "options": "Saving Transaction",
+   "read_only": 1,
+   "read_only_depends_on": "eval:doc.transaction_type_name != \"Pay Charge\""
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.transaction_type_name == \"Transfer\"",
+   "fieldname": "to_account",
+   "fieldtype": "Link",
+   "label": "To Account",
+   "mandatory_depends_on": "eval:doc.transaction_type_name == \"Transfer\"",
+   "options": "Savings Account",
+   "read_only_depends_on": "eval:doc.transaction_type_name != \"Transfer\""
+  },
+  {
+   "default": "Savings Charges",
+   "depends_on": "eval:doc.transaction_type_name == \"Apply Charge\"",
+   "fieldname": "charge_type",
+   "fieldtype": "Link",
+   "label": "Charge Type",
+   "mandatory_depends_on": "eval:doc.transaction_type_name == \"Apply Charge\"",
+   "options": "DocType",
+   "read_only_depends_on": "eval:doc.transaction_type_name != \"Apply Charge\""
+  },
+  {
+   "depends_on": "eval:doc.transaction_type_name == \"Apply Charge\"",
+   "fieldname": "charge",
+   "fieldtype": "Dynamic Link",
+   "in_preview": 1,
+   "label": "Charge ",
+   "mandatory_depends_on": "eval:doc.transaction_type_name == \"Apply Charge\"",
+   "options": "charge_type",
+   "read_only_depends_on": "eval:doc.transaction_type_name != \"Apply Charge\""
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.transaction_type_name == \"Apply Charge\"",
+   "fetch_from": "charge.charge_name",
+   "fieldname": "charge_name",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "label": "Charge Name",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.transaction_type_name == \"Deposit\"",
+   "fetch_from": "account.client_name",
+   "fetch_if_empty": 1,
+   "fieldname": "deposited_by",
+   "fieldtype": "Data",
+   "label": "Deposited By"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.transaction_type_name == 'Withdraw'",
+   "fieldname": "is_representative",
+   "fieldtype": "Check",
+   "label": "Is Representative"
+  },
+  {
+   "depends_on": "eval:doc.is_representative == 1",
+   "fieldname": "representative",
+   "fieldtype": "Data",
+   "label": "Representative"
+  },
+  {
+   "default": "1",
+   "fieldname": "reversible",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Reversible",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "reversed",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Reversed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Amount",
+   "precision": "4"
+  },
+  {
+   "fieldname": "credit",
+   "fieldtype": "Float",
+   "label": "Credit",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Reference",
+   "read_only": 1
+  },
+  {
+   "fieldname": "receipt",
+   "fieldtype": "Data",
+   "label": "Receipt"
+  },
+  {
+   "fetch_from": "branch.branch_name",
+   "fieldname": "branch_name",
+   "fieldtype": "Data",
+   "label": "Branch Name",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "fees_total",
+   "fieldtype": "Float",
+   "label": "Fees Total",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "accounting_dimensions_section",
+   "fieldtype": "Section Break",
+   "label": "Accounting Dimensions"
+  },
+  {
+   "fieldname": "dimension_col_break",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_13",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "transaction_type.description",
+   "fetch_if_empty": 1,
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "debit",
+   "fieldtype": "Float",
+   "label": "Debit",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance",
+   "fieldtype": "Float",
+   "label": "Balance",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Status",
+   "options": "Pending\nApproved\nDeclined"
+  },
+  {
+   "fieldname": "savings_officer",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Savings Officer",
+   "no_copy": 1,
+   "options": "User",
+   "read_only": 1,
+   "set_only_once": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "is_parent",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "is_parent",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "1",
+   "fieldname": "allow_charges",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Allow Charges",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "allow_overdraw",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Allow overdraw on charges",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "is_charge_paid",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is charge Paid",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.charge_type == \"Loan Charge\"",
+   "fieldname": "loan_application",
+   "fieldtype": "Link",
+   "label": "Loan Application",
+   "options": "Loan Application Plus",
+   "read_only": 1,
+   "read_only_depends_on": "eval:doc.charge_type != \"Loan Charge\""
+  },
+  {
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "label": "Loan",
+   "options": "Loan Application Plus",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.email",
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Email",
+   "options": "Email",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.phone_number",
+   "fieldname": "phone_number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Phone Number",
+   "options": "Phone",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_opening",
+   "fieldtype": "Check",
+   "label": "is_opening"
+  },
+  {
+   "fieldname": "deposit",
+   "fieldtype": "Link",
+   "label": "Deposit",
+   "options": "Deposit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "withdraw",
+   "fieldtype": "Link",
+   "label": "Withdraw",
+   "no_copy": 1,
+   "options": "Withdraw",
+   "read_only": 1
+  },
+  {
+   "fieldname": "apply_charge",
+   "fieldtype": "Link",
+   "label": "Apply Charge",
+   "options": "Apply Charge",
+   "read_only": 1
+  },
+  {
+   "fieldname": "transfer",
+   "fieldtype": "Link",
+   "label": "Transfer",
+   "options": "Transfer",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "loan_transaction",
+   "fieldtype": "Link",
+   "label": "Loan Transaction",
+   "options": "Loan Transaction",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "overdraft",
+   "fieldtype": "Float",
+   "label": "Overdraft",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "overdraft_recovered",
+   "fieldtype": "Float",
+   "label": "Overdraft Recovered",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_inter_branch",
+   "fieldtype": "Check",
+   "label": "Is Inter Branch"
+  },
+  {
+   "fieldname": "account_branch",
+   "fieldtype": "Link",
+   "label": "Account Branch",
+   "options": "Branch"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_import",
+   "fieldtype": "Check",
+   "label": "Is Import"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cancelled",
+   "fieldtype": "Check",
+   "label": "Is Cancelled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "label": "External Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "client_account",
+   "fieldtype": "Link",
+   "label": "client_account",
+   "options": "Savings Account"
+  }
+ ],
+ "in_create": 1,
+ "links": [],
+ "modified": "2024-06-21 09:38:05.629211",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Loan Transaction3",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_preview_popup": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

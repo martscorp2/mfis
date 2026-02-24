@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2023-03-16 09:17:44.496739",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "saving_account",
+  "saving_product",
+  "column_break_4",
+  "frequency_type",
+  "frequency",
+  "start_date",
+  "end_date",
+  "active",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Lockin Period Cycle",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fetch_from": "saving_product.lockin_period_frequency_type",
+   "fetch_if_empty": 1,
+   "fieldname": "frequency_type",
+   "fieldtype": "Select",
+   "label": "Frequency Type",
+   "options": "Days\nWeeks\nMonths\nYears",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "saving_product.lockin_period_frequency",
+   "fetch_if_empty": 1,
+   "fieldname": "frequency",
+   "fieldtype": "Int",
+   "label": "Frequency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date",
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fetch_from": "saving_account.saving_product",
+   "fieldname": "saving_product",
+   "fieldtype": "Link",
+   "label": "Saving Product",
+   "options": "Saving Product",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "saving_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Saving Account",
+   "options": "Savings Account",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2023-06-09 14:52:39.971551",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Lockin Period Cycle",
+ "naming_rule": "By script",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

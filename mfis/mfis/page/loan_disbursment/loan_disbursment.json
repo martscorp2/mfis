@@ -1,0 +1,37 @@
+{
+ "content": null,
+ "creation": "2024-06-12 09:28:38.588573",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-12-12 15:32:32.104904",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-disbursment",
+ "owner": "Administrator",
+ "page_name": "loan-disbursment",
+ "roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Credit Officer"
+  },
+  {
+   "role": "Supervisor"
+  },
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "Credit Manager"
+  },
+  {
+   "role": "Risk Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

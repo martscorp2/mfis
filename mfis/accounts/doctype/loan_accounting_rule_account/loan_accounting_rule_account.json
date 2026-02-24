@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2023-06-22 16:22:10.407231",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "amount_type",
+  "entry_type",
+  "detail"
+ ],
+ "fields": [
+  {
+   "fieldname": "amount_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Account",
+   "options": "cash\nloan_fund\nprincipal_outstanding\nincome_from_interest\ninterest_outstanding\nincome_from_fees\nfees_outstanding\nlosses_written_off\nincome_from_penalties\npenalties_outstanding\ninterest_written_off\nloan_account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "entry_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Entry Type",
+   "options": "debit\ncredit",
+   "reqd": 1
+  },
+  {
+   "fieldname": "detail",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Traansaction Detail",
+   "options": "amount\nprincipal_repaid_derived\ninterest_repaid_derived\ninterest_recovered\nfees_repaid_derived\npenalties_repaid_derived",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2023-11-27 14:00:41.015182",
+ "modified_by": "Administrator",
+ "module": "Accounts",
+ "name": "Loan Accounting Rule Account",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

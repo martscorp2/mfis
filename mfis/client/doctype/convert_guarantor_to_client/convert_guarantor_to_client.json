@@ -1,0 +1,467 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "allow_import": 1,
+ "autoname": "autoincrement",
+ "creation": "2025-04-04 07:59:13.915172",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "bio_section",
+  "branch",
+  "client",
+  "date_of_modification",
+  "company",
+  "external_id",
+  "title",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "full_name",
+  "gender",
+  "marital_status",
+  "status",
+  "column_break_9",
+  "mobile",
+  "home_mobile",
+  "country",
+  "email",
+  "date_of_birth",
+  "profession",
+  "type",
+  "photo",
+  "signature",
+  "signature_image",
+  "id_attachement",
+  "id_photo",
+  "active",
+  "section_break_17",
+  "next_of_kin_tab",
+  "next_of_kins",
+  "identity_tab",
+  "identifiers",
+  "files_tab",
+  "files",
+  "address_tab",
+  "residenstial_column",
+  "district",
+  "divisions",
+  "sub_county",
+  "parish",
+  "village",
+  "work_address_column",
+  "district2",
+  "divisions2",
+  "subcounty2",
+  "village2",
+  "parish2",
+  "other_tab",
+  "relative_contact",
+  "staff_id",
+  "amended_from",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "bio_section",
+   "fieldtype": "Section Break",
+   "label": "Bio Information"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "label": "Client ",
+   "options": "Client"
+  },
+  {
+   "fieldname": "date_of_modification",
+   "fieldtype": "Datetime",
+   "label": "Date Of Modification",
+   "options": "now",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "label": "External ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Link",
+   "label": "Title",
+   "options": "Salutation"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Middle Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Gender",
+   "options": "\nMale\nFemale",
+   "reqd": 1
+  },
+  {
+   "fieldname": "marital_status",
+   "fieldtype": "Select",
+   "label": "Marital Status",
+   "options": "\nSingle\nMarried",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nReview\nApproved\nRejected\nWithdrawn\nDeactivated\nActivated",
+   "permlevel": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "mobile",
+   "fieldtype": "Phone",
+   "label": "Mobile",
+   "no_copy": 1,
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "home_mobile",
+   "fieldtype": "Data",
+   "label": "Home Mobile",
+   "read_only": 1
+  },
+  {
+   "default": "Uganda",
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "reqd": 1
+  },
+  {
+   "fieldname": "profession",
+   "fieldtype": "Link",
+   "label": "Profession ",
+   "options": "Professions",
+   "reqd": 1
+  },
+  {
+   "default": "Individual",
+   "fieldname": "type",
+   "fieldtype": "Link",
+   "label": "Type",
+   "options": "Client Types",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Attach Image",
+   "label": "Signature"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "signature_image",
+   "fieldtype": "Image",
+   "label": "Signature Image",
+   "max_height": "25px",
+   "options": "signature",
+   "print_width": "25px",
+   "width": "25px"
+  },
+  {
+   "fieldname": "id_attachement",
+   "fieldtype": "Attach Image",
+   "label": "ID Attachement"
+  },
+  {
+   "fieldname": "id_photo",
+   "fieldtype": "Image",
+   "label": "ID Photo",
+   "options": "id_attachement"
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Data",
+   "label": "Active"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "next_of_kin_tab",
+   "fieldtype": "Tab Break",
+   "label": "Next of kin"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "next_of_kins",
+   "fieldtype": "Table",
+   "label": "Next of Kins",
+   "options": "Next of Kin",
+   "reqd": 1
+  },
+  {
+   "fieldname": "identity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Identity"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "identifiers",
+   "fieldtype": "Table",
+   "label": "Identifiers",
+   "options": "Client Identifiers"
+  },
+  {
+   "fieldname": "files_tab",
+   "fieldtype": "Tab Break",
+   "label": "Files"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "files",
+   "fieldtype": "Table",
+   "label": "Files",
+   "options": "Client Documents"
+  },
+  {
+   "fieldname": "address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "residenstial_column",
+   "fieldtype": "Column Break",
+   "label": "Residenstial"
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.district;",
+   "fieldname": "divisions",
+   "fieldtype": "Link",
+   "label": "Division",
+   "options": "Division II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.divisions",
+   "fieldname": "sub_county",
+   "fieldtype": "Link",
+   "label": "Sub County",
+   "options": "Sub County II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.sub_county",
+   "fieldname": "parish",
+   "fieldtype": "Link",
+   "label": "Parish",
+   "options": "Parish II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.parish",
+   "fieldname": "village",
+   "fieldtype": "Link",
+   "label": "Village",
+   "options": "Village II",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_address_column",
+   "fieldtype": "Column Break",
+   "label": "Work Address"
+  },
+  {
+   "fieldname": "district2",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.district2",
+   "fieldname": "divisions2",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Division",
+   "options": "Division II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.divisions2",
+   "fieldname": "subcounty2",
+   "fieldtype": "Link",
+   "label": "Sub County",
+   "options": "Sub County II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.parish2",
+   "fieldname": "village2",
+   "fieldtype": "Link",
+   "label": "Village",
+   "options": "Village II",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.subcounty2",
+   "fieldname": "parish2",
+   "fieldtype": "Link",
+   "label": "Parish",
+   "options": "Parish II",
+   "reqd": 1
+  },
+  {
+   "fieldname": "other_tab",
+   "fieldtype": "Tab Break",
+   "label": "Other"
+  },
+  {
+   "description": "Relative detail",
+   "fieldname": "relative_contact",
+   "fieldtype": "Data",
+   "label": "Relative Contact"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "staff_id",
+   "fieldtype": "Link",
+   "label": "Attach To",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Edit_client",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Guarator_2_client",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "force_re_route_to_default_view": 1,
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-04-04 07:59:13.915172",
+ "modified_by": "Administrator",
+ "module": "Client",
+ "name": "Convert Guarantor To Client",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

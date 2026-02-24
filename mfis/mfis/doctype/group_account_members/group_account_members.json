@@ -1,0 +1,115 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{client_name}-:{accountsn}",
+ "creation": "2024-05-20 08:58:08.196032",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "accountsn",
+  "grouppositions",
+  "cltype",
+  "client",
+  "authorize_withdraw",
+  "transaction_message",
+  "naming_series",
+  "client_name",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "cltype",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Client Type",
+   "options": "Client\nGuarantors_\nAccount Agent"
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Client",
+   "options": "cltype"
+  },
+  {
+   "default": "1",
+   "fieldname": "authorize_withdraw",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Withdraw"
+  },
+  {
+   "default": "0",
+   "fieldname": "transaction_message",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Messages"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "naming_series"
+  },
+  {
+   "fieldname": "grouppositions",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Group positions",
+   "options": "Group positions",
+   "reqd": 1
+  },
+  {
+   "fieldname": "accountsn",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Account Number",
+   "reqd": 1,
+   "unique": 1,
+   "width": "30"
+  },
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "client_name",
+   "unique": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Group Account Members",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-03-09 08:33:06.559702",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Group Account Members",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [],
+ "search_fields": "client",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "client"
+}

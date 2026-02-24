@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 09:50:20.717199",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 09:50:20.717199",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "closed-loans",
+ "owner": "Administrator",
+ "page_name": "closed-loans",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Closed Loans"
+}

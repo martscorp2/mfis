@@ -1,0 +1,65 @@
+{
+ "actions": [],
+ "autoname": "format:LGR-{###}",
+ "creation": "2024-06-09 23:15:30.651323",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cltype",
+  "client",
+  "amount",
+  "account"
+ ],
+ "fields": [
+  {
+   "fieldname": "cltype",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Client Type",
+   "options": "Client\nGuarantors_",
+   "reqd": 1
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Client",
+   "options": "cltype",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Amount",
+   "reqd": 1
+  },
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Account",
+   "options": "Savings Account"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-08-23 07:36:38.680595",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan_guarntors",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

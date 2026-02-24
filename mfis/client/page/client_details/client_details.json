@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2022-11-17 18:13:51.821909",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2022-11-17 18:14:40.552382",
+ "modified_by": "Administrator",
+ "module": "Client",
+ "name": "client-details",
+ "owner": "Administrator",
+ "page_name": "client-details",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Client Details"
+}

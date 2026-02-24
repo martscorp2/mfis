@@ -1,0 +1,107 @@
+{
+ "charts": [
+  {
+   "chart_name": "Clients Per Branch24",
+   "label": "Active Clients Per Branch"
+  }
+ ],
+ "content": "[{\"id\":\"Ikw06fDwqp\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Clients</span>\",\"col\":3}},{\"id\":\"QNDDR_qDgE\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"mTwZWsgVXM\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"All Clients\",\"col\":3}},{\"id\":\"kq_tLGhi32\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Active Clients\",\"col\":3}},{\"id\":\"m_XoQ1pyDU\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Joint Accounts\",\"col\":3}},{\"id\":\"r2yDIP80PR\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Group Accounts\",\"col\":3}},{\"id\":\"fEC_c6hxrw\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Edit Bio Data\",\"col\":3}},{\"id\":\"CM6NIoMeop\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Edit Bio Data2\",\"col\":3}},{\"id\":\"-XFwO5CxYN\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"3hh5mBOSBi\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"Fm3XRsorDv\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Active Clients Per Branch\",\"col\":12}}]",
+ "creation": "2022-11-11 16:55:24.057094",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "users",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Clients",
+ "links": [],
+ "modified": "2025-09-21 12:33:23.897630",
+ "modified_by": "Administrator",
+ "module": "Client",
+ "name": "Clients",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Sales Officer"
+  },
+  {
+   "role": "Teller"
+  },
+  {
+   "role": "Agent"
+  },
+  {
+   "role": "Supervisor"
+  },
+  {
+   "role": "Branch Supervisor"
+  },
+  {
+   "role": "Credit Officer"
+  },
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "General Manager"
+  }
+ ],
+ "sequence_id": 2.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "All Clients",
+   "link_to": "Client",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Edit Bio Data2",
+   "link_to": "Edit Client Data",
+   "stats_filter": "[[\"Edit Client Data\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Edit Bio Data",
+   "link_to": "Edit_client",
+   "stats_filter": "[[\"Edit_client\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Group Accounts",
+   "link_to": "Group Account",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Joint Accounts",
+   "link_to": "Joint Accounts",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Active Clients",
+   "link_to": "Client",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Clients"
+}

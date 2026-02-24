@@ -1,0 +1,62 @@
+import frappe
+from frappe import _
+from .operations import company_setup
+from .operations import install_fixtures as fixtures
+def get_setup_stages(args=None):
+    if frappe.db.sql("select name from tabBranch"):
+        stages = [
+            {
+                "status": _("Wrapping up"),
+                "fail_msg": _("Failed to login"),
+                "tasks": [{"fn": fin, "args": args, "fail_msg": _("Failed to login")}],
+            }
+        ]
+    else:
+        stages = [
+            {
+                "status": _("Installing presets"),
+                "fail_msg": _("Failed to install presets"),
+                "tasks": [
+                    {"fn": stage_fixtures, "args": args, "fail_msg": _("Failed to install presets")},
+                ],
+            },
+            {
+                "status": _("Setting up company"),
+                "fail_msg": _("Failed to setup company"),
+                "tasks": [
+                    {"fn": setup_company, "args": args, "fail_msg": _("Failed to setup company")},
+                ],
+            },
+            # {
+            #     "status": _("Setting up company"),
+            #     "fail_msg": _("Failed to setup company"),
+            #     "tasks": [
+            #         {"fn": setup_defaults, "args": args, "fail_msg": _("Failed to setup defaults")},
+            #     ],
+            # },
+            {
+                "status": _("Wrapping up"),
+                "fail_msg": _("Failed to login"),
+                "tasks": [{"fn": fin, "args": args, "fail_msg": _("Failed to login")}],
+            }
+        ]
+
+    return stages
+
+def stage_fixtures(args):
+    fixtures.install(args.get("country"))
+
+
+def setup_company(args):
+    fixtures.install_company(args)
+
+def setup_defaults(args):
+    fixtures.install_defaults(frappe._dict(args))
+
+def fin(args):
+    frappe.local.message_log = []
+    login_as_first_user(args)
+
+def login_as_first_user(args):
+    if args.get("email") and hasattr(frappe.local, "login_manager"):
+        frappe.local.login_manager.login_as(args.get("email"))

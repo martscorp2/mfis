@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2023-03-04 12:10:28.097963",
+ "default_view": "List",
+ "description": "Transfer Transaction Form",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "account",
+  "branch",
+  "account_branch",
+  "saving_product",
+  "charge_type",
+  "charge",
+  "charge_name",
+  "currency",
+  "column_break_4",
+  "amount",
+  "posting_date",
+  "company",
+  "amended_from",
+  "transaction"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Account",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "account.branch",
+   "fieldname": "account_branch",
+   "fieldtype": "Link",
+   "label": "Account Branch",
+   "options": "Branch"
+  },
+  {
+   "fetch_from": "account.saving_product",
+   "fieldname": "saving_product",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Saving Product",
+   "read_only": 1
+  },
+  {
+   "fieldname": "charge_type",
+   "fieldtype": "Select",
+   "label": "Charge Type",
+   "options": "Savings Charges"
+  },
+  {
+   "fieldname": "charge",
+   "fieldtype": "Link",
+   "label": "Charge",
+   "options": "Savings Charges"
+  },
+  {
+   "fetch_from": "charge.charge_name",
+   "fieldname": "charge_name",
+   "fieldtype": "Data",
+   "label": "Charge Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Datetime",
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "account_branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Apply Charge",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "transaction",
+   "fieldtype": "Data",
+   "label": "Transaction",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-03-29 13:09:42.109955",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Apply Charge",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

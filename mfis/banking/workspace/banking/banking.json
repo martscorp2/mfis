@@ -1,0 +1,60 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"hACcL1Q5tu\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Banking</span>\",\"col\":12}},{\"id\":\"m8t9l8azik\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Banking Account\",\"col\":3}},{\"id\":\"hHfp9rfow9\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"QOwDiwgSeR\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
+ "creation": "2023-04-14 13:08:44.213000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "money-coins-1",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Banking",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Settings",
+   "link_count": 1,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Banking Settings",
+   "link_count": 0,
+   "link_to": "Banking Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-09-21 12:33:24.369679",
+ "modified_by": "Administrator",
+ "module": "Banking",
+ "name": "Banking",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Branch Manager"
+  }
+ ],
+ "sequence_id": 12.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Banking Account",
+   "link_to": "Banking Account",
+   "stats_filter": "[[\"Banking Account\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Banking"
+}

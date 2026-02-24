@@ -1,0 +1,22 @@
+{
+ "creation": "2025-04-12 13:04:53.113513",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "filters_json": "{\"branch\":\"10\",\"loan\":\"991004634\",\"from_date\":\"2025-01-12\",\"to_date\":\"2025-04-12\"}",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "label": "Loan Activity",
+ "modified": "2025-04-12 13:04:53.165586",
+ "modified_by": "Administrator",
+ "module": "Client",
+ "name": "Loan Activity",
+ "owner": "Administrator",
+ "report_field": "credit",
+ "report_function": "Average",
+ "report_name": "Loan Statement",
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Report"
+}

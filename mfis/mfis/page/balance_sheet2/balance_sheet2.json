@@ -1,0 +1,30 @@
+{
+ "content": null,
+ "creation": "2024-09-14 13:35:13.018091",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "",
+ "idx": 0,
+ "modified": "2025-03-29 08:18:14.639911",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "balance-sheet2",
+ "owner": "Administrator",
+ "page_name": "balance-sheet2",
+ "roles": [
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "Assistant Accountant"
+  },
+  {
+   "role": "General Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Trial Balance"
+}

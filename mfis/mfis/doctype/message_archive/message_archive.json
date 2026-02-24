@@ -1,0 +1,219 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-09-21 12:28:20.346143",
+ "default_view": "Report",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "mobile",
+  "type",
+  "status",
+  "created_by",
+  "template",
+  "loan",
+  "column_break_msoau",
+  "scheduled_at",
+  "send_after_seconds",
+  "recipient_count",
+  "maximum_retry_attempts",
+  "account",
+  "date",
+  "section_break_jrsij",
+  "message_body",
+  "column_break_ytl4k",
+  "message_response",
+  "default_queue_enabled",
+  "sent_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Title",
+   "read_only": 1
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "message_body",
+   "fieldtype": "Text",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Content / Body",
+   "read_only": 1
+  },
+  {
+   "fieldname": "scheduled_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Scheduled Send Date & Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "send_after_seconds",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Send Delay (Seconds)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "recipient_count",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Number of Send Attempts",
+   "read_only": 1
+  },
+  {
+   "fieldname": "maximum_retry_attempts",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Maximum Retry Attempts",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "created_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Created By",
+   "read_only": 1
+  },
+  {
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nSent\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "template",
+   "fieldtype": "Data",
+   "label": "Template",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Account",
+   "options": "Savings Account",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Loan ",
+   "options": "Loan Application Plus",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Mobile",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_msoau",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jrsij",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ytl4k",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "message_response",
+   "fieldtype": "Text",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Message Response",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "default_queue_enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "To Be Sent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sent_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Sent At"
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-23 12:14:40.731391",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Message Archive",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "title"
+}

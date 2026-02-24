@@ -1,0 +1,360 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:LTX{MM}{DD}{YY}{#####}",
+ "creation": "2024-06-21 10:12:34.117698",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "branch",
+  "loan",
+  "transaction_type",
+  "created_by",
+  "company",
+  "amount",
+  "payment_method",
+  "column_break_7",
+  "credit",
+  "debit",
+  "principal_repaid_derived",
+  "principal_recovered",
+  "interest_repaid_derived",
+  "interest_recovered",
+  "fees_repaid_derived",
+  "fees_recovered",
+  "penalties_repaid_derived",
+  "penalties_recovered",
+  "reversed",
+  "reversible",
+  "created_on",
+  "status",
+  "reference",
+  "section_break_17",
+  "description",
+  "client_account",
+  "loan_penalty2",
+  "external_id",
+  "is_import",
+  "is_recovery",
+  "flagged",
+  "loanp",
+  "amended_from",
+  "ispaypen",
+  "ispaypen2",
+  "penaltyamount"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "transaction_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Transaction Type",
+   "options": "Loan Transaction Type"
+  },
+  {
+   "fieldname": "created_by",
+   "fieldtype": "Link",
+   "label": "Created By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "default": "0",
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Amount",
+   "precision": "4",
+   "reqd": 1
+  },
+  {
+   "default": "Cash",
+   "fieldname": "payment_method",
+   "fieldtype": "Select",
+   "label": "Payment Method",
+   "options": "Cash\nSavings Account\nMobile Money",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "credit",
+   "fieldtype": "Float",
+   "label": "Credit",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "debit",
+   "fieldtype": "Float",
+   "label": "Debit",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "principal_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Principal derived",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "principal_recovered",
+   "fieldtype": "Float",
+   "label": "Principal Recovered(Arrear)",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "interest_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Interest derived",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "interest_recovered",
+   "fieldtype": "Float",
+   "label": "Interest Recovered(Arrear)",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "fees_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Fees derived",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "fees_recovered",
+   "fieldtype": "Float",
+   "label": "Fees Recovered(Arrears)",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "penalties_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Penaltie derived",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "penalties_recovered",
+   "fieldtype": "Float",
+   "label": "Penalties Recovered(Arrears)",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "reversed",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Reversed",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "reversible",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Reversible",
+   "read_only": 1
+  },
+  {
+   "fieldname": "created_on",
+   "fieldtype": "Data",
+   "label": "Created on",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nApproved\nDeclined",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference",
+   "fieldtype": "Data",
+   "label": "Reference"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fetch_from": "loan.client_account",
+   "fieldname": "client_account",
+   "fieldtype": "Link",
+   "label": "Client Account",
+   "options": "Savings Account"
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "label": "external_id",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_import",
+   "fieldtype": "Check",
+   "label": "is_import"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "is_recovery",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "is_recovery",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "flagged",
+   "fieldtype": "Check",
+   "label": "flagged"
+  },
+  {
+   "fieldname": "loan_penalty2",
+   "fieldtype": "Link",
+   "label": "Loan Penalty",
+   "options": "Loan Penalty II"
+  },
+  {
+   "fieldname": "loanp",
+   "fieldtype": "Link",
+   "label": "loanp",
+   "options": "Loan Application Plus"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Loan Transaction2",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Loan",
+   "options": "Loan Application Plus"
+  },
+  {
+   "default": "0",
+   "fieldname": "ispaypen",
+   "fieldtype": "Float",
+   "label": "ispaypen"
+  },
+  {
+   "default": "0",
+   "fieldname": "ispaypen2",
+   "fieldtype": "Float",
+   "label": "ispaypen2"
+  },
+  {
+   "default": "0",
+   "fieldname": "penaltyamount",
+   "fieldtype": "Float",
+   "label": "penaltyamount"
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-05-20 15:09:09.437142",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Loan Transaction2",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1
+}

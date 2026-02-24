@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2024-09-04 11:40:26.369518",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-09-04 11:40:26.369518",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "income-statement-1",
+ "owner": "Administrator",
+ "page_name": "income-statement-1",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Income Statement"
+}

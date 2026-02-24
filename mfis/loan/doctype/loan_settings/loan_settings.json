@@ -1,0 +1,84 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2023-02-08 17:50:15.243490",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "minimum_required_guarantors",
+  "allow_prepayments",
+  "waive_fees_at_closure",
+  "min_interest_days"
+ ],
+ "fields": [
+  {
+   "default": "2",
+   "fieldname": "minimum_required_guarantors",
+   "fieldtype": "Int",
+   "label": "Minimum Required Guarantors"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_prepayments",
+   "fieldtype": "Check",
+   "label": "Allow Prepayments"
+  },
+  {
+   "default": "0",
+   "fieldname": "waive_fees_at_closure",
+   "fieldtype": "Check",
+   "label": "Waive Fees At Closure"
+  },
+  {
+   "default": "30",
+   "fieldname": "min_interest_days",
+   "fieldtype": "Int",
+   "label": "Minumum Recoverable Interest(days)"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2023-08-12 10:32:50.311360",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Loan Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Branch Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Credit Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

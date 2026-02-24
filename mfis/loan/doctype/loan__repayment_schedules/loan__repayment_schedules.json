@@ -1,0 +1,263 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "autoincrement",
+ "creation": "2022-12-19 14:49:47.180574",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "loan",
+  "paid_by_date",
+  "from_date",
+  "due_date",
+  "principal",
+  "principal_repaid_derived",
+  "principal_written_off_derived",
+  "interest",
+  "interest_due",
+  "interest_repaid_derived",
+  "interest_written_off_derived",
+  "paid_amount",
+  "column_break_12",
+  "interest_waived_derived",
+  "fees",
+  "fees_repaid_derived",
+  "fees_written_off_derived",
+  "fees_waived_derived",
+  "penalties",
+  "penalties_repaid_derived",
+  "penalties_written_off_derived",
+  "penalties_waived_derived",
+  "total_due",
+  "balance",
+  "branch",
+  "is_arrear"
+ ],
+ "fields": [
+  {
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Loan",
+   "options": "Loan Application Plus",
+   "reqd": 1
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "From date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Due date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "principal",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Principal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "interest",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Interest",
+   "reqd": 1
+  },
+  {
+   "fieldname": "interest_due",
+   "fieldtype": "Float",
+   "label": "Interest Due",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "fees",
+   "fieldtype": "Float",
+   "label": "Fees",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "penalties",
+   "fieldtype": "Float",
+   "label": "Penalties",
+   "precision": "4"
+  },
+  {
+   "fieldname": "total_due",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Total due"
+  },
+  {
+   "fieldname": "balance",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Balance"
+  },
+  {
+   "default": "0",
+   "fieldname": "principal_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Principal Repaid Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "principal_written_off_derived",
+   "fieldtype": "Float",
+   "label": "Principal Written off Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Interest Repaid Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_written_off_derived",
+   "fieldtype": "Float",
+   "label": "Interest Written off Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_waived_derived",
+   "fieldtype": "Float",
+   "label": "Interest Waived Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "fees_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Fees Repaid Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "fees_written_off_derived",
+   "fieldtype": "Float",
+   "label": "Fees Written off Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "fees_waived_derived",
+   "fieldtype": "Float",
+   "label": "Fees Waived Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "penalties_repaid_derived",
+   "fieldtype": "Float",
+   "label": "Penalties Repaid Derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fieldname": "penalties_written_off_derived",
+   "fieldtype": "Float",
+   "label": "Penalties Written off Derived",
+   "precision": "4"
+  },
+  {
+   "fieldname": "paid_by_date",
+   "fieldtype": "Date",
+   "label": "Paid By Date"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "penalties_waived_derived",
+   "fieldtype": "Float",
+   "label": "Penalties WaivedDerived",
+   "precision": "4"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_arrear",
+   "fieldtype": "Check",
+   "label": "Is Arrear",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Int",
+   "label": "Paid amount"
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-06-28 14:44:25.356742",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Loan  Repayment Schedules",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "search_fields": "due_date",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "due_date",
+ "track_changes": 1
+}

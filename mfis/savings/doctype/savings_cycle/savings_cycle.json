@@ -1,0 +1,242 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:SCL-{###}",
+ "creation": "2024-07-27 07:12:13.314157",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "savings_account",
+  "account_holder_name",
+  "start_triggered_by",
+  "balance_on_start",
+  "balance_on_close",
+  "interest_rate",
+  "column_break_sypae",
+  "status",
+  "start_date",
+  "stop_date",
+  "total_interest_collected",
+  "total_annual_savings",
+  "end_triggered_by",
+  "monthly_balances_column",
+  "january",
+  "february",
+  "march",
+  "april",
+  "may",
+  "june",
+  "column_break_ergrc",
+  "july",
+  "august",
+  "september",
+  "october",
+  "november",
+  "december",
+  "closure_summary_tab",
+  "summary"
+ ],
+ "fields": [
+  {
+   "fieldname": "savings_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Savings Account",
+   "options": "Savings Account"
+  },
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Clients Name"
+  },
+  {
+   "fieldname": "start_triggered_by",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Start Triggered by",
+   "options": "First Deposit\nWithdraw\nNew Cycle",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "balance_on_start",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Balance On Start"
+  },
+  {
+   "default": "0",
+   "fieldname": "balance_on_close",
+   "fieldtype": "Float",
+   "in_preview": 1,
+   "label": "Balance on close"
+  },
+  {
+   "fieldname": "interest_rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Interest rate"
+  },
+  {
+   "fieldname": "column_break_sypae",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Status",
+   "options": "Running\nclosed"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Start date"
+  },
+  {
+   "fieldname": "stop_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Stop date"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_interest_collected",
+   "fieldtype": "Float",
+   "label": "Total interest collected"
+  },
+  {
+   "fieldname": "end_triggered_by",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "End Triggered By",
+   "options": "\nWithdraw\nClosing Cycle"
+  },
+  {
+   "fieldname": "monthly_balances_column",
+   "fieldtype": "Tab Break",
+   "label": "Monthly Balances"
+  },
+  {
+   "fieldname": "january",
+   "fieldtype": "Data",
+   "label": "January"
+  },
+  {
+   "fieldname": "february",
+   "fieldtype": "Data",
+   "label": "February"
+  },
+  {
+   "fieldname": "march",
+   "fieldtype": "Data",
+   "label": "March"
+  },
+  {
+   "fieldname": "april",
+   "fieldtype": "Data",
+   "label": "April"
+  },
+  {
+   "fieldname": "may",
+   "fieldtype": "Data",
+   "label": "May"
+  },
+  {
+   "fieldname": "june",
+   "fieldtype": "Data",
+   "label": "June"
+  },
+  {
+   "fieldname": "july",
+   "fieldtype": "Data",
+   "label": "July"
+  },
+  {
+   "fieldname": "august",
+   "fieldtype": "Data",
+   "label": "August"
+  },
+  {
+   "fieldname": "september",
+   "fieldtype": "Data",
+   "label": "September"
+  },
+  {
+   "fieldname": "october",
+   "fieldtype": "Data",
+   "label": "October"
+  },
+  {
+   "fieldname": "november",
+   "fieldtype": "Data",
+   "label": "November"
+  },
+  {
+   "fieldname": "december",
+   "fieldtype": "Data",
+   "label": "December"
+  },
+  {
+   "fieldname": "column_break_ergrc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_annual_savings",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Total Annual Savings"
+  },
+  {
+   "fieldname": "closure_summary_tab",
+   "fieldtype": "Tab Break",
+   "label": "Closure Summary"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Text",
+   "label": "Summary"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Savings Cycle Repayments",
+   "link_fieldname": "savings_account"
+  }
+ ],
+ "modified": "2024-08-23 18:42:47.993176",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Savings Cycle",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

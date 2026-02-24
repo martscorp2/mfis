@@ -1,0 +1,461 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:product_name",
+ "creation": "2022-11-29 14:49:21.916270",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "branch",
+  "company",
+  "product_name",
+  "default_principal",
+  "default_loan_term",
+  "fund",
+  "column_break_4",
+  "short_name",
+  "minimum_principal",
+  "minimum_loan_term",
+  "repayment_frequency",
+  "column_break_12",
+  "description",
+  "maximum_principal",
+  "maximum_loan_term",
+  "repayment_frequency_type",
+  "section_break_15",
+  "default_interest_rate",
+  "default_collection_fees",
+  "column_break_17",
+  "minimum_interest_rate",
+  "minimum_collection_fees",
+  "column_break_19",
+  "maximum_interest_rate",
+  "maximum_collection_fee",
+  "column_break_21",
+  "interest_per",
+  "section_break_23",
+  "grace_on_principal_payment",
+  "interest_methodology",
+  "column_break_26",
+  "grace_on_interest_payment",
+  "amortization_method",
+  "column_break_29",
+  "grace_on_interest_charged",
+  "loan_transaction_processing_strategy",
+  "strategy_name",
+  "active",
+  "auto_disburse",
+  "is_cash_loan",
+  "security_deposit_config_tab",
+  "security_deposit_",
+  "security_deposit_chart",
+  "accounts_tab",
+  "opening_fees_account",
+  "crb",
+  "cash_collateral_account",
+  "principle_outstanding_account",
+  "external_number",
+  "code",
+  "loan_interest_account",
+  "loan_penalty_account",
+  "column_break_qnqju",
+  "provision_for_bad_debts_account",
+  "interest_receivables_account",
+  "loan_account",
+  "emergency_fees",
+  "charges_tab",
+  "product_charges",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "product_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "short_name",
+   "fieldtype": "Data",
+   "label": "Short Name"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "fieldname": "fund",
+   "fieldtype": "Link",
+   "label": "Fund",
+   "options": "Loan Fund",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_principal",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Default Principal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "minimum_principal",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Minimum Principal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "maximum_principal",
+   "fieldtype": "Float",
+   "label": "Maximum Principal",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_loan_term",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Default Loan Term",
+   "reqd": 1
+  },
+  {
+   "fieldname": "minimum_loan_term",
+   "fieldtype": "Int",
+   "label": "Minimum Loan Term",
+   "reqd": 1
+  },
+  {
+   "fieldname": "maximum_loan_term",
+   "fieldtype": "Int",
+   "label": "Maximum Loan Term ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "repayment_frequency",
+   "fieldtype": "Data",
+   "label": "Repayment Frequency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "repayment_frequency_type",
+   "fieldtype": "Select",
+   "label": "Repayment Frequency Type",
+   "options": "Days\nWeeks\nMonths",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_interest_rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Default Interest Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "minimum_interest_rate",
+   "fieldtype": "Float",
+   "label": "Minimum Interest Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "maximum_interest_rate",
+   "fieldtype": "Float",
+   "label": "Maximum Interest Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "interest_per",
+   "fieldtype": "Select",
+   "label": "Interest Per",
+   "options": "Month\nYear",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "grace_on_principal_payment",
+   "fieldtype": "Int",
+   "label": "Grace On Principal Payment",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "grace_on_interest_payment",
+   "fieldtype": "Int",
+   "label": "Grace On Interest Payment",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "grace_on_interest_charged",
+   "fieldtype": "Int",
+   "label": "Grace On Interest Charged",
+   "reqd": 1
+  },
+  {
+   "fieldname": "interest_methodology",
+   "fieldtype": "Select",
+   "label": "Interest Methodology",
+   "options": "Flat\nDeclining Balance",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amortization_method",
+   "fieldtype": "Select",
+   "label": "Amortization Method",
+   "options": "Equal Installments\nEqual Principal Payements",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loan_transaction_processing_strategy",
+   "fieldtype": "Link",
+   "label": "Loan Transaction Processing Strategy",
+   "options": "Loan Transaction Processing Strategy",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_disburse",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Is Staff/Salary Loan"
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_15",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_23",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_26",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_29",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "loan_transaction_processing_strategy.strategy_name",
+   "fieldname": "strategy_name",
+   "fieldtype": "Data",
+   "label": "Strategy Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "accounts_tab",
+   "fieldtype": "Tab Break",
+   "label": "Accounts"
+  },
+  {
+   "fieldname": "charges_tab",
+   "fieldtype": "Tab Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "product_charges",
+   "fieldtype": "Table",
+   "label": "Charges",
+   "options": "Loan Product Charge"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "external_number",
+   "fieldtype": "Data",
+   "label": "External Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "label": "Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "security_deposit_config_tab",
+   "fieldtype": "Tab Break",
+   "label": "Security Deposit Configuration"
+  },
+  {
+   "fieldname": "security_deposit_chart",
+   "fieldtype": "Table",
+   "label": "Security Deposit Chart",
+   "options": "Security_deposit"
+  },
+  {
+   "fieldname": "opening_fees_account",
+   "fieldtype": "Link",
+   "label": "Application Fees Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cash_collateral_account",
+   "fieldtype": "Link",
+   "label": "Cash Collateral Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "principle_outstanding_account",
+   "fieldtype": "Link",
+   "label": "Principle outstanding Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "loan_interest_account",
+   "fieldtype": "Link",
+   "label": "Loan Interest Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "loan_penalty_account",
+   "fieldtype": "Link",
+   "label": "Loan Penalty Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "provision_for_bad_debts_account",
+   "fieldtype": "Link",
+   "label": "Provision for Bad Debts Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "interest_receivables_account",
+   "fieldtype": "Link",
+   "label": "Interest receivables Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "loan_account",
+   "fieldtype": "Link",
+   "label": "Loan account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "column_break_qnqju",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Loan Product",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "security_deposit_",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Security Deposit %"
+  },
+  {
+   "fieldname": "crb",
+   "fieldtype": "Link",
+   "label": "CRB Fees",
+   "options": "Account"
+  },
+  {
+   "fieldname": "emergency_fees",
+   "fieldtype": "Link",
+   "label": "Emergency fees",
+   "options": "Account"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "default_collection_fees",
+   "fieldtype": "Float",
+   "label": "Default Collection Fees",
+   "reqd": 1
+  },
+  {
+   "fieldname": "minimum_collection_fees",
+   "fieldtype": "Float",
+   "label": "Minimum Collection Fees"
+  },
+  {
+   "fieldname": "maximum_collection_fee",
+   "fieldtype": "Float",
+   "label": "Maximum Collection Fee"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cash_loan",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Is Cash Loan"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Loan Application Plus",
+   "link_fieldname": "loan_type"
+  }
+ ],
+ "modified": "2025-09-17 16:20:44.505471",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Loan Product",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [],
+ "search_fields": "product_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "product_name"
+}

@@ -1,0 +1,39 @@
+<div class="row">
+    <div class="col-md-6">
+		{% if client_name %}
+		<p> <strong>{%=__("Client Name: ") %}</strong> {{client_name}}</p>
+		{% endif %}
+        {% if account %}
+		<p> <strong>{%=__("Client Account: ") %}</strong> {{account}}</p>
+		{% endif %}
+        {% if loan_account %}
+		<p> <strong>{%=__("Loan Account: ") %}</strong> {{loan_account}}</p>
+		{% endif %}
+        {% if principal %}
+		<p> <strong>{%=__("Loan Amount: ") %}</strong> {{principal}}</p>
+		{% endif %}
+        {% if interest %}
+		<p> <strong>{%=__("Cheagable Interest: ") %}</strong> {{interest}}</p>
+		{% endif %}
+
+    </div>
+    <div class="col-md-6">
+		{% if disbursed_on %}
+		<p> <strong>{%=__("Disbursement Date: ") %}</strong> {{disbursed_on}}</p>
+		{% endif %}
+    </div>
+
+</div>
+<div class="header-separator col-sm-12 d-flex border-bottom py-3" style="display:none"></div>
+<div class="row">
+    <div class="col-md-6">
+        {% if principal_paid %}
+        <p> <strong>{%=__("Principle Paid: ") %}</strong> {{ principal_paid }}</p>
+        {% endif %}
+        <p> <strong>{%=__("Interest Paid: ") %}</strong> 0</p>
+    </div>
+    <div class="col-md-6">
+        <p> <strong>{%=__("Principle Bal: ") %}</strong> 0</p>
+        <p> <strong>{%=__("Cheagable Interest Bal: ") %}</strong> 0</p>
+    </div>
+</div>

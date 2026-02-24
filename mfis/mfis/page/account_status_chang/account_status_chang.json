@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:46:16.340748",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:46:16.340748",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "account-status-chang",
+ "owner": "Administrator",
+ "page_name": "account-status-chang",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Account Status Changed"
+}

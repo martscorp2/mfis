@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2023-11-09 14:43:46.824335",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-11-09 14:43:46.824335",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-closure-due-dat-1",
+ "owner": "Administrator",
+ "page_name": "loan-closure-due-dat-1",
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Closure Due Date"
+}

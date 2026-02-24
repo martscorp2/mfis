@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2024-06-06 10:19:47.700527",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-06-06 10:19:47.700527",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-processing-time",
+ "owner": "Administrator",
+ "page_name": "loan-processing-time",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Processing Time Report"
+}

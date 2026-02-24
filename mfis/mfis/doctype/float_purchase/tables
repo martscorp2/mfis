@@ -1,0 +1,417 @@
++---------------------------------------------+
+| Tables_in__7a1ba159ed0ee63a                 |
++---------------------------------------------+
+| __Auth                                      |
+| __UserSettings                              |
+| __global_search                             |
+| access_log_id_seq                           |
+| account_representative_id_seq               |
+| accounting_rule_accounts_id_seq             |
+| accounting_rule_id_seq                      |
+| activity_log_id_seq                         |
+| apply_charge_id_seq                         |
+| charge_id_seq                               |
+| charge_time_type_id_seq                     |
+| client_documents_id_seq                     |
+| client_identifiers_id_seq                   |
+| closed_document_id_seq                      |
+| console_log_id_seq                          |
+| denominations_id_seq                        |
+| denominatiosn_id_seq                        |
+| deposit_id_seq                              |
+| docshare_id_seq                             |
+| document_follow_id_seq                      |
+| email_queue_id_seq                          |
+| employee_id_seq                             |
+| energy_point_log_id_seq                     |
+| error_log_id_seq                            |
+| event_sync_log_id_seq                       |
+| event_update_log_id_seq                     |
+| group_client_id_seq                         |
+| guarantors_id_seq                           |
+| holiday_id_seq                              |
+| loan__repayment_schedules_id_seq            |
+| loan_accounting_rule_id_seq                 |
+| loan_arrear_log_id_seq                      |
+| loan_charge_id_seq                          |
+| loan_collateral_files_id_seq                |
+| loan_portifolio_id_seq                      |
+| loan_product_id_seq                         |
+| loan_transaction_processing_strategy_id_seq |
+| loan_transaction_type_id_seq                |
+| next_of_kin_id_seq                          |
+| notification_log_id_seq                     |
+| overdraft_account_id_seq                    |
+| payment_method_id_seq                       |
+| saving_portifolio_id_seq                    |
+| saving_transaction_type_id_seq              |
+| savings_charges_id_seq                      |
+| scheduled_job_log_id_seq                    |
+| security_deposit_rate_id_seq                |
+| tabAbout Us Team Member                     |
+| tabAccess Log                               |
+| tabAccount                                  |
+| tabAccount Closing Balance                  |
+| tabAccount Hold                             |
+| tabAccount Representative                   |
+| tabAccounting Dimension                     |
+| tabAccounting Dimension Detail              |
+| tabAccounting Dimension Filter              |
+| tabAccounting Period                        |
+| tabAccounting Rule                          |
+| tabAccounting Rule Accounts                 |
+| tabAccounts Transfer                        |
+| tabActivity Log                             |
+| tabAddress                                  |
+| tabAddress Template                         |
+| tabAllowed Dimension                        |
+| tabApplicable On Account                    |
+| tabApply Charge                             |
+| tabArcade                                   |
+| tabAssignment Rule                          |
+| tabAssignment Rule Day                      |
+| tabAssignment Rule User                     |
+| tabAuto Email Report                        |
+| tabAuto Repeat                              |
+| tabAuto Repeat Day                          |
+| tabBank Transactions                        |
+| tabBank Transfer                            |
+| tabBanking Account                          |
+| tabBlock Module                             |
+| tabBlog Category                            |
+| tabBlog Post                                |
+| tabBlogger                                  |
+| tabBranch                                   |
+| tabBranch Charge Account                    |
+| tabCalendar View                            |
+| tabCash Flow Mapper                         |
+| tabCash Flow Mapping                        |
+| tabCash Flow Mapping Accounts               |
+| tabCash Flow Mapping Template               |
+| tabCash Flow Mapping Template Details       |
+| tabCharge                                   |
+| tabCharge Time Type                         |
+| tabCity                                     |
+| tabClient                                   |
+| tabClient Address                           |
+| tabClient Documents                         |
+| tabClient ID Type                           |
+| tabClient Identifiers                       |
+| tabClient Script                            |
+| tabClient Title                             |
+| tabClient Types                             |
+| tabClosed Document                          |
+| tabCollateral type                          |
+| tabColor                                    |
+| tabComment                                  |
+| tabCommunication                            |
+| tabCommunication Link                       |
+| tabCompany                                  |
+| tabCompany History                          |
+| tabConnected App                            |
+| tabConsole Log                              |
+| tabContact                                  |
+| tabContact Email                            |
+| tabContact Phone                            |
+| tabCost Center                              |
+| tabCountry                                  |
+| tabCurrency                                 |
+| tabCustom DocPerm                           |
+| tabCustom Field                             |
+| tabCustom HTML Block                        |
+| tabCustom Role                              |
+| tabCustomize Form Field                     |
+| tabDashboard                                |
+| tabDashboard Chart                          |
+| tabDashboard Chart Field                    |
+| tabDashboard Chart Link                     |
+| tabDashboard Chart Source                   |
+| tabDashboard Settings                       |
+| tabData Import                              |
+| tabData Import Log                          |
+| tabDefaultValue                             |
+| tabDeleted Document                         |
+| tabDenominations                            |
+| tabDeposit                                  |
+| tabDesktop Icon                             |
+| tabDevice                                   |
+| tabDiscussion Reply                         |
+| tabDiscussion Topic                         |
+| tabDistrict                                 |
+| tabDivision                                 |
+| tabDocField                                 |
+| tabDocPerm                                  |
+| tabDocShare                                 |
+| tabDocType                                  |
+| tabDocType Action                           |
+| tabDocType Layout                           |
+| tabDocType Layout Field                     |
+| tabDocType Link                             |
+| tabDocType State                            |
+| tabDocument Follow                          |
+| tabDocument Naming Rule                     |
+| tabDocument Naming Rule Condition           |
+| tabDocument Share Key                       |
+| tabDocument Type Field Mapping              |
+| tabDocument Type Mapping                    |
+| tabDomain                                   |
+| tabDynamic Link                             |
+| tabEmail Account                            |
+| tabEmail Domain                             |
+| tabEmail Flag Queue                         |
+| tabEmail Group                              |
+| tabEmail Group Member                       |
+| tabEmail Queue                              |
+| tabEmail Queue Recipient                    |
+| tabEmail Rule                               |
+| tabEmail Template                           |
+| tabEmail Unsubscribe                        |
+| tabEmployee                                 |
+| tabEmployee Branch                          |
+| tabEnergy Point Log                         |
+| tabEnergy Point Rule                        |
+| tabError Log                                |
+| tabError Snapshot                           |
+| tabEvent                                    |
+| tabEvent Consumer                           |
+| tabEvent Consumer Document Type             |
+| tabEvent Participants                       |
+| tabEvent Producer                           |
+| tabEvent Producer Document Type             |
+| tabEvent Producer Last Update               |
+| tabEvent Sync Log                           |
+| tabEvent Update Log                         |
+| tabEvent Update Log Consumer                |
+| tabExpense                                  |
+| tabExpense Account                          |
+| tabExpense Detail                           |
+| tabExpense Type                             |
+| tabFile                                     |
+| tabFinance Book                             |
+| tabFiscal Year                              |
+| tabFiscal Year Company                      |
+| tabFloat Purchase                           |
+| tabFloat Request                            |
+| tabFloat Sell                               |
+| tabForm Tour                                |
+| tabForm Tour Step                           |
+| tabGL Entry                                 |
+| tabGender                                   |
+| tabGlobal Search DocType                    |
+| tabGoogle Calendar                          |
+| tabGoogle Contacts                          |
+| tabGroup                                    |
+| tabGroup Client                             |
+| tabGuarantors                               |
+| tabHas Domain                               |
+| tabHas Role                                 |
+| tabHelp Article                             |
+| tabHelp Category                            |
+| tabHoliday                                  |
+| tabIMAP Folder                              |
+| tabInstalled Application                    |
+| tabIntegration Request                      |
+| tabInterest Accounts                        |
+| tabJournal Entry                            |
+| tabJournal Entry Account                    |
+| tabKanban Board                             |
+| tabKanban Board Column                      |
+| tabLDAP Group Mapping                       |
+| tabLanguage                                 |
+| tabLetter Head                              |
+| tabList Filter                              |
+| tabList View Settings                       |
+| tabLoan                                     |
+| tabLoan  Repayment Schedules                |
+| tabLoan Accounting Rule                     |
+| tabLoan Accounting Rule Account             |
+| tabLoan Application                         |
+| tabLoan Arrear Log                          |
+| tabLoan Charge                              |
+| tabLoan Closure                             |
+| tabLoan Collateral                          |
+| tabLoan Collateral Files                    |
+| tabLoan Disbursement                        |
+| tabLoan Fund                                |
+| tabLoan Fund Account                        |
+| tabLoan Loss Provision                      |
+| tabLoan Loss Provision Rate                 |
+| tabLoan Note                                |
+| tabLoan Penalty                             |
+| tabLoan Portfolio Transfer                  |
+| tabLoan Portifolio                          |
+| tabLoan Product                             |
+| tabLoan Product Accounts                    |
+| tabLoan Product Charge                      |
+| tabLoan Purpose                             |
+| tabLoan Repayment                           |
+| tabLoan Reschedule                          |
+| tabLoan Schedule                            |
+| tabLoan Transaction                         |
+| tabLoan Transaction Processing Strategy     |
+| tabLoan Transaction Type                    |
+| tabLoans Transfer                           |
+| tabLockin Period Cycle                      |
+| tabLog Setting User                         |
+| tabLogs To Clear                            |
+| tabMessage Log                              |
+| tabMilestone                                |
+| tabMilestone Tracker                        |
+| tabModule Def                               |
+| tabModule Onboarding                        |
+| tabModule Profile                           |
+| tabNavbar Item                              |
+| tabNetwork Printer Settings                 |
+| tabNewsletter                               |
+| tabNewsletter Attachment                    |
+| tabNewsletter Email Group                   |
+| tabNext of Kin                              |
+| tabNote                                     |
+| tabNote Seen By                             |
+| tabNotification                             |
+| tabNotification Log                         |
+| tabNotification Recipient                   |
+| tabNotification Settings                    |
+| tabNotification Subscribed Document         |
+| tabNumber Card                              |
+| tabNumber Card Link                         |
+| tabOAuth Authorization Code                 |
+| tabOAuth Bearer Token                       |
+| tabOAuth Client                             |
+| tabOAuth Client Role                        |
+| tabOAuth Scope                              |
+| tabOnboarding Permission                    |
+| tabOnboarding Step                          |
+| tabOnboarding Step Map                      |
+| tabOverdraft Account                        |
+| tabPackage                                  |
+| tabPackage Import                           |
+| tabPackage Release                          |
+| tabPage                                     |
+| tabParty Account                            |
+| tabParty Type                               |
+| tabPatch Log                                |
+| tabPayment Method                           |
+| tabPeriod Closing Voucher                   |
+| tabPersonal Data Deletion Request           |
+| tabPersonal Data Deletion Step              |
+| tabPersonal Data Download Request           |
+| tabPortal Menu Item                         |
+| tabPortfolio Transfer                       |
+| tabPosting Periods                          |
+| tabPrepared Report                          |
+| tabPrint Format                             |
+| tabPrint Format Field Template              |
+| tabPrint Heading                            |
+| tabPrint Style                              |
+| tabProfessions                              |
+| tabProperty Setter                          |
+| tabQuery Parameters                         |
+| tabRelationships                            |
+| tabReport                                   |
+| tabReport Column                            |
+| tabReport Filter                            |
+| tabReview Level                             |
+| tabRole                                     |
+| tabRole Profile                             |
+| tabRoute History                            |
+| tabSMS Parameter                            |
+| tabSalutation                               |
+| tabSaving Accounting Rule                   |
+| tabSaving Accounting Rule Account           |
+| tabSaving Charge Accounts                   |
+| tabSaving Portifolio                        |
+| tabSaving Product                           |
+| tabSaving Product Accounts                  |
+| tabSaving Product Charge                    |
+| tabSaving Transaction                       |
+| tabSaving Transaction Importer              |
+| tabSaving Transaction Type                  |
+| tabSavings Account                          |
+| tabSavings Charges                          |
+| tabScheduled Job Log                        |
+| tabScheduled Job Type                       |
+| tabSecurity Deposit Rate                    |
+| tabSeries                                   |
+| tabServer Script                            |
+| tabSession Default                          |
+| tabSessions                                 |
+| tabShare Balance                            |
+| tabShare Type                               |
+| tabShareholder                              |
+| tabSingles                                  |
+| tabSlack Webhook URL                        |
+| tabSocial Link Settings                     |
+| tabSocial Login Key                         |
+| tabStreet                                   |
+| tabSuccess Action                           |
+| tabTag                                      |
+| tabTag Link                                 |
+| tabToDo                                     |
+| tabToken Cache                              |
+| tabTop Bar Item                             |
+| tabTransaction Deletion Record              |
+| tabTransaction Deletion Record Item         |
+| tabTransaction Log                          |
+| tabTransfer                                 |
+| tabTranslation                              |
+| tabUnhandled Email                          |
+| tabUser                                     |
+| tabUser Document Type                       |
+| tabUser Email                               |
+| tabUser Group                               |
+| tabUser Group Member                        |
+| tabUser Permission                          |
+| tabUser Select Document Type                |
+| tabUser Social Login                        |
+| tabUser Type                                |
+| tabUser Type Module                         |
+| tabVersion                                  |
+| tabView Log                                 |
+| tabWaive Interest                           |
+| tabWaive Loan                               |
+| tabWeb Form                                 |
+| tabWeb Form Field                           |
+| tabWeb Form List Column                     |
+| tabWeb Page                                 |
+| tabWeb Page Block                           |
+| tabWeb Page View                            |
+| tabWeb Template                             |
+| tabWeb Template Field                       |
+| tabWebhook                                  |
+| tabWebhook Data                             |
+| tabWebhook Header                           |
+| tabWebhook Request Log                      |
+| tabWebsite Meta Tag                         |
+| tabWebsite Route Meta                       |
+| tabWebsite Route Redirect                   |
+| tabWebsite Sidebar                          |
+| tabWebsite Sidebar Item                     |
+| tabWebsite Slideshow                        |
+| tabWebsite Slideshow Item                   |
+| tabWebsite Theme                            |
+| tabWebsite Theme Ignore App                 |
+| tabWithdraw                                 |
+| tabWithdraw Representative                  |
+| tabWorkflow                                 |
+| tabWorkflow Action                          |
+| tabWorkflow Action Master                   |
+| tabWorkflow Action Permitted Role           |
+| tabWorkflow Document State                  |
+| tabWorkflow State                           |
+| tabWorkflow Transition                      |
+| tabWorkspace                                |
+| tabWorkspace Chart                          |
+| tabWorkspace Custom Block                   |
+| tabWorkspace Link                           |
+| tabWorkspace Number Card                    |
+| tabWorkspace Quick List                     |
+| tabWorkspace Shortcut                       |
+| tabWrite Off Loan                           |
+| tabZone                                     |
+| transfer_id_seq                             |
+| version_id_seq                              |
+| view_log_id_seq                             |
+| web_form_list_column_id_seq                 |
+| withdraw_id_seq                             |
++---------------------------------------------+

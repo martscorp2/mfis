@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:SCL-{###}",
+ "creation": "2024-08-23 18:31:55.304340",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "savings_account",
+  "account_holder_name",
+  "did_the_cycle_pass_the_monthly_deposit_requirement",
+  "column_break_txatt",
+  "total_annual_savings",
+  "total_interest_collected",
+  "status",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "savings_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Savings Account",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Link",
+   "label": "Loan Cycles",
+   "options": "Savings Cycle",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "pending\nApproved",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "total_interest_collected",
+   "fieldtype": "Float",
+   "label": "Total interest Earned",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "total_annual_savings",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Total Annual Savings",
+   "reqd": 1
+  },
+  {
+   "fieldname": "did_the_cycle_pass_the_monthly_deposit_requirement",
+   "fieldtype": "Select",
+   "label": "Did the cycle pass the monthly deposit Requirement",
+   "options": "\nYes\nNo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_txatt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Savings Cycle Repayments",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Savings Cycle",
+   "link_fieldname": "savings_account"
+  }
+ ],
+ "modified": "2024-08-23 18:51:59.366931",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Savings Cycle Repayments",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

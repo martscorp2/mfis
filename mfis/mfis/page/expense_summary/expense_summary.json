@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 09:37:43.193058",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 09:37:43.193058",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "expense-summary",
+ "owner": "Administrator",
+ "page_name": "expense-summary",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Expense summary"
+}

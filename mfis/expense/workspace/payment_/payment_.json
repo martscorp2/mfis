@@ -1,0 +1,71 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"dGUKsV0uB-\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Expenses</span>\",\"col\":12}},{\"id\":\"amaVSY3VCq\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Monthly Expenses\",\"col\":4}},{\"id\":\"FuwmFtuFPa\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"HPexp1k0kn\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":4}},{\"id\":\"2zqc3mxWnC\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}}]",
+ "creation": "2023-06-17 20:29:01.441835",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "money-coins-1",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Payment ",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Settings",
+   "link_count": 1,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Expense Types",
+   "link_count": 0,
+   "link_to": "Expense Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Expenses",
+   "link_count": 0,
+   "link_to": "Payment I",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2024-09-10 19:43:40.324551",
+ "modified_by": "Administrator",
+ "module": "Expense",
+ "name": "Payment ",
+ "number_cards": [
+  {
+   "label": "Monthly Expenses",
+   "number_card_name": "Monthly Expenses"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 6.0,
+ "shortcuts": [],
+ "title": "Payment "
+}

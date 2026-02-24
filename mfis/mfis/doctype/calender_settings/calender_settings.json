@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:LNSC-{###}",
+ "creation": "2024-08-13 06:02:08.223596",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "skipped_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "skipped_type",
+   "fieldtype": "Table",
+   "label": "Configure",
+   "options": "No Working Days2"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-08-13 06:03:45.726792",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Calender Settings",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

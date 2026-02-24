@@ -1,0 +1,731 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "creation": "2022-11-15 15:44:14.374179",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "branch",
+  "branch_name",
+  "company",
+  "client_type",
+  "client",
+  "account_agent",
+  "client_name",
+  "phone_number",
+  "email",
+  "column_break_7",
+  "posting_date",
+  "saving_product_name",
+  "saving_product",
+  "total_withdrawals_derived",
+  "is_fixed",
+  "is_check",
+  "status",
+  "is_joint_account",
+  "available_balance_derived",
+  "account_number",
+  "external_number",
+  "opening_balance",
+  "compounding_period",
+  "interest_posting_period_type",
+  "balance_derived",
+  "total_deposits_derived",
+  "overdraft_derived",
+  "minimum_balance_for_interest_calculation",
+  "amended_from",
+  "lockin_period",
+  "lockin_type",
+  "allow_overdraft",
+  "overdraft_limit",
+  "overdraft_interest_rate",
+  "frozen_amount_tab",
+  "frozen_amount",
+  "loan_freeze_reason",
+  "column_break_a7irf",
+  "savings_amount_frozen",
+  "savings_freeze_reason",
+  "interest_tab",
+  "interest_rate",
+  "total_interest_posted_derived",
+  "next_interest_calculation_date",
+  "next_interest_posting_date",
+  "column_break_33",
+  "interest_rate_type",
+  "start_interest_posting_date",
+  "start_interest_calculation_date",
+  "last_interest_calculation_date",
+  "last_interest_posting_date",
+  "calculated_interest",
+  "client_details_tab",
+  "staff_id",
+  "client_photo",
+  "photo",
+  "column_break_44",
+  "client_signature",
+  "signature",
+  "column_break_47",
+  "last_transaction_date",
+  "allow_sms",
+  "is_flagged",
+  "is_old_account",
+  "external_id",
+  "updated_balance"
+ ],
+ "fields": [
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "client",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Client",
+   "options": "client_type"
+  },
+  {
+   "fieldname": "saving_product",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Saving Product",
+   "options": "Saving Product",
+   "reqd": 1
+  },
+  {
+   "fieldname": "account_number",
+   "fieldtype": "Data",
+   "ignore_user_permissions": 1,
+   "in_filter": 1,
+   "in_global_search": 1,
+   "label": "Account Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "external_number",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "External Number"
+  },
+  {
+   "fieldname": "opening_balance",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Opening Balance",
+   "permlevel": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "client_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Client Type",
+   "options": "DocType"
+  },
+  {
+   "allow_on_submit": 1,
+   "fetch_from": "saving_product.nominal_annual_interest_rate",
+   "fetch_if_empty": 1,
+   "fieldname": "interest_rate",
+   "fieldtype": "Float",
+   "label": "Interest Rate",
+   "precision": "4"
+  },
+  {
+   "allow_on_submit": 1,
+   "fetch_from": "saving_product.interest_calculation_type",
+   "fieldname": "interest_rate_type",
+   "fieldtype": "Data",
+   "label": "Interest Rate Type"
+  },
+  {
+   "fetch_from": "saving_product.interest_compounding_period_type",
+   "fieldname": "compounding_period",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Compounding Period"
+  },
+  {
+   "fetch_from": "saving_product.interest_posting_period_type",
+   "fieldname": "interest_posting_period_type",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Interest Posting Period Type"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "balance_derived",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Balance Derived",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "total_deposits_derived",
+   "fieldtype": "Data",
+   "label": "Last Agent ",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "total_withdrawals_derived",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Total Withdrawals Derived",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "total_interest_posted_derived",
+   "fieldtype": "Float",
+   "label": "Total interest posted derived",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fetch_from": "saving_product.minbalance_for_interest_calculation",
+   "fieldname": "minimum_balance_for_interest_calculation",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Minimum balance for interest calculation",
+   "precision": "4"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Savings Account",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "saving_product.lockin_period_frequency",
+   "fieldname": "lockin_period",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Lockin period"
+  },
+  {
+   "fetch_from": "saving_product.lockin_period_frequency_type",
+   "fieldname": "lockin_type",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Lockin type",
+   "options": "Days\nWeeks\nMonths\nYears"
+  },
+  {
+   "default": "0",
+   "fetch_from": "saving_product.allow_overdraft",
+   "fieldname": "allow_overdraft",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Allow overdraft"
+  },
+  {
+   "default": "0",
+   "fetch_from": "saving_product.overdraft_limit",
+   "fieldname": "overdraft_limit",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Overdraft limit",
+   "precision": "4"
+  },
+  {
+   "default": "0",
+   "fetch_from": "saving_product.overdraft_interest_rate",
+   "fieldname": "overdraft_interest_rate",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Overdraft Interest Rate"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Status",
+   "options": "Pending\nApproved\nActive\nWithdrawn\nRejected\nClosed\nInactive\nDormant\nFlagged\nPending Deactivation\nPending Flagging",
+   "permlevel": 1,
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "start_interest_posting_date",
+   "fieldtype": "Date",
+   "label": "Start interest posting date"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "next_interest_posting_date",
+   "fieldtype": "Date",
+   "label": "Next interest posting date"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "start_interest_calculation_date",
+   "fieldtype": "Date",
+   "label": "Start interest calculation date",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "next_interest_calculation_date",
+   "fieldtype": "Date",
+   "label": "Next interest calculation date"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_interest_calculation_date",
+   "fieldtype": "Date",
+   "label": "Last interest calculation date"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_interest_posting_date",
+   "fieldtype": "Date",
+   "label": "Last interest posting date"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "calculated_interest",
+   "fieldtype": "Float",
+   "label": "calculated_interest",
+   "precision": "4"
+  },
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Client Name"
+  },
+  {
+   "fetch_from": "saving_product.product_name",
+   "fieldname": "saving_product_name",
+   "fieldtype": "Data",
+   "label": "Saving Product Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch_name",
+   "fieldtype": "Data",
+   "ignore_user_permissions": 1,
+   "label": "Branch Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "staff_id",
+   "fieldtype": "Link",
+   "label": "Staff ID",
+   "options": "Employee"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "overdraft_derived",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Last Transaction date",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "phone_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Phone Number",
+   "options": "Phone",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "client_photo",
+   "fieldtype": "Attach Image",
+   "label": "Client Photo",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_transaction_date",
+   "fieldtype": "Datetime",
+   "label": "Last transaction date",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "allow_sms",
+   "fieldtype": "Check",
+   "label": "Allow SMS"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "read_only": 1
+  },
+  {
+   "default": "client.signature",
+   "fieldname": "client_signature",
+   "fieldtype": "Attach Image",
+   "label": "Client Signature",
+   "read_only": 1
+  },
+  {
+   "fieldname": "interest_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interest"
+  },
+  {
+   "fieldname": "column_break_33",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Client Details"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "signature",
+   "fieldtype": "Image",
+   "label": "Signature",
+   "options": "client_signature"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Image",
+   "label": "Photo",
+   "options": "client_photo"
+  },
+  {
+   "fieldname": "column_break_44",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_47",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "is_fixed",
+   "fieldtype": "Check",
+   "label": "Is Fixed",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "is_flagged",
+   "fieldtype": "Check",
+   "label": "Is Flagged",
+   "options": "0",
+   "permlevel": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_joint_account",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Joint Account"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "available_balance_derived",
+   "fieldtype": "Float",
+   "label": "Available Balance Derived",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "is_old_account",
+   "fieldtype": "Check",
+   "label": "is old account"
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "External ID"
+  },
+  {
+   "default": "0",
+   "fieldname": "updated_balance",
+   "fieldtype": "Check",
+   "label": "updated_balance",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "account_agent",
+   "fieldtype": "Link",
+   "label": "Account Representative",
+   "options": "Account Agent"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_check",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Staff",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "frozen_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Loan Amount Frozen",
+   "read_only": 1
+  },
+  {
+   "fieldname": "frozen_amount_tab",
+   "fieldtype": "Tab Break",
+   "label": "Frozen Amount"
+  },
+  {
+   "default": "None",
+   "fieldname": "loan_freeze_reason",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Loan Freeze Reason"
+  },
+  {
+   "fieldname": "column_break_a7irf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "savings_amount_frozen",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Savings Amount Frozen"
+  },
+  {
+   "fieldname": "savings_freeze_reason",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Savings Freeze Reason"
+  },
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Data",
+   "label": "Posting date",
+   "reqd": 1
+  }
+ ],
+ "image_field": "client_photo",
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Saving Transaction",
+   "link_fieldname": "account"
+  },
+  {
+   "link_doctype": "Loan Application Plus",
+   "link_fieldname": "account_number"
+  },
+  {
+   "link_doctype": "Lockin Period Cycle",
+   "link_fieldname": "saving_account"
+  },
+  {
+   "link_doctype": "Account Representative",
+   "link_fieldname": "account"
+  },
+  {
+   "link_doctype": "Note",
+   "link_fieldname": "party"
+  },
+  {
+   "link_doctype": "Deposit",
+   "link_fieldname": "account"
+  },
+  {
+   "link_doctype": "Withdraw",
+   "link_fieldname": "account"
+  },
+  {
+   "link_doctype": "Account Hold",
+   "link_fieldname": "account"
+  },
+  {
+   "link_doctype": "Overdraft Account",
+   "link_fieldname": "account"
+  },
+  {
+   "link_doctype": "Savings Cycle",
+   "link_fieldname": "savings_account"
+  },
+  {
+   "link_doctype": "Savings Cycle Repayments",
+   "link_fieldname": "savings_account"
+  }
+ ],
+ "modified": "2025-11-09 14:54:42.029605",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Savings Account",
+ "naming_rule": "By script",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Relationship Officer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Supervisor",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Operations Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Teller",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Agent",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "client_name",
+ "show_name_in_global_search": 1,
+ "show_preview_popup": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "client_name",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

@@ -1,0 +1,295 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "format:DP-{######}",
+ "creation": "2023-03-04 10:41:05.498833",
+ "default_view": "List",
+ "description": "Deposit Transaction Form",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "account",
+  "branch",
+  "account_branch",
+  "suba",
+  "client_name",
+  "acccnumber",
+  "denominations",
+  "get_total",
+  "savings_id",
+  "amount",
+  "column_break_4",
+  "deposited_by",
+  "posting_date",
+  "company",
+  "is_opening",
+  "allow_charges",
+  "transaction",
+  "fees_total",
+  "transaction_edit_tab",
+  "old_amount",
+  "reason",
+  "org_date",
+  "column_break_hbwv2",
+  "flagged",
+  "child_transaction",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Account",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "account.client_name",
+   "fetch_if_empty": 1,
+   "fieldname": "deposited_by",
+   "fieldtype": "Data",
+   "label": "Deposited By",
+   "options": "Employee",
+   "read_only": 1
+  },
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Datetime",
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_opening",
+   "fieldtype": "Check",
+   "label": "Is Opening",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "1",
+   "fieldname": "allow_charges",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Allow Charges",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.client_name",
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Client Name",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "transaction",
+   "fieldtype": "Data",
+   "label": "Transaction",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "fees_total",
+   "fieldtype": "Float",
+   "label": "Fees",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "flagged",
+   "fieldtype": "Check",
+   "label": "Flagged",
+   "read_only": 1
+  },
+  {
+   "default": "UWEZO FINANCIAL SERVICES LTD",
+   "fetch_from": "account_branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "get_total",
+   "fieldtype": "Button",
+   "label": "Get Total"
+  },
+  {
+   "fieldname": "denominations",
+   "fieldtype": "Table",
+   "label": "Denominations",
+   "options": "Denominations"
+  },
+  {
+   "fieldname": "suba",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Sub-Account"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Reason for Modification"
+  },
+  {
+   "fieldname": "transaction_edit_tab",
+   "fieldtype": "Tab Break",
+   "label": "Transaction Edit"
+  },
+  {
+   "fieldname": "old_amount",
+   "fieldtype": "Data",
+   "label": "Old Amount"
+  },
+  {
+   "fieldname": "column_break_hbwv2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "child_transaction",
+   "fieldtype": "Data",
+   "label": "Child Transaction"
+  },
+  {
+   "fieldname": "org_date",
+   "fieldtype": "Datetime",
+   "label": "Org. Date"
+  },
+  {
+   "fieldname": "acccnumber",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Account number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_branch",
+   "fieldtype": "Link",
+   "label": "Account Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "savings_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "savings_id",
+   "options": "Saving Transaction"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Deposit",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-11-11 15:11:27.841122",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Deposit",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Teller",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Agent",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Relationship Officer",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "amount",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

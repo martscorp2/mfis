@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2024-06-06 10:12:38.781861",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-06-06 10:12:38.781861",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "fee-income-report",
+ "owner": "Administrator",
+ "page_name": "fee-income-report",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Fee Income Report"
+}

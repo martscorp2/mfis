@@ -1,0 +1,435 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:JT-{first_name}{##}{branch}",
+ "creation": "2024-05-17 13:27:47.938159",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "bio_section",
+  "branch",
+  "company",
+  "external_id",
+  "title",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "full_name",
+  "gender",
+  "marital_status",
+  "column_break_9",
+  "status",
+  "staff_id",
+  "mobile",
+  "home_mobile",
+  "country",
+  "email",
+  "date_of_birth",
+  "profession",
+  "type",
+  "accountagent",
+  "photo",
+  "signature",
+  "signature_image",
+  "id_attachement",
+  "id_photo",
+  "active",
+  "section_break_17",
+  "identity_tab",
+  "joint_account_members",
+  "tab_break_y0qsq",
+  "signing_mandate",
+  "sgnams",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "bio_section",
+   "fieldtype": "Section Break",
+   "label": "Bio Information"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "External ID"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Titles",
+   "options": "Salutation"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Joint Account Name",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Middle Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Last Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "read_only": 1
+  },
+  {
+   "default": "Male",
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Gender",
+   "options": "\nMale\nFemale"
+  },
+  {
+   "fieldname": "marital_status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Marital Status",
+   "options": "Single\nMarried"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_preview": 1,
+   "label": "Status",
+   "options": "Pending\nReview\nApproved\nRejected\nWithdrawn\nDeactivated\nActivated",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "staff_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Assigned To",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Phone",
+   "label": "Mobile"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "home_mobile",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Home Mobile"
+  },
+  {
+   "default": "Uganda",
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "profession",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Profession ",
+   "options": "Professions"
+  },
+  {
+   "default": "Joint Account",
+   "fieldname": "type",
+   "fieldtype": "Link",
+   "label": "Type",
+   "options": "Client Types",
+   "reqd": 1
+  },
+  {
+   "fieldname": "accountagent",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Account Agent",
+   "options": "Account Agent"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Joint Account Logo"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "Signature"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "signature_image",
+   "fieldtype": "Image",
+   "hidden": 1,
+   "label": "Signature Image",
+   "max_height": "25px",
+   "options": "signature",
+   "print_width": "25px",
+   "width": "25px"
+  },
+  {
+   "fieldname": "id_attachement",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "ID Attachement"
+  },
+  {
+   "fieldname": "id_photo",
+   "fieldtype": "Image",
+   "hidden": 1,
+   "label": "ID Photo",
+   "options": "id_attachement"
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Active"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "identity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Joint Account Members"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "joint_account_members",
+   "fieldtype": "Table",
+   "label": "Members",
+   "options": "Joint Account Members",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sgnams",
+   "fieldtype": "Text Editor",
+   "hidden": 1,
+   "label": "Detailed Signing Mandate "
+  },
+  {
+   "fieldname": "signing_mandate",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Signing Mandate",
+   "options": "Anyone to Sign\nAny Two to Sign\nAny Three to Sign\nOthers Please Specify",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tab_break_y0qsq",
+   "fieldtype": "Section Break",
+   "label": "Signing Mandate "
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Joint Accounts",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "image_field": "photo",
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Savings Account",
+   "link_fieldname": "client"
+  }
+ ],
+ "modified": "2025-03-08 12:58:43.381577",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Joint Accounts",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Relationship Officer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Operations Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Supervisor",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Teller",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Agent",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Supervisor",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "permlevel": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "full_name",
+ "show_name_in_global_search": 1,
+ "show_preview_popup": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "full_name",
+ "track_changes": 1
+}

@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:29:00.154117",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:29:00.154117",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "savings-activity",
+ "owner": "Administrator",
+ "page_name": "savings-activity",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Saving account balance"
+}

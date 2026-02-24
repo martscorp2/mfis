@@ -1,0 +1,74 @@
+{
+ "charts": [
+  {
+   "chart_name": "Daily Sms Usage",
+   "label": "Employee Stats"
+  }
+ ],
+ "content": "[{\"id\":\"x11pHbjbWO\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">HR</span>\",\"col\":12}},{\"id\":\"j-bcI-LKme\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employees\",\"col\":3}},{\"id\":\"zbf3J7MsHg\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"View My Portfolio\",\"col\":3}},{\"id\":\"j-iU3mwkEw\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Consolidated Salary Payments\",\"col\":3}},{\"id\":\"sDzBbNizrZ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"User Password Log\",\"col\":3}},{\"id\":\"kMlketQyqm\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Employee Stats\",\"col\":9}}]",
+ "creation": "2023-03-02 14:23:54.949748",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "share-people",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "HR",
+ "links": [],
+ "modified": "2026-01-12 11:50:06.295422",
+ "modified_by": "Administrator",
+ "module": "HR",
+ "name": "HR",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Human Resource Manager"
+  },
+  {
+   "role": "Assistant Accountant"
+  }
+ ],
+ "sequence_id": 8.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Employees",
+   "link_to": "Employee",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "label": "User Password Log",
+   "link_to": "User Password Log",
+   "stats_filter": "[[\"User Password Log\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Consolidated Salary Payments",
+   "link_to": "Consolidated Salary Payments",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "View My Portfolio",
+   "link_to": "agent-portfolio",
+   "type": "Page"
+  }
+ ],
+ "title": "HR"
+}

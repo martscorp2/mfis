@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:C-SMS{####}",
+ "creation": "2024-06-01 12:31:24.746435",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cltypes",
+  "recipient",
+  "send",
+  "add_to_list",
+  "sending_to",
+  "filter_sms",
+  "column_break_g6ftu",
+  "sms_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "cltypes",
+   "fieldtype": "Select",
+   "label": "Recipient Type",
+   "options": "Sms Group\nClient"
+  },
+  {
+   "fieldname": "recipient",
+   "fieldtype": "Dynamic Link",
+   "label": "Recipient",
+   "options": "cltypes"
+  },
+  {
+   "fieldname": "send",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "add_to_list",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "From",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sending_to",
+   "fieldtype": "Datetime",
+   "label": "To"
+  },
+  {
+   "fieldname": "filter_sms",
+   "fieldtype": "Button",
+   "label": "Filter Sms "
+  },
+  {
+   "fieldname": "column_break_g6ftu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "sms_log",
+   "fieldtype": "Table",
+   "label": "Sms Log",
+   "options": "Sms Log"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-06-01 12:31:24.746435",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Sms Transactions",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

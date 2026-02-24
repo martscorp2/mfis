@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2023-10-07 09:39:00.776661",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-03-29 08:16:25.961145",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "income-statement",
+ "owner": "Administrator",
+ "page_name": "income-statement",
+ "roles": [
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "Assistant Accountant"
+  },
+  {
+   "role": "General Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "income statement"
+}

@@ -1,0 +1,22 @@
+{
+ "content": null,
+ "creation": "2024-08-12 11:41:54.869025",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-08-12 11:41:54.869025",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "loan-simulator2",
+ "owner": "Administrator",
+ "page_name": "loan-simulator2",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

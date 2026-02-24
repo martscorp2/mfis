@@ -1,0 +1,316 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{DD}{MM}{YY}{#}",
+ "creation": "2022-11-21 18:44:48.980742",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "account",
+  "branch",
+  "client_name",
+  "transaction_type",
+  "transaction_type_name",
+  "posting_date",
+  "company",
+  "parent_transaction",
+  "column_break_7",
+  "charge_type",
+  "reversible",
+  "reversed",
+  "amount",
+  "credit",
+  "reference",
+  "accounting_dimensions_section",
+  "dimension_col_break",
+  "section_break_13",
+  "description",
+  "status",
+  "is_parent",
+  "is_inter_branch",
+  "external_id",
+  "client_account",
+  "flagged",
+  "useridold",
+  "is_import",
+  "amended_from",
+  "fees_total",
+  "reason",
+  "user"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Account",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Date",
+   "permlevel": 1,
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "transaction_type",
+   "fieldtype": "Link",
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Transaction Type",
+   "options": "Saving Transaction Type",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "transaction_type.description",
+   "fetch_if_empty": 1,
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "default": "1",
+   "fieldname": "reversible",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Reversible",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "reversed",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Reversed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Amount",
+   "precision": "4"
+  },
+  {
+   "fieldname": "credit",
+   "fieldtype": "Float",
+   "label": "Credit",
+   "precision": "4",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "Reference",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Status",
+   "options": "Pending\nApproved\nDeclined"
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.transaction_type_name == \"Pay Charge\"",
+   "fieldname": "parent_transaction",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Parent Transaction",
+   "mandatory_depends_on": "eval:doc.transaction_type_name == \"Pay Charge\"",
+   "options": "Saving Transaction",
+   "read_only": 1,
+   "read_only_depends_on": "eval:doc.transaction_type_name != \"Pay Charge\""
+  },
+  {
+   "default": "1",
+   "fieldname": "is_parent",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "is_parent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_13",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "transaction_type.type_name",
+   "fieldname": "transaction_type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Transaction Type Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.client_name",
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Client Name",
+   "read_only": 1
+  },
+  {
+   "default": "Savings Charges",
+   "depends_on": "eval:doc.transaction_type_name == \"Apply Charge\"",
+   "fieldname": "charge_type",
+   "fieldtype": "Link",
+   "label": "Charge Type",
+   "mandatory_depends_on": "eval:doc.transaction_type_name == \"Apply Charge\"",
+   "options": "DocType",
+   "read_only_depends_on": "eval:doc.transaction_type_name != \"Apply Charge\""
+  },
+  {
+   "default": "0",
+   "fieldname": "is_inter_branch",
+   "fieldtype": "Check",
+   "label": "Is Inter Branch"
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "label": "External Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "accounting_dimensions_section",
+   "fieldtype": "Section Break",
+   "label": "Accounting Dimensions"
+  },
+  {
+   "fieldname": "dimension_col_break",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_account",
+   "fieldtype": "Link",
+   "label": "client_account",
+   "options": "Savings Account"
+  },
+  {
+   "default": "0",
+   "fieldname": "flagged",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Flagged",
+   "read_only": 1
+  },
+  {
+   "fieldname": "useridold",
+   "fieldtype": "Data",
+   "label": "useridold"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Saving Transaction",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "is_import",
+   "fieldtype": "Data",
+   "label": "is_import"
+  },
+  {
+   "fieldname": "fees_total",
+   "fieldtype": "Int",
+   "label": "fees_total"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "reason"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "User",
+   "options": "User"
+  }
+ ],
+ "in_create": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-03 07:50:38.925682",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Saving Transaction",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_preview_popup": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

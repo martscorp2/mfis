@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:50:01.683510",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:50:01.683510",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "tax-summary",
+ "owner": "Administrator",
+ "page_name": "tax-summary",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Tax Summary"
+}

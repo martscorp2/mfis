@@ -1,0 +1,26 @@
+{
+ "add_total_row": 1,
+ "columns": [],
+ "creation": "2023-04-24 14:02:06.608710",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2023-04-24 18:34:37.986988",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Expected Repayments for",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Loan  Repayment Schedules",
+ "report_name": "Expected Repayments for",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-05-07 15:49:54.690935",
+ "disable_prepared_report": 1,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "FromDate",
+   "fieldtype": "Datetime",
+   "label": "From Date",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "ToDate",
+   "fieldtype": "Datetime",
+   "label": "To Date",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "TransactionType",
+   "fieldtype": "Select",
+   "label": "Transaction Type",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2025-03-08 20:50:52.787468",
+ "modified_by": "Administrator",
+ "module": "Banking",
+ "name": "Float certificate",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Banking Account",
+ "report_name": "Float certificate",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Supervisor"
+  },
+  {
+   "role": "Teller"
+  },
+  {
+   "role": "System Manager"
+  }
+ ]
+}

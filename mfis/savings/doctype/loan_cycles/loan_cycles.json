@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:LN-C{###}",
+ "creation": "2024-08-10 12:29:48.280122",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "loan",
+  "account_holder_name",
+  "start_triggered_by",
+  "balance_on_start",
+  "balance_on_close",
+  "interest_rate",
+  "column_break_sypae",
+  "status",
+  "start_date",
+  "stop_date",
+  "total_interest_collected",
+  "total_annual_savings",
+  "end_triggered_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Clients Name"
+  },
+  {
+   "fieldname": "start_triggered_by",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Start Triggered by",
+   "options": "Loan Disbursment\nNew Cycle",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "balance_on_start",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Principle Issues"
+  },
+  {
+   "default": "0",
+   "fieldname": "balance_on_close",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Interest Expected"
+  },
+  {
+   "fieldname": "interest_rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Interest rate"
+  },
+  {
+   "fieldname": "column_break_sypae",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Status",
+   "options": "Running\nclosed"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Start date"
+  },
+  {
+   "fieldname": "stop_date",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Stop date"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_interest_collected",
+   "fieldtype": "Float",
+   "label": "Total interest collected"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_annual_savings",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Total Annual Savings"
+  },
+  {
+   "fieldname": "end_triggered_by",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "End Triggered By",
+   "options": "\nLoan Closure\nBad Loans"
+  },
+  {
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Loan",
+   "options": "Loan Application Plus"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-08-10 13:48:44.983863",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Loan cycles",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

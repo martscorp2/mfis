@@ -1,0 +1,155 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:LN-RSD-{loan}-{####}",
+ "creation": "2023-04-04 22:24:34.270842",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "loan",
+  "rescheduled_on_date",
+  "from_date",
+  "change_repayment_date",
+  "rescheduled_first_payment_date",
+  "adjust_interest_rate",
+  "interest_rate",
+  "column_break_7",
+  "add_extra_installments",
+  "extra_installments",
+  "introduce_grace_periods",
+  "grace_on_principal",
+  "grace_on_interest",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Loan",
+   "options": "Loan Application Plus",
+   "reqd": 1
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Reschedule from installment on",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "change_repayment_date",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Change Repayment Date",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "adjust_interest_rate",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Adjust Interest Rate",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.adjust_interest_rate === 1",
+   "fetch_from": "loan.interest_rate",
+   "fetch_if_empty": 1,
+   "fieldname": "interest_rate",
+   "fieldtype": "Float",
+   "label": "Interest Rate",
+   "mandatory_depends_on": "eval:doc.adjust_interest_rate === 1"
+  },
+  {
+   "default": "0",
+   "fieldname": "add_extra_installments",
+   "fieldtype": "Check",
+   "label": "Add Extra Installments",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.add_extra_installments === 1",
+   "fieldname": "extra_installments",
+   "fieldtype": "Int",
+   "label": "Extra Installments",
+   "mandatory_depends_on": "eval:doc.add_extra_installments === 1"
+  },
+  {
+   "default": "0",
+   "fieldname": "introduce_grace_periods",
+   "fieldtype": "Check",
+   "label": "Introduce Grace Periods",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Loan Reschedule",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.introduce_grace_periods === 1",
+   "fieldname": "grace_on_principal",
+   "fieldtype": "Int",
+   "label": "Grace On Principal Payment",
+   "mandatory_depends_on": "eval:doc.introduce_grace_periods === 1"
+  },
+  {
+   "depends_on": "eval:doc.introduce_grace_periods === 1",
+   "fieldname": "grace_on_interest",
+   "fieldtype": "Int",
+   "label": "Grace On Interest Payment",
+   "mandatory_depends_on": "eval:doc.introduce_grace_periods === 1"
+  },
+  {
+   "depends_on": "eval:doc.change_repayment_date === 1",
+   "fieldname": "rescheduled_first_payment_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "mandatory_depends_on": "eval:doc.change_repayment_date === 1"
+  },
+  {
+   "fieldname": "rescheduled_on_date",
+   "fieldtype": "Date",
+   "label": "Rescheduled On",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-06-20 09:30:02.697325",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Loan Reschedule",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

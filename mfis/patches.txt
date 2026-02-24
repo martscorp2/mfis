@@ -1,0 +1,11 @@
+[pre_model_sync]
+# Patches added in this section will be executed before doctypes are migrated
+# Read docs to understand patches: https://frappeframework.com/docs/v14/user/en/database-migrations
+
+[post_model_sync]
+# Patches added in this section will be executed after doctypes are migrated
+# mfis.patches.create_saving_products #2024-02-02
+mfis.patches.migrate_charges
+mfis.patches.create_loan_products
+mfis.patches.create_default_banks
+mfis.patches.create_accounting_rules

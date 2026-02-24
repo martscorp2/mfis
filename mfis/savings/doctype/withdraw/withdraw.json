@@ -1,0 +1,676 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2023-03-04 11:17:19.599992",
+ "default_view": "List",
+ "description": "Deposit Transaction Form",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "branch",
+  "account",
+  "client_name",
+  "account_number",
+  "client_type",
+  "account_branch",
+  "denominations",
+  "get_total",
+  "posting_date",
+  "user",
+  "savings_id",
+  "column_break_4",
+  "currency",
+  "is_representative",
+  "representative",
+  "amount",
+  "balance_on_account",
+  "company",
+  "amended_from",
+  "allow_charges",
+  "transaction",
+  "fees_total",
+  "signatories",
+  "mobile",
+  "otp_code",
+  "confirm_otp",
+  "reason",
+  "by_pass_otp",
+  "photo2",
+  "photo3",
+  "photo4",
+  "status",
+  "recent_transactions",
+  "column_break_7iphg",
+  "photo",
+  "holder_2",
+  "holder_3",
+  "column_break_njnxh",
+  "signature",
+  "signature_2",
+  "signature_3",
+  "column_break_ny1in",
+  "print_btn",
+  "id_card",
+  "print_id_2",
+  "id_card_2",
+  "print_id_3",
+  "id_card_3",
+  "section_break_uzmdf",
+  "photo_rep",
+  "column_break_9866n",
+  "mobile_rep",
+  "signature_rep",
+  "column_break_rujuc",
+  "id_card_rep",
+  "photo5",
+  "photo6",
+  "photo7",
+  "photo8",
+  "photo9",
+  "photo10",
+  "photo11",
+  "photo12",
+  "photo13",
+  "photo14",
+  "photo15",
+  "photo16",
+  "signing_mandate_tab",
+  "signing_mandate2",
+  "signing_mandate",
+  "transaction_edit_tab",
+  "old_amount",
+  "org_date",
+  "reason_for_modification",
+  "column_break_qubx8",
+  "flagged",
+  "child_transaction",
+  "last_dt",
+  "last_de"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Account",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Amount",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.client_type == \"Client\"",
+   "fieldname": "is_representative",
+   "fieldtype": "Check",
+   "label": "Is Representative",
+   "reqd": 1
+  },
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Datetime",
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Withdraw",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_charges",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Allow Charges",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.client_name",
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Client Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.branch",
+   "fieldname": "account_branch",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Account Branch",
+   "options": "Branch",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "transaction",
+   "fieldtype": "Link",
+   "label": "Transaction",
+   "options": "Saving Transaction",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "flagged",
+   "fieldtype": "Check",
+   "label": "Flagged"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "fees_total",
+   "fieldtype": "Float",
+   "label": "Fees Total",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.client_type == \"Group\"",
+   "fieldname": "signatories",
+   "fieldtype": "Table",
+   "label": "Signatories",
+   "mandatory_depends_on": "eval:doc.client_type == \"Group\"",
+   "options": "Withdraw Representative"
+  },
+  {
+   "fetch_from": "account.client_type",
+   "fieldname": "client_type",
+   "fieldtype": "Data",
+   "label": "Client Type",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:(doc.is_representative === 1)",
+   "fieldname": "representative",
+   "fieldtype": "Link",
+   "label": "Representative",
+   "mandatory_depends_on": "eval:(doc.is_representative === 1)",
+   "options": "Account Representative"
+  },
+  {
+   "default": "UWEZO FINANCIAL SERVICES LTD",
+   "fetch_from": "account_branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Text",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Mobile",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "signature",
+   "fieldtype": "Image",
+   "label": "Signature 1",
+   "options": "photo3"
+  },
+  {
+   "columns": 6,
+   "fieldname": "photo",
+   "fieldtype": "Image",
+   "label": "Holder 1",
+   "max_height": "100px",
+   "options": "photo2",
+   "print_width": "100px",
+   "width": "100px"
+  },
+  {
+   "fieldname": "id_card",
+   "fieldtype": "Image",
+   "label": "ID Card 1",
+   "options": "photo4"
+  },
+  {
+   "fieldname": "photo_rep",
+   "fieldtype": "Image",
+   "label": "Photo_Rep",
+   "options": "photo5"
+  },
+  {
+   "fieldname": "mobile_rep",
+   "fieldtype": "Data",
+   "label": "Account agent's Mobile"
+  },
+  {
+   "fieldname": "signature_rep",
+   "fieldtype": "Image",
+   "label": "Signature_Rep",
+   "options": "photo6"
+  },
+  {
+   "fieldname": "id_card_rep",
+   "fieldtype": "Image",
+   "label": "ID Card_Rep",
+   "options": "photo7"
+  },
+  {
+   "fieldname": "otp_code",
+   "fieldtype": "Int",
+   "label": "OTP Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "photo2",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "photo2"
+  },
+  {
+   "fieldname": "photo3",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "photo3"
+  },
+  {
+   "fieldname": "photo4",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "photo4"
+  },
+  {
+   "fieldname": "confirm_otp",
+   "fieldtype": "Button",
+   "label": "Confirm Otp"
+  },
+  {
+   "fieldname": "denominations",
+   "fieldtype": "Table",
+   "label": "Denominations",
+   "options": "Denominations",
+   "reqd": 1
+  },
+  {
+   "fieldname": "get_total",
+   "fieldtype": "Button",
+   "label": "Get Total"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "status",
+   "options": "Pending\nApproved\nRejected\nReviewed"
+  },
+  {
+   "fieldname": "recent_transactions",
+   "fieldtype": "Table",
+   "label": "Recent Transactions",
+   "options": "recent_transactions"
+  },
+  {
+   "fieldname": "section_break_uzmdf",
+   "fieldtype": "Tab Break",
+   "label": "Account Agent's Idetification"
+  },
+  {
+   "fieldname": "column_break_7iphg",
+   "fieldtype": "Tab Break",
+   "label": "Account Holders Idetification"
+  },
+  {
+   "fieldname": "print_btn",
+   "fieldtype": "Button",
+   "label": "Print Id 1"
+  },
+  {
+   "fieldname": "photo5",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo5"
+  },
+  {
+   "fieldname": "photo6",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo6"
+  },
+  {
+   "fieldname": "photo7",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo7"
+  },
+  {
+   "fieldname": "column_break_9866n",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rujuc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_njnxh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ny1in",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "by_pass_otp",
+   "fieldtype": "Button",
+   "label": "By Pass OTP"
+  },
+  {
+   "fieldname": "signing_mandate_tab",
+   "fieldtype": "Tab Break",
+   "label": "Signing Mandate"
+  },
+  {
+   "fieldname": "signing_mandate",
+   "fieldtype": "Text Editor",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Signing Mandate"
+  },
+  {
+   "fieldname": "holder_2",
+   "fieldtype": "Image",
+   "label": "Holder 2",
+   "options": "photo8"
+  },
+  {
+   "fieldname": "photo8",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo8"
+  },
+  {
+   "fieldname": "photo9",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo9"
+  },
+  {
+   "fieldname": "photo10",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo10"
+  },
+  {
+   "fieldname": "photo11",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo11"
+  },
+  {
+   "fieldname": "photo12",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo12"
+  },
+  {
+   "fieldname": "photo13",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo13"
+  },
+  {
+   "fieldname": "photo14",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo14"
+  },
+  {
+   "fieldname": "photo15",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo15"
+  },
+  {
+   "fieldname": "photo16",
+   "fieldtype": "Attach",
+   "hidden": 1,
+   "label": "photo16"
+  },
+  {
+   "fieldname": "signature_2",
+   "fieldtype": "Image",
+   "label": "Signature 2",
+   "options": "photo9"
+  },
+  {
+   "fieldname": "print_id_2",
+   "fieldtype": "Button",
+   "label": "Print Id 2"
+  },
+  {
+   "fieldname": "id_card_2",
+   "fieldtype": "Image",
+   "label": "ID Card 2",
+   "options": "photo10"
+  },
+  {
+   "fieldname": "print_id_3",
+   "fieldtype": "Button",
+   "label": "Print Id 3"
+  },
+  {
+   "fieldname": "id_card_3",
+   "fieldtype": "Image",
+   "label": "ID Card 3",
+   "options": "photo13"
+  },
+  {
+   "fieldname": "signature_3",
+   "fieldtype": "Image",
+   "label": "Signature 3",
+   "options": "photo12"
+  },
+  {
+   "fieldname": "holder_3",
+   "fieldtype": "Image",
+   "label": "Holder 3",
+   "options": "photo11"
+  },
+  {
+   "fieldname": "signing_mandate2",
+   "fieldtype": "Select",
+   "label": "Signing Mandate",
+   "options": "Anyone to Sign\nAny Two to Sign\nAny Three to Sign\nOthers Please Specify"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "label": "Reason For Editing"
+  },
+  {
+   "fieldname": "transaction_edit_tab",
+   "fieldtype": "Tab Break",
+   "label": "Transaction Edit"
+  },
+  {
+   "fieldname": "old_amount",
+   "fieldtype": "Data",
+   "label": "Old Amount"
+  },
+  {
+   "fieldname": "reason_for_modification",
+   "fieldtype": "Data",
+   "label": "Reason for Modification"
+  },
+  {
+   "fieldname": "column_break_qubx8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "child_transaction",
+   "fieldtype": "Data",
+   "label": "Child Transaction"
+  },
+  {
+   "fieldname": "org_date",
+   "fieldtype": "Data",
+   "label": "Org Date"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "User",
+   "options": "User"
+  },
+  {
+   "depends_on": "eval: (doc.account_number)\r\n",
+   "fieldname": "account_number",
+   "fieldtype": "Data",
+   "label": "Account Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_on_account",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Balance On Account",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "savings_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "savings_id",
+   "options": "Saving Transaction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_dt",
+   "fieldtype": "Data",
+   "label": "last_dt"
+  },
+  {
+   "fieldname": "last_de",
+   "fieldtype": "Data",
+   "label": "last_de"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-01-29 19:51:38.234683",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Withdraw",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Teller",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Agent",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Relationship Officer",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

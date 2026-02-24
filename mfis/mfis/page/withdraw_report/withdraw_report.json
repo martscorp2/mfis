@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:49:38.594553",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:49:38.594553",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "withdraw-report",
+ "owner": "Administrator",
+ "page_name": "withdraw-report",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Withdraw Report"
+}

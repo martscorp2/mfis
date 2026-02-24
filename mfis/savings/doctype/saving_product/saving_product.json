@@ -1,0 +1,444 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:product_name",
+ "creation": "2022-11-15 11:41:24.571474",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "product_name",
+  "company",
+  "branch",
+  "is_joint_account",
+  "short_name",
+  "code",
+  "description",
+  "fixed_account_settings_column",
+  "is_fixed",
+  "depositfees",
+  "withdrawfee",
+  "acc",
+  "acc2",
+  "customer_balance_account",
+  "deposit_fees_receivable",
+  "is_fixed2",
+  "monthly_fees",
+  "monthly_fees_account",
+  "monthly_fees_receivable",
+  "penalty_charges",
+  "penalty_account",
+  "when_is_the_interest_paid",
+  "interest_rate",
+  "cycle_period",
+  "section_break_6",
+  "nominal_annual_interest_rate",
+  "interest_calculation_type",
+  "interest_posting_period_type",
+  "column_break_8",
+  "interest_compounding_period_type",
+  "interest_calculation_days_in_year_type",
+  "section_break_12",
+  "minbalance_for_interest_calculation",
+  "lockin_period_frequency",
+  "column_break_15",
+  "lockin_period_frequency_type",
+  "withdrawal_fee_for_transfers",
+  "section_break_18",
+  "allow_overdraft",
+  "enforce_min_required_balance",
+  "min_required_opening_balance",
+  "column_break_21",
+  "overdraft_limit",
+  "overdraft_interest_rate",
+  "min_required_balance",
+  "external_number",
+  "section_break_26",
+  "withhold_tax",
+  "column_break_28",
+  "tax_group_id",
+  "accounts_tab",
+  "branch_accounts",
+  "charges_tab",
+  "product_charges",
+  "charge_sheet_column",
+  "charge_sheet"
+ ],
+ "fields": [
+  {
+   "description": "The name of the product offering.",
+   "fieldname": "product_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Shortname associated with a saving product.\nAn abbreviated version of the name, used in reports or menus where space is limited.",
+   "fieldname": "short_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Short Name",
+   "reqd": 1
+  },
+  {
+   "description": "A description of the product offering.",
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "default": "0",
+   "description": "The default interest rate set when creating savings accounts of this type of product. e.g. 5% Per year - It number here is always expressed as the Nominal APR.",
+   "fieldname": "nominal_annual_interest_rate",
+   "fieldtype": "Float",
+   "label": "Nominal Annual Interest Rate",
+   "precision": "4"
+  },
+  {
+   "description": "The period at which the interest rate is compounded. Daily, Monthly (at end of the month)",
+   "fieldname": "interest_compounding_period_type",
+   "fieldtype": "Select",
+   "label": "Interest Compounding Period Type",
+   "options": "Daily\nWeekly\nMonthly\nBiannual\nAnnual"
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "The interest calculation method used: Daily Balance or Average Daily Balance",
+   "fieldname": "interest_calculation_type",
+   "fieldtype": "Select",
+   "label": "Interest Calculation Type",
+   "options": "Daily Balance\nAverage Daily Balance"
+  },
+  {
+   "description": "The setting for number of days in year to use: 360=360 Days, 365=365 Days",
+   "fieldname": "interest_calculation_days_in_year_type",
+   "fieldtype": "Select",
+   "label": "Interest Calculation Days In Year Type",
+   "options": "365\n360"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "description": "Optional: If provided, sets the minimum deposit amount required to open a savings account e.g. 2,000",
+   "fieldname": "min_required_opening_balance",
+   "fieldtype": "Float",
+   "label": "Min Required Opening Balance",
+   "precision": "0"
+  },
+  {
+   "default": "0",
+   "description": "Optional: If provided, used along with lockinPeriodFrequencyType to indicate the length of time that the savings account is 'locked in' and withdrawals are not allowed. e.g. 6 Months",
+   "fieldname": "lockin_period_frequency",
+   "fieldtype": "Int",
+   "label": "Lockin Period Frequency"
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Optional: If provided, used along with lockinPeriodFrequency to indicate the length of time that the savings account is 'locked in' and withdrawals are not allowed. Days, Weeks, Months, Years e.g. 6 Months",
+   "fieldname": "lockin_period_frequency_type",
+   "fieldtype": "Select",
+   "label": "Lockin Period Frequency Type",
+   "options": "Days\nWeeks\nMonths\nYears"
+  },
+  {
+   "default": "0",
+   "description": "Optional: Used along with the withdrawal fee amount to indicate whether the withdrawal fee should be applied to the account for account transfers.",
+   "fieldname": "withdrawal_fee_for_transfers",
+   "fieldtype": "Check",
+   "label": "Withdrawal Fee For Transfers"
+  },
+  {
+   "fieldname": "section_break_18",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "description": "Optional: If provided, depending on the value mark the savings account as overdraft account",
+   "fieldname": "allow_overdraft",
+   "fieldtype": "Check",
+   "label": "Allow Overdraft"
+  },
+  {
+   "default": "0",
+   "description": "Optional: If provided, sets the maximum allowed overdraft amount for a savings account e.g. 5,000 else set the limit as zero",
+   "fieldname": "overdraft_limit",
+   "fieldtype": "Float",
+   "label": "Overdraft Limit",
+   "precision": "0"
+  },
+  {
+   "default": "0",
+   "description": "Optional: If provided, the balance must be greater than provided value for calculation of interest e.g. 5,000",
+   "fieldname": "minbalance_for_interest_calculation",
+   "fieldtype": "Float",
+   "label": "Min Balance For Interest Calculation",
+   "precision": "0"
+  },
+  {
+   "fieldname": "column_break_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "description": "Optional: If set to true, validates that the account balance does not fall below minRequiredBalance",
+   "fieldname": "enforce_min_required_balance",
+   "fieldtype": "Check",
+   "label": "Enforce Min Required Balance"
+  },
+  {
+   "default": "5000",
+   "description": "Optional: If provided, sets an indicator of the minimum required balance of the savings accounts e.g. 5,000 else set the limit as zero. Note that enforceMinRequiredBalance determines if the minimum required balance is enforced",
+   "fieldname": "min_required_balance",
+   "fieldtype": "Float",
+   "label": "Min Required Balance",
+   "precision": "0"
+  },
+  {
+   "fieldname": "section_break_26",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "description": "Optional: If provided, sets an indicator for applying withhold tax on interest posting for savings account",
+   "fieldname": "withhold_tax",
+   "fieldtype": "Check",
+   "label": "Withhold Tax"
+  },
+  {
+   "fieldname": "column_break_28",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_group_id",
+   "fieldtype": "Data",
+   "label": "Tax Group Id"
+  },
+  {
+   "fieldname": "interest_posting_period_type",
+   "fieldtype": "Select",
+   "label": "Interest Posting Period Type",
+   "options": "Monthly\nBiannual\nAnnually"
+  },
+  {
+   "default": "0",
+   "fieldname": "overdraft_interest_rate",
+   "fieldtype": "Float",
+   "label": "Overdraft Interest Rate",
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "code",
+   "fieldtype": "Int",
+   "label": "Code",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_joint_account",
+   "fieldtype": "Check",
+   "label": "Is Joint Account"
+  },
+  {
+   "fieldname": "accounts_tab",
+   "fieldtype": "Tab Break",
+   "label": "Accounts"
+  },
+  {
+   "fieldname": "branch_accounts",
+   "fieldtype": "Table",
+   "label": "Branch Accounts",
+   "options": "Saving Product Accounts"
+  },
+  {
+   "fieldname": "charges_tab",
+   "fieldtype": "Tab Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "product_charges",
+   "fieldtype": "Table",
+   "label": "Charges",
+   "options": "Saving Product Charge"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "external_number",
+   "fieldtype": "Data",
+   "label": "External Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "monthly_fees",
+   "fieldtype": "Float",
+   "in_standard_filter": 1,
+   "label": "Monthly Fees"
+  },
+  {
+   "fieldname": "monthly_fees_account",
+   "fieldtype": "Link",
+   "label": "Monthly Fees Account",
+   "options": "Account"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_fixed",
+   "fieldtype": "Check",
+   "label": " Is Fixed"
+  },
+  {
+   "fieldname": "penalty_charges",
+   "fieldtype": "Link",
+   "label": "Penalty Charges withdraw",
+   "options": "Charge"
+  },
+  {
+   "fieldname": "penalty_account",
+   "fieldtype": "Link",
+   "label": "Penalty Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "fixed_account_settings_column",
+   "fieldtype": "Column Break",
+   "label": "Fixed account Settings"
+  },
+  {
+   "default": "End of Fixed account",
+   "fieldname": "when_is_the_interest_paid",
+   "fieldtype": "Select",
+   "label": "When is the interest paid ",
+   "options": "End of Fixed account\nMonthly\nWeekly"
+  },
+  {
+   "default": "1",
+   "fieldname": "interest_rate",
+   "fieldtype": "Float",
+   "label": "Interest Rate%"
+  },
+  {
+   "default": "365",
+   "fieldname": "cycle_period",
+   "fieldtype": "Select",
+   "label": "Cycle Period (Days)",
+   "options": "365\n360\n180"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_fixed2",
+   "fieldtype": "Check",
+   "label": "Staff Account"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer_balance_account",
+   "fieldtype": "Link",
+   "label": "customer_balance_account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "deposit_fees_receivable",
+   "fieldtype": "Link",
+   "label": "deposit_fees_receivable",
+   "options": "Account"
+  },
+  {
+   "fieldname": "monthly_fees_receivable",
+   "fieldtype": "Link",
+   "label": "monthly_fees_receivable",
+   "options": "Account"
+  },
+  {
+   "fieldname": "acc",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Account Opening",
+   "options": "Account"
+  },
+  {
+   "fieldname": "depositfees",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Deposit Fees",
+   "options": "Account"
+  },
+  {
+   "fieldname": "withdrawfee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Withdraw Fees",
+   "options": "Account"
+  },
+  {
+   "fieldname": "acc2",
+   "fieldtype": "Link",
+   "label": "Account Receivable",
+   "options": "Account"
+  },
+  {
+   "fieldname": "charge_sheet_column",
+   "fieldtype": "Tab Break",
+   "label": "Charge Sheet"
+  },
+  {
+   "fieldname": "charge_sheet",
+   "fieldtype": "Table",
+   "label": "Charge Sheet",
+   "options": "Charge Sheet"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Savings Account",
+   "link_fieldname": "saving_product"
+  }
+ ],
+ "modified": "2025-10-02 13:17:06.939513",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Saving Product",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [],
+ "search_fields": "product_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "product_name"
+}

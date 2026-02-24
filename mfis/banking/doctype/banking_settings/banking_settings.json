@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2023-04-12 17:31:07.996446",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "use_float",
+  "allow_overdraw",
+  "maximum_overdraw",
+  "exception_role",
+  "column_break_n3hd3",
+  "default_cash_account",
+  "default_bank_account",
+  "default_loan_fund"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "use_float",
+   "fieldtype": "Check",
+   "label": "Use Float"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_overdraw",
+   "fieldtype": "Check",
+   "label": "Allow Overdraw"
+  },
+  {
+   "fieldname": "maximum_overdraw",
+   "fieldtype": "Float",
+   "label": "Maximum Overdraw"
+  },
+  {
+   "fieldname": "default_cash_account",
+   "fieldtype": "Link",
+   "label": "Default Cash Account",
+   "options": "Banking Account"
+  },
+  {
+   "fieldname": "default_bank_account",
+   "fieldtype": "Link",
+   "label": "Default Bank Account",
+   "options": "Banking Account"
+  },
+  {
+   "default": "System Manager",
+   "fieldname": "exception_role",
+   "fieldtype": "Link",
+   "label": "Exception Role",
+   "options": "Role"
+  },
+  {
+   "fieldname": "default_loan_fund",
+   "fieldtype": "Link",
+   "label": "Default Loan Fund",
+   "options": "Banking Account"
+  },
+  {
+   "fieldname": "column_break_n3hd3",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2023-05-24 15:22:32.767425",
+ "modified_by": "Administrator",
+ "module": "Banking",
+ "name": "Banking Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

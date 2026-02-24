@@ -1,0 +1,18 @@
+<div class="patient-history-sidebar">
+    <div class="patient-intro">
+		{% if client_name %}
+		<p class="bold"> {%=__("Client Name: ") %} </p>
+        <p>{{client_name}}</p>
+		{% endif %}
+		{% if loan_account %}
+		<p class="bold"> {%=__("Loan: ") %}</p>
+        <p>{{loan_account}}</p>
+		{% endif %}
+        {% if principal %}
+		<p class="bold">{%=__("Credit Officer: ") %}</p>
+        <p>N/A</p>
+		{% endif %}
+	</div>
+    <div class="patient-details">
+    </div>
+</div>

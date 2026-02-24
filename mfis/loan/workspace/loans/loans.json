@@ -1,0 +1,215 @@
+{
+ "charts": [
+  {
+   "chart_name": "Daily Sms Usage",
+   "label": "Loan Status"
+  }
+ ],
+ "content": "[{\"id\":\"a889O3JrOu\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Loans &amp; Transactions</span>\",\"col\":12}},{\"id\":\"N_lyYMihuD\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Arrears\",\"col\":4}},{\"id\":\"eK_GltIuK5\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Repayments\",\"col\":4}},{\"id\":\"ehJm9jaBWN\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":4}},{\"id\":\"PTIEjDEEaQ\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"0kBfDj_cOc\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"EXo5w2_mFr\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"All Loans\",\"col\":3}},{\"id\":\"XIimRa0u0w\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Active Loans\",\"col\":3}},{\"id\":\"NLMGSQiKp6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Closed Loans\",\"col\":3}},{\"id\":\"_UUnXQjhub\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"BrXkp7OeXU\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Disbursement\",\"col\":3}},{\"id\":\"jSjalJcarV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Penalty II\",\"col\":3}},{\"id\":\"u7ugzvRNmH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Repayment\",\"col\":3}},{\"id\":\"SLqwO_W0HO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Simulator\",\"col\":3}},{\"id\":\"XHg9NiC4zN\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Working Days Settings\",\"col\":3}},{\"id\":\"fx7mJOIRVk\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Savings To Loan Transfer\",\"col\":3}},{\"id\":\"aZp9Ywx53B\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Closure II\",\"col\":3}},{\"id\":\"I99e6hpbJ4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Transaction II\",\"col\":3}},{\"id\":\"DlR8ymERYP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Transaction Reversal\",\"col\":3}},{\"id\":\"moHrX9lMbN\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Loan Closure Temp\",\"col\":3}},{\"id\":\"p8QGbfx3oY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Reinstate Disbursement\",\"col\":3}},{\"id\":\"VBDj6pRSmJ\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Loan Status\",\"col\":12}}]",
+ "creation": "2022-12-22 13:51:20.524585",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "sort",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Loans",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Settings",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Loan Products",
+   "link_count": 0,
+   "link_to": "Loan Product",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Loan Charges",
+   "link_count": 0,
+   "link_to": "Loan Charge",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-01-07 16:10:35.843788",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Loans",
+ "number_cards": [
+  {
+   "label": "Arrears",
+   "number_card_name": "Arrears2"
+  },
+  {
+   "label": "Repayments",
+   "number_card_name": "Daily Recovered"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Agent"
+  },
+  {
+   "role": "Teller"
+  },
+  {
+   "role": "Supervisor"
+  },
+  {
+   "role": "Credit Manager"
+  },
+  {
+   "role": "Credit Officer"
+  },
+  {
+   "role": "Assistant Accountant"
+  },
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "Branch Supervisor"
+  },
+  {
+   "role": "Customer Care"
+  },
+  {
+   "role": "Risk Manager"
+  }
+ ],
+ "sequence_id": 7.0,
+ "shortcuts": [
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Closed Loans",
+   "link_to": "Loan Application Plus",
+   "stats_filter": "[[\"Loan Application Plus\",\"status\",\"=\",\"Closed Loan\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Reinstate Disbursement",
+   "link_to": "Insert Disburserment",
+   "stats_filter": "[[\"Insert Disburserment\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Transaction Reversal",
+   "link_to": "Loan Reconcile",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Closure Temp",
+   "link_to": "Loan Closure Temp",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Active Loans",
+   "link_to": "Loan Application Plus",
+   "stats_filter": "[[\"Loan Application Plus\",\"status\",\"!=\",\"Closed Loan\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Loan Transaction II",
+   "link_to": "Loan Transaction2",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Closure II",
+   "link_to": "Loan Closure II",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Simulator",
+   "link_to": "loan-simulator2",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "All Loans",
+   "link_to": "Loan Application Plus",
+   "stats_filter": "[[\"Loan Application Plus\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Disbursement",
+   "link_to": "Loan Disbursement",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Penalty II",
+   "link_to": "Loan Penalty II",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Savings To Loan Transfer",
+   "link_to": "Savings To Loan Transfer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Loan Repayment",
+   "link_to": "Loan Repayment",
+   "stats_filter": "[[\"Loan Repayment\",\"flagged\",\"=\",0,false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Working Days Settings",
+   "link_to": "Calender Settings",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Loans"
+}

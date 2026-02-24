@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:29:55.999663",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:29:55.999663",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "daily-loan-deposit",
+ "owner": "Administrator",
+ "page_name": "daily-loan-deposit",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Daily Loan Deposit"
+}

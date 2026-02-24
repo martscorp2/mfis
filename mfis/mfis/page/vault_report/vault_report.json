@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-08-14 09:38:49.070020",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-11-20 12:35:30.577845",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "vault-report",
+ "owner": "Administrator",
+ "page_name": "vault-report",
+ "roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Assistant Accountant"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Vault Report"
+}

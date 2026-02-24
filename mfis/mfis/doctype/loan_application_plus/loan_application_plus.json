@@ -1,0 +1,976 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:99{branch}1{#####}",
+ "creation": "2024-06-08 08:52:04.591617",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_details_tab",
+  "branch",
+  "clients",
+  "title",
+  "gender",
+  "first_name",
+  "last_name",
+  "middle_name",
+  "status",
+  "registered",
+  "column_break_xk3gy",
+  "date_of_birth",
+  "mobile_contacts",
+  "client_name",
+  "account_number",
+  "company",
+  "loan_details_tab",
+  "loan_type",
+  "loan_tenure",
+  "loan_interest",
+  "collection_fees",
+  "loan_interest_expected",
+  "grace_period_on_disbursment",
+  "installments",
+  "savings_portfolio",
+  "is_cash_loan",
+  "column_break_yyyut",
+  "payment_intervals",
+  "approved_principle",
+  "loan_fees_payment_date",
+  "principal",
+  "loan_purpose",
+  "expected_maturity_date",
+  "expected_first_payment",
+  "expected_disbursement_date",
+  "disbursedon",
+  "closure_date",
+  "loan_portfolio",
+  "loan_security_tab",
+  "cash_collateral",
+  "section_break_jvioy",
+  "land_column",
+  "land_title_details",
+  "location_of_land",
+  "block",
+  "land_at",
+  "districtland",
+  "in_names_of",
+  "land_location",
+  "car_log_book_column",
+  "regnumber",
+  "dateofregistration",
+  "make",
+  "manufactures_model",
+  "engine_number",
+  "chassis_number",
+  "current_owner",
+  "column_break_bowhe",
+  "purchaseddate",
+  "purchase_price",
+  "boudaries_of_the_land",
+  "location_of_land3",
+  "google_codenate",
+  "current_land_owner",
+  "column_break_dsin5",
+  "business_stock",
+  "value_of_stock",
+  "daily_installments",
+  "section_break_irsks",
+  "amount",
+  "section_break_qdee",
+  "guarantors",
+  "business_details_tab",
+  "business_type",
+  "sector",
+  "district",
+  "business_area_name",
+  "street_name",
+  "column_break_8zidj",
+  "arcade_name",
+  "level",
+  "shop_no",
+  "is_applicant_disabled",
+  "age_of_applicant",
+  "employment_details_tab",
+  "employer_name",
+  "sector_of_employment",
+  "address_of_employer",
+  "branch_name",
+  "current_job_title",
+  "time_in_current_role",
+  "column_break_cpaze",
+  "level_of_seniority",
+  "expire_date_of_employment_contract",
+  "time_with_current_employer",
+  "salarydate",
+  "time_in_current_role_",
+  "net_monthly_salary",
+  "next_of_kin_tab",
+  "nxr",
+  "loan_cycles_tab",
+  "cycles",
+  "gaurantors_tab",
+  "loan_documents_column",
+  "loan_agreement",
+  "loan_schedule",
+  "offer_letter",
+  "official_demand_letter_1",
+  "official_demand_letter_2",
+  "column_break_hvid",
+  "total_outstanding_derived",
+  "loan_fund",
+  "is_import",
+  "client_account",
+  "external_number",
+  "working_day_settings_tab",
+  "calendar_settings",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Customer Details"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Link",
+   "label": "Title",
+   "options": "Salutation",
+   "read_only": 1
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "label": "Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "label": "Date of Birth",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_contacts",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Contacts",
+   "length": 15,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "account_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Account Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Loan Details"
+  },
+  {
+   "fieldname": "column_break_xk3gy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "loan_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Loan Product",
+   "options": "Loan Product",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loan_tenure",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Loan Tenure",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "loan_interest",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Full Interest",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_intervals",
+   "fieldtype": "Select",
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Payment Intervals",
+   "options": "Days\nWeeks\nMonths",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "loan_portfolio",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Loan Portfolio",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loan_fees_payment_date",
+   "fieldtype": "Data",
+   "label": "Loan Fees Payment Date"
+  },
+  {
+   "fieldname": "loan_purpose",
+   "fieldtype": "Data",
+   "label": "Loan Purpose"
+  },
+  {
+   "fieldname": "savings_portfolio",
+   "fieldtype": "Link",
+   "in_preview": 1,
+   "label": "Savings Portfolio",
+   "options": "Employee",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan_security_tab",
+   "fieldtype": "Tab Break",
+   "label": "Loan Security"
+  },
+  {
+   "fieldname": "column_break_yyyut",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cash_collateral",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Collateral Type",
+   "options": "\nLand Title\nCar Log Book\nLand Purchase Agreement\nCash Collateral"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Collateral Amount"
+  },
+  {
+   "fieldname": "land_title_details",
+   "fieldtype": "Data",
+   "label": "Land Title "
+  },
+  {
+   "fieldname": "location_of_land",
+   "fieldtype": "Data",
+   "label": "Plot"
+  },
+  {
+   "fieldname": "business_stock",
+   "fieldtype": "Data",
+   "label": "Stock"
+  },
+  {
+   "fieldname": "value_of_stock",
+   "fieldtype": "Data",
+   "label": "Value of Stock"
+  },
+  {
+   "fieldname": "daily_installments",
+   "fieldtype": "Data",
+   "label": "Daily Installments"
+  },
+  {
+   "fieldname": "next_of_kin_tab",
+   "fieldtype": "Tab Break",
+   "label": "Next of Kin"
+  },
+  {
+   "fieldname": "business_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Business Details"
+  },
+  {
+   "fieldname": "business_type",
+   "fieldtype": "Select",
+   "label": "Business Type",
+   "options": "\nAccounting Services\nAffiliate Marketing\nApp Development (Mobile)\nArtisanal Coffee Shop\nAuto Body Shop\nBanking\nBakery (Home-based)\nBeauty Salon/Spa\nBookkeeping Services\nBusiness Coaching\nCar Rental Business\nCar Wash/Detailing Services\nCBD Products Business\nChild Enrichment Programs\nCleaning Services\nCloud Kitchen (Ghost Kitchens)\nConsulting Services\nContent Creation (Blogging, Vlogging)\nCourier & Parcel Delivery\nCoworking Spaces\nCustom Merchandise/Print on Demand\nCybersecurity Solutions\nDaycare Centers\nDigital Marketing Agency\nDigital Product Marketplace\nDropshipping\nDrone Services (Photography, Delivery)\nE-book Publishing\nEco-Friendly Product Manufacturing\nE-commerce (Online Retail)\nEducation (Online Courses/E-learning)\nEvent Planning & Management\nEvent Rentals (Tents, Tables, etc.)\nFinancial Advisory & Planning\nFitness Coaching (Online & Offline)\nFood Delivery Service\nFood Truck Business\nFreelance Writing\nFranchise Ownership\nFurniture Manufacturing & Retail\nGraphic Design\nGreen Energy Solutions\nGym/Fitness Studio\nHandmade Craft Business\nHealth & Wellness Coaching\nHealth Food Products\nHome Health Care Services\nHome Renovation/Construction\nHuman Resources Consultancy\nInfluencer Brand Partnerships\nInfluencer Marketing\nInfluencer Talent Management\nInterior Design\nIT Support Services\nJewelry & Luxury Goods\nLandscaping Services\nLegal Consulting\nLogistics & Delivery Services\nLuxury Goods & Jewelry\nMeal Prep/Healthy Food Delivery\nMicrobrewery/Brewpub\nMobile App Startup\nMobile Car Repair\nNonprofit Organization or Charity\nOnline Coaching (Life, Career, etc.)\nOnline Course Creation\nOnline Gaming (Game Development)\nOnline Tutoring Services\nOrganic Farming/Agriculture\nOrganic Skincare & Cosmetics\nPet Care (Grooming, Sitting)\nPet Products & Supplies\nPhotography/Videography\nPodcasting\nPrivate Tutoring\nReal Estate Development\nRestaurant & Catering\nRetail Clothing Store\nSaaS (Subscription Software as a Service)\nSelf-publishing Services\nSelf-storage Facilities\nSenior Care Services\nSEO Consultancy\nSocial Media Management\nSoftware Development\nSustainable Fashion Brand\nSustainable Packaging Solutions\nTelemedicine\nTourism & Travel Agency\nTranslation Services\nTutoring Services\nSubscription Box Services\nSubscription Newsletters\nSubscription-based Content Platforms\n3D Printing Business\nVideo Editing Services\nVirtual Assistant Services\nVirtual Reality Experiences\nWeb Development\nWedding Planning Services\nWholesale Distribution"
+  },
+  {
+   "fieldname": "sector",
+   "fieldtype": "Select",
+   "label": "Sector",
+   "options": "\nAerospace\nAgriculture\nAlternative Energy\nAnimal Health\nApparel & Fashion\nArtificial Intelligence\nAutomotive\nAviation\nBanking\nBiotechnology\nBroadcasting\nBuilding Materials\nBusiness Services\nChemicals\nCloud Computing\nCommercial Real Estate\nConstruction\nConsulting\nConsumer Electronics\nConsumer Goods\nCryptocurrency\nCybersecurity\nData Analytics\nDefense\nDigital Marketing\nE-commerce\nEducation\nElectric Vehicles\nElectronics Manufacturing\nEnergy\nEngineering\nEntertainment\nEnvironmental Services\nEvent Management\nFacilities Management\nFashion Design\nFilm & Television\nFinancial Services\nFintech\nFood & Beverage\nForestry\nGaming\nGovernment Services\nGreen Energy\nHealthcare\nHealthcare Equipment\nHealthcare Services\nHospitality\nHuman Resources\nIndustrial Manufacturing\nInformation Technology (IT)\nInsurance\nInterior Design\nInternet Services\nInvestment Management\nLegal Services\nLogistics\nLuxury Goods\nMachinery\nManufacturing\nMaritime\nMedia & Publishing\nMedical Devices\nMetals & Mining\nMobile Applications\nNanotechnology\nNonprofit Organizations\nOil & Gas\nOnline Media\nPackaging\nPaper & Pulp\nPayment Solutions\nPharmaceuticals\nPrivate Equity\nProfessional Services\nPublic Relations\nPublic Sector\nReal Estate\nRenewable Energy\nResearch & Development\nRetail\nRobotics\nSafety & Security\nSaaS (Software as a Service)\nSemiconductors\nShipping\nSocial Media\nSpace Exploration\nSports & Recreation\nTechnology\nTelecommunications\nTextiles\nTourism\nTransportation\nUtilities\nVenture Capital\nVideo Games\nWarehousing\nWaste Management\nWeb Development"
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Select",
+   "label": "District",
+   "options": "\nAbim\nAdjumani\nAgago\nAlebtong\nAmolatar\nAmudat\nAmuria\nAmuru\nApac\nArua\nBudaka\nBududa\nBugiri\nBugweri\nBuhweju\nBuikwe\nBukedea\nBukomansimbi\nBukwo\nBulambuli\nBuliisa\nBundibugyo\nBunyangabu\nBushenyi\nBusia\nButaleja\nButambala\nBuvuma\nBuyende\nDokolo\nGomba\nGulu\nHoima\nIbanda\nIganga\nIsingiro\nJinja\nKaabong\nKabale\nKabarole\nKaberamaido\nKalaki\nKalangala\nKaliro\nKalungu\nKampala\nKamuli\nKamwenge\nKanungu\nKapchorwa\nKapelebyong\nKarenga\nKasanda\nKasese\nKatakwi\nKayunga\nKazo\nKibaale\nKiboga\nKibuku\nKiruhura\nKiryandongo\nKisoro\nKitagwenda\nKitgum\nKoboko\nKole\nKotido\nKumi\nKwania\nKween\nKyankwanzi\nKyegegwa\nKyenjojo\nKyotera\nLamwo\nLira\nLuuka\nLuwero\nLwengo\nLyantonde\nMadi-Okollo\nManafwa\nMaracha\nMasaka\nMasindi\nMayuge\nMbale\nMbarara\nMitooma\nMityana\nMoroto\nMoyo\nMpigi\nMubende\nMukono\nNabilatuk\nNakapiripirit\nNakaseke\nNakasongola\nNamayingo\nNamisindwa\nNamutumba\nNapak\nNebbi\nNgora\nNjeru\nNkokonjeru\nNtoroko\nNtungamo\nNwoya\nObongi\nOmoro\nOtuke\nOyam\nPader\nPakwach\nPallisa\nRakai\nRubanda\nRubirizi\nRukiga\nRukungiri\nRwampara\nSerere\nSheema\nSironko\nSoroti\nTororo\nWakiso\nYumbe\nZombo\nBugweri\nKassanda\nButebo\nKyotera\nBunyangabu\nKikuube\nNabilatuk\nKapelebyong\nMadi-Okollo\nObongi\nKarenga\nRwampara\nKitagwenda\nKalaki"
+  },
+  {
+   "fieldname": "business_area_name",
+   "fieldtype": "Data",
+   "label": "Business Area Name"
+  },
+  {
+   "fieldname": "street_name",
+   "fieldtype": "Data",
+   "label": "Street Name"
+  },
+  {
+   "fieldname": "arcade_name",
+   "fieldtype": "Data",
+   "label": "Arcade Name"
+  },
+  {
+   "fieldname": "level",
+   "fieldtype": "Data",
+   "label": "Level"
+  },
+  {
+   "fieldname": "shop_no",
+   "fieldtype": "Data",
+   "label": "Shop No."
+  },
+  {
+   "fieldname": "is_applicant_disabled",
+   "fieldtype": "Data",
+   "label": "Is Applicant Disabled?"
+  },
+  {
+   "fieldname": "age_of_applicant",
+   "fieldtype": "Data",
+   "label": "Age of Applicant"
+  },
+  {
+   "fieldname": "employment_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Employment Details"
+  },
+  {
+   "fieldname": "employer_name",
+   "fieldtype": "Data",
+   "label": "Employer Name"
+  },
+  {
+   "fieldname": "sector_of_employment",
+   "fieldtype": "Data",
+   "label": "Sector of Employment"
+  },
+  {
+   "fieldname": "address_of_employer",
+   "fieldtype": "Data",
+   "label": "Address of Employer"
+  },
+  {
+   "fieldname": "branch_name",
+   "fieldtype": "Data",
+   "label": "Branch Name"
+  },
+  {
+   "fieldname": "current_job_title",
+   "fieldtype": "Data",
+   "label": "Current Job Title"
+  },
+  {
+   "fieldname": "time_in_current_role",
+   "fieldtype": "Data",
+   "label": "Time in Current Role"
+  },
+  {
+   "fieldname": "column_break_cpaze",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "level_of_seniority",
+   "fieldtype": "Data",
+   "label": "Level of Seniority"
+  },
+  {
+   "fieldname": "expire_date_of_employment_contract",
+   "fieldtype": "Data",
+   "label": "Expire date of employment Contract"
+  },
+  {
+   "fieldname": "time_with_current_employer",
+   "fieldtype": "Data",
+   "label": "Time with Current Employer"
+  },
+  {
+   "fieldname": "time_in_current_role_",
+   "fieldtype": "Data",
+   "label": "Time in Current Role ."
+  },
+  {
+   "fieldname": "net_monthly_salary",
+   "fieldtype": "Data",
+   "label": "Net Monthly Salary"
+  },
+  {
+   "fieldname": "column_break_bowhe",
+   "fieldtype": "Column Break",
+   "label": "Land Purchase Agreement"
+  },
+  {
+   "fieldname": "column_break_8zidj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clients",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Clients",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "default": "UWEZO FINANCIAL SERVICES LTD",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "default": "10",
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "status",
+   "options": "Register\nApply For Loan\nVerify Loan\nBranch Manager Approval\nDisburse Pending\nRunning\nClosed Loan",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Gender",
+   "options": "\nMale\nFemale",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "approved_principle",
+   "fieldtype": "Float",
+   "in_preview": 1,
+   "label": "Amount Applied For",
+   "reqd": 1
+  },
+  {
+   "fieldname": "grace_period_on_disbursment",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Grace Period On Disbursement",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "gaurantors_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documents & Others"
+  },
+  {
+   "fieldname": "guarantors",
+   "fieldtype": "Table",
+   "label": "Gaurantors List",
+   "options": "loan_guarntors"
+  },
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Account Title",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_outstanding_derived",
+   "fieldtype": "Data",
+   "label": "total_outstanding_derived",
+   "read_only": 1
+  },
+  {
+   "fieldname": "expected_maturity_date",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Old Account",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan_fund",
+   "fieldtype": "Link",
+   "label": "loan_fund",
+   "options": "Loan Fund",
+   "read_only": 1
+  },
+  {
+   "fieldname": "principal",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Principle Approved",
+   "read_only": 1
+  },
+  {
+   "fieldname": "expected_first_payment",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "expected_first_payment",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_import",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "is_import"
+  },
+  {
+   "fieldname": "client_account",
+   "fieldtype": "Link",
+   "label": "client_account",
+   "options": "Savings Account",
+   "read_only": 1
+  },
+  {
+   "fieldname": "external_number",
+   "fieldtype": "Data",
+   "label": "external_number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "installments",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "label": "Installments",
+   "read_only": 1
+  },
+  {
+   "fieldname": "nxr",
+   "fieldtype": "Table",
+   "label": "Next Of Kin",
+   "options": "nextofkin"
+  },
+  {
+   "fieldname": "section_break_qdee",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "loan_documents_column",
+   "fieldtype": "Column Break",
+   "label": "Loan Documents"
+  },
+  {
+   "fieldname": "offer_letter",
+   "fieldtype": "Button",
+   "label": "Offer Letter"
+  },
+  {
+   "fieldname": "official_demand_letter_1",
+   "fieldtype": "Button",
+   "label": "First Demand Letter 1"
+  },
+  {
+   "fieldname": "official_demand_letter_2",
+   "fieldtype": "Button",
+   "label": "Second Demand Letter 2"
+  },
+  {
+   "fieldname": "column_break_hvid",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "loan_agreement",
+   "fieldtype": "Button",
+   "label": "Loan Agreement"
+  },
+  {
+   "fieldname": "loan_interest_expected",
+   "fieldtype": "Data",
+   "label": "Loan Interest Expected",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan_schedule",
+   "fieldtype": "Button",
+   "label": "Loan Schedule"
+  },
+  {
+   "fieldname": "disbursedon",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Disbursed On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "closure_date",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Closure Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "registered",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Registered",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan_cycles_tab",
+   "fieldtype": "Tab Break",
+   "label": "Loan Cycles"
+  },
+  {
+   "fieldname": "cycles",
+   "fieldtype": "Table",
+   "label": "Cycles",
+   "options": "Loan Cycles II"
+  },
+  {
+   "fieldname": "working_day_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Working Day Settings"
+  },
+  {
+   "fieldname": "calendar_settings",
+   "fieldtype": "Table",
+   "label": "Calendar Settings",
+   "options": "loan_calender",
+   "read_only": 1
+  },
+  {
+   "fieldname": "expected_disbursement_date",
+   "fieldtype": "Data",
+   "label": "expected_disbursement_date"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Loan Application Plus",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "collection_fees",
+   "fieldtype": "Float",
+   "label": "Collection Fees",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "salarydate",
+   "fieldtype": "Date",
+   "label": "Salary Payment Date"
+  },
+  {
+   "fieldname": "land_column",
+   "fieldtype": "Column Break",
+   "label": "Land"
+  },
+  {
+   "fieldname": "car_log_book_column",
+   "fieldtype": "Column Break",
+   "label": "Car Log Book"
+  },
+  {
+   "fieldname": "column_break_dsin5",
+   "fieldtype": "Column Break",
+   "label": "Business Stock"
+  },
+  {
+   "fieldname": "block",
+   "fieldtype": "Data",
+   "label": "Block"
+  },
+  {
+   "fieldname": "land_at",
+   "fieldtype": "Data",
+   "label": "Land At"
+  },
+  {
+   "fieldname": "districtland",
+   "fieldtype": "Data",
+   "label": "District"
+  },
+  {
+   "fieldname": "in_names_of",
+   "fieldtype": "Data",
+   "label": "In Names Of"
+  },
+  {
+   "fieldname": "land_location",
+   "fieldtype": "Data",
+   "label": "Land Location"
+  },
+  {
+   "fieldname": "section_break_jvioy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_irsks",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "regnumber",
+   "fieldtype": "Data",
+   "label": "Registration Number"
+  },
+  {
+   "fieldname": "dateofregistration",
+   "fieldtype": "Date",
+   "label": "Date of Registration"
+  },
+  {
+   "fieldname": "make",
+   "fieldtype": "Data",
+   "label": "Make"
+  },
+  {
+   "fieldname": "manufactures_model",
+   "fieldtype": "Data",
+   "label": "Manufacture's Model"
+  },
+  {
+   "fieldname": "engine_number",
+   "fieldtype": "Data",
+   "label": "Engine Number"
+  },
+  {
+   "fieldname": "chassis_number",
+   "fieldtype": "Data",
+   "label": "Chassis Number"
+  },
+  {
+   "fieldname": "current_owner",
+   "fieldtype": "Data",
+   "label": "Current Owner"
+  },
+  {
+   "fieldname": "purchaseddate",
+   "fieldtype": "Data",
+   "label": "Purchased From"
+  },
+  {
+   "fieldname": "purchase_price",
+   "fieldtype": "Data",
+   "label": "Purchase Price"
+  },
+  {
+   "fieldname": "boudaries_of_the_land",
+   "fieldtype": "Data",
+   "label": "Boudaries of the Land"
+  },
+  {
+   "fieldname": "location_of_land3",
+   "fieldtype": "Data",
+   "label": "Location of Land"
+  },
+  {
+   "fieldname": "google_codenate",
+   "fieldtype": "Data",
+   "label": "Google Codenate"
+  },
+  {
+   "fieldname": "current_land_owner",
+   "fieldtype": "Data",
+   "label": "Current Land Owner"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cash_loan",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Is Cash Loan",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Loan  Repayment Schedules",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Loan Transaction2",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Saving Transaction",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Savings To Loan Transfer",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Loan Note",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Loan Repayment",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Loan Penalty II",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Waive Loan II",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Write Off Loan II",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "Loan cycles",
+   "link_fieldname": "loan"
+  },
+  {
+   "link_doctype": "General Ledger II",
+   "link_fieldname": "loan"
+  }
+ ],
+ "modified": "2025-09-17 12:38:50.959068",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Loan Application Plus",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Teller",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Credit Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Credit Officer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Supervisor",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_name_in_global_search": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "client_name",
+ "track_changes": 1
+}

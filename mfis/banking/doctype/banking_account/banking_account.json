@@ -1,0 +1,195 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:account_name",
+ "creation": "2023-03-16 12:40:24.937483",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "account_name",
+  "type",
+  "branch",
+  "denominations",
+  "column_break_4",
+  "opening_balance",
+  "chart_of_account",
+  "description",
+  "active",
+  "deposits_derived",
+  "withdraws_derived",
+  "balance_derived",
+  "overdraw",
+  "section_break_f0w3h",
+  "balancecarried",
+  "column_break_pxdmq",
+  "balance_carried_monthly",
+  "column_break_ihige",
+  "balance_carried_annually"
+ ],
+ "fields": [
+  {
+   "fieldname": "account_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Account Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "Cash\nBank\nMobile Money",
+   "reqd": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "opening_balance",
+   "fieldtype": "Float",
+   "label": "Opening Balance"
+  },
+  {
+   "fieldname": "chart_of_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Chart of account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "deposits_derived",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Deposits Derived",
+   "read_only": 1
+  },
+  {
+   "fieldname": "withdraws_derived",
+   "fieldtype": "Float",
+   "label": "Withdraws Derived",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_derived",
+   "fieldtype": "Float",
+   "label": "Balance Derived",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overdraw",
+   "fieldtype": "Float",
+   "label": "Overdraw",
+   "read_only": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "denominations",
+   "fieldtype": "Table",
+   "label": "Denominations",
+   "options": "Denominations"
+  },
+  {
+   "fieldname": "balancecarried",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Balance Carried Daily",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_f0w3h",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "balance_carried_monthly",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Balance Carried Monthly",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance_carried_annually",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Balance Carried Annually",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pxdmq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ihige",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Float Purchase",
+   "link_fieldname": "from_account"
+  },
+  {
+   "link_doctype": "Float Sell",
+   "link_fieldname": "account_name"
+  }
+ ],
+ "modified": "2025-02-27 23:19:02.634592",
+ "modified_by": "Administrator",
+ "module": "Banking",
+ "name": "Banking Account",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

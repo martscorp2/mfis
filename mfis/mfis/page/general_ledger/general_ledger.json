@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 09:38:16.171846",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 09:38:16.171846",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "general-ledger",
+ "owner": "Administrator",
+ "page_name": "general-ledger",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "General Ledger"
+}

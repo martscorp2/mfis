@@ -1,0 +1,32 @@
+{
+ "cards": [
+  {
+   "card": "Sum of Credit"
+  },
+  {
+   "card": "Loan Activity"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Clients Per Branch",
+   "width": "Half"
+  },
+  {
+   "chart": "dc",
+   "width": "Half"
+  }
+ ],
+ "creation": "2022-11-11 17:10:51.503713",
+ "dashboard_name": "Client Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2025-04-12 13:04:53.178534",
+ "modified_by": "Administrator",
+ "module": "Client",
+ "name": "Client Dashboard",
+ "owner": "Administrator"
+}

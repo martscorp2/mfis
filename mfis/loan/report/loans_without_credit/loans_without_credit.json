@@ -1,0 +1,58 @@
+{
+ "add_total_row": 0,
+ "columns": [
+  {
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "label": "Loan",
+   "options": "Loan",
+   "width": 0
+  },
+  {
+   "fieldname": "last_credit_date",
+   "fieldtype": "Date",
+   "label": "Last Credit Date",
+   "width": 0
+  },
+  {
+   "fieldname": "days",
+   "fieldtype": "Int",
+   "label": "Days",
+   "width": 0
+  }
+ ],
+ "creation": "2023-09-26 07:47:35.563129",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "mandatory": 1,
+   "options": "Branch",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2023-09-26 07:47:35.563129",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Loans Without Credit",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Loan Transaction",
+ "report_name": "Loans Without Credit",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "All"
+  }
+ ]
+}

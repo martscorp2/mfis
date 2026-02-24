@@ -1,0 +1,35 @@
+{
+ "content": null,
+ "creation": "2025-09-28 13:35:57.133939",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-11-20 12:36:21.536147",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "deposit-withdraw-fla",
+ "owner": "Administrator",
+ "page_name": "deposit-withdraw-fla",
+ "roles": [
+  {
+   "role": "Supervisor"
+  },
+  {
+   "role": "Branch Supervisor"
+  },
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "General Manager"
+  },
+  {
+   "role": "Assistant Accountant"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Flagged Transactions"
+}

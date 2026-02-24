@@ -1,0 +1,196 @@
+{
+ "charts": [
+  {
+   "chart_name": "Saving Acc2",
+   "label": "Transactions"
+  }
+ ],
+ "content": "[{\"id\":\"iGLAUYSCkX\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Savings</span>\",\"col\":12}},{\"id\":\"lc5r2nq9u2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Daily Deposits\",\"col\":3}},{\"id\":\"k9OtV-W56s\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Daily Withdraws\",\"col\":3}},{\"id\":\"XHRasr0KHa\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":3}},{\"id\":\"vaIrWz8oYM\",\"type\":\"card\",\"data\":{\"card_name\":\"Transactions\",\"col\":3}},{\"id\":\"SKGIwfHcG-\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"IQ6a3Ixz1r\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Savings Account\",\"col\":4}},{\"id\":\"awlsRZQ4r9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Deactivated Accounts\",\"col\":3}},{\"id\":\"GcOoDQuptn\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Fixed Accounts\",\"col\":3}},{\"id\":\"JejY9IPUKK\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Staff Accounts\",\"col\":3}},{\"id\":\"MKaz9smxdg\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Saving Transaction\",\"col\":3}},{\"id\":\"_BejE0dgc2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Create Acc Opening Record\",\"col\":3}},{\"id\":\"wjYYOBi-Qb\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Flag Transactions Temp\",\"col\":3}},{\"id\":\"dCj4UWIkXm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Flag Deposit Records\",\"col\":3}},{\"id\":\"GSlbeC8c57\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Transactions\",\"col\":12}}]",
+ "creation": "2023-10-24 15:56:05.611959",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "change",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Savings",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Saving Products",
+   "link_count": 0,
+   "link_to": "Saving Product",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Charges",
+   "link_count": 0,
+   "link_to": "Charge",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Transactions",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Deposit",
+   "link_count": 0,
+   "link_to": "Deposit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Withdraw",
+   "link_count": 0,
+   "link_to": "Withdraw",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Apply Charge",
+   "link_count": 0,
+   "link_to": "Apply Charge",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Savings Account Transfer",
+   "link_count": 0,
+   "link_to": "Savings Account Transfer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Map Savings to Deposit",
+   "link_count": 0,
+   "link_to": "Map Savings to Deposit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-11-11 14:49:35.557061",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Savings",
+ "number_cards": [
+  {
+   "label": "Daily Withdraws",
+   "number_card_name": "Withdraws"
+  },
+  {
+   "label": "Daily Deposits",
+   "number_card_name": "Daily Deposits"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 5.0,
+ "shortcuts": [
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Create Acc Opening Record",
+   "link_to": "Create Acc Opening",
+   "stats_filter": "[[\"Create Acc Opening\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Flag Transactions Temp",
+   "link_to": "Flag Transactions Temp",
+   "stats_filter": "[[\"Flag Transactions Temp\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Fixed Accounts",
+   "link_to": "Savings Account",
+   "stats_filter": "[[\"Savings Account\",\"is_fixed\",\"=\",1,false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Saving Transaction",
+   "link_to": "Saving Transaction",
+   "stats_filter": "[[\"Saving Transaction\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Deactivated Accounts",
+   "link_to": "Savings Account",
+   "stats_filter": "[[\"Savings Account\",\"status\",\"=\",\"Inactive\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Flag Deposit Records",
+   "link_to": "Flag Deposit Records",
+   "stats_filter": "[[\"Flag Deposit Records\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Savings Account",
+   "link_to": "Savings Account",
+   "stats_filter": "[[\"Savings Account\",\"name\",\"is\",\"set\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Staff Accounts",
+   "link_to": "Savings Account",
+   "stats_filter": "[[\"Savings Account\",\"is_check\",\"=\",1,false]]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Savings"
+}

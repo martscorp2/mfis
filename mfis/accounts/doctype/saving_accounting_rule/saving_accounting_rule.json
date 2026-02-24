@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:transaction_type",
+ "creation": "2023-07-04 20:34:29.559212",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "transaction_type",
+  "column_break_0plwl",
+  "transaction_type_name",
+  "section_break_4jczh",
+  "accounts"
+ ],
+ "fields": [
+  {
+   "fieldname": "transaction_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Transaction Type",
+   "options": "Saving Transaction Type",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "accounts",
+   "fieldtype": "Table",
+   "label": "Accounts",
+   "options": "Saving Accounting Rule Account",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "transaction_type.type_name",
+   "fieldname": "transaction_type_name",
+   "fieldtype": "Data",
+   "label": "Transaction Type Name"
+  },
+  {
+   "fieldname": "column_break_0plwl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_4jczh",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-01-03 09:59:48.970662",
+ "modified_by": "Administrator",
+ "module": "Accounts",
+ "name": "Saving Accounting Rule",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,27 @@
+{
+ "content": null,
+ "creation": "2023-10-07 09:37:11.520756",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "",
+ "idx": 0,
+ "modified": "2025-03-29 14:12:04.263113",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "balance-sheet",
+ "owner": "Administrator",
+ "page_name": "balance-sheet",
+ "roles": [
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "General Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Balance sheet"
+}

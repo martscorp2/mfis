@@ -1,0 +1,599 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:GA{branch}{#####}",
+ "creation": "2024-05-20 08:58:32.511513",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "bio_section",
+  "branch",
+  "company",
+  "external_id",
+  "title",
+  "middle_name",
+  "last_name",
+  "full_name",
+  "gender",
+  "marital_status",
+  "staff_id",
+  "data_establishedincoparated",
+  "status",
+  "column_break_9",
+  "first_name",
+  "mobile",
+  "home_mobile",
+  "country",
+  "type",
+  "typeoforganization",
+  "date_of_birth",
+  "profession",
+  "registration_number",
+  "accountagent",
+  "photo",
+  "signature",
+  "signature_image",
+  "id_attachement",
+  "id_photo",
+  "active",
+  "section_break_17",
+  "identity_tab",
+  "joint_account_members",
+  "authorized_signatories_tab",
+  "authorized_signatories",
+  "section_break_hfg3h",
+  "signing_manadate",
+  "column_break_n3kcw",
+  "others",
+  "section_break_5eeog",
+  "we_intend_to_cemmence_savings_of_ugx",
+  "column_break_myptv",
+  "per_month_with_effort_from",
+  "physical_address_tab",
+  "registered_office",
+  "postal_address",
+  "postal_code",
+  "town",
+  "office_telephone",
+  "email",
+  "column_break_tro8n",
+  "contact_person_mrmrsms",
+  "mobile_number",
+  "nature_of_business_of_the_entity",
+  "purpose_of_opening_account",
+  "source_of_funds_to_account",
+  "approximate_monthly_income_ugx",
+  "any_other_complementary_source_of_funds",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "bio_section",
+   "fieldtype": "Section Break",
+   "label": "Bio Information"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "external_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "External ID"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Title",
+   "options": "Salutation"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name Of Entity",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Middle Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name"
+  },
+  {
+   "default": "Male",
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Gender",
+   "options": "\nMale\nFemale"
+  },
+  {
+   "fieldname": "marital_status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Marital Status",
+   "options": "Single\nMarried"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Status",
+   "options": "Pending\nReview\nApproved\nRejected\nWithdrawn\nDeactivated\nActivated",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "staff_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Assigned To",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Mobile",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "home_mobile",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Home Mobile"
+  },
+  {
+   "default": "Uganda",
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "profession",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Profession ",
+   "options": "Professions"
+  },
+  {
+   "default": "Group Account",
+   "fieldname": "type",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Type",
+   "options": "Client Types"
+  },
+  {
+   "fieldname": "accountagent",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Account Agent",
+   "options": "Account Agent"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Entity Logo"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "Signature"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "signature_image",
+   "fieldtype": "Image",
+   "hidden": 1,
+   "label": "Signature Image",
+   "max_height": "25px",
+   "options": "signature",
+   "print_width": "25px",
+   "width": "25px"
+  },
+  {
+   "fieldname": "id_attachement",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "ID Attachement"
+  },
+  {
+   "fieldname": "id_photo",
+   "fieldtype": "Image",
+   "hidden": 1,
+   "label": "ID Photo",
+   "options": "id_attachement"
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Active"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "identity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Group Account Members"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "joint_account_members",
+   "fieldtype": "Table",
+   "label": "Members",
+   "options": "Group Account Members",
+   "reqd": 1
+  },
+  {
+   "fieldname": "physical_address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Physical Address"
+  },
+  {
+   "fieldname": "registered_office",
+   "fieldtype": "Data",
+   "label": "Registered Office",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_address",
+   "fieldtype": "Data",
+   "label": "Postal Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal code"
+  },
+  {
+   "fieldname": "town",
+   "fieldtype": "Data",
+   "label": "Town"
+  },
+  {
+   "fieldname": "office_telephone",
+   "fieldtype": "Phone",
+   "label": "Office Telephone"
+  },
+  {
+   "fieldname": "contact_person_mrmrsms",
+   "fieldtype": "Data",
+   "label": "Contact person Mr/Mrs./Ms",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Phone",
+   "label": "Mobile Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nature_of_business_of_the_entity",
+   "fieldtype": "Data",
+   "label": "Nature Of Business of the Entity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "purpose_of_opening_account",
+   "fieldtype": "Select",
+   "label": "purpose of Opening account",
+   "options": "\nInvestment\nTransactions\nSaving and Borrowing",
+   "reqd": 1
+  },
+  {
+   "fieldname": "source_of_funds_to_account",
+   "fieldtype": "Table MultiSelect",
+   "label": "Source of funds to account",
+   "options": "Group Fund Source List",
+   "reqd": 1
+  },
+  {
+   "fieldname": "approximate_monthly_income_ugx",
+   "fieldtype": "Float",
+   "label": "Approximate Monthly Income UGX",
+   "reqd": 1
+  },
+  {
+   "fieldname": "any_other_complementary_source_of_funds",
+   "fieldtype": "Link",
+   "label": "Any other complementary source of funds ",
+   "options": "Group Fund Source List"
+  },
+  {
+   "fieldname": "column_break_tro8n",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "typeoforganization",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Type Of Organization",
+   "options": "Group Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "data_establishedincoparated",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Date Established/Incoparated",
+   "reqd": 1
+  },
+  {
+   "fieldname": "registration_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Registration Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "authorized_signatories_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorized Signatories"
+  },
+  {
+   "fieldname": "authorized_signatories",
+   "fieldtype": "Table",
+   "label": "Authorized Signatories",
+   "options": "Signatories"
+  },
+  {
+   "fieldname": "section_break_5eeog",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "we_intend_to_cemmence_savings_of_ugx",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "We intend to cemmence Savings of UGX"
+  },
+  {
+   "fieldname": "column_break_myptv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "per_month_with_effort_from",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Per Month with Effort From"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Group Account",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_hfg3h",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "signing_manadate",
+   "fieldtype": "Select",
+   "label": "Signing Manadate",
+   "options": "\nAll To Sign\nAnyone to Sign\nAny Two to Sign\nAny Three to Sign\nOthers Please Specify",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.signing_manadate == 'Others Please Specify'\r\n",
+   "fieldname": "others",
+   "fieldtype": "Data",
+   "label": "Others"
+  },
+  {
+   "fieldname": "column_break_n3kcw",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "image_field": "photo",
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Savings Account",
+   "link_fieldname": "client"
+  }
+ ],
+ "modified": "2025-03-09 11:00:02.519266",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Group Account",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Relationship Officer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Operations Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Supervisor",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Teller",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Agent",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Supervisor",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "permlevel": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "first_name",
+ "show_name_in_global_search": 1,
+ "show_preview_popup": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "first_name",
+ "track_changes": 1
+}

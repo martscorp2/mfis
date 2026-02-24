@@ -1,0 +1,151 @@
+{
+ "charts": [
+  {
+   "chart_name": "General Ledger Activitites",
+   "label": "General Ledger Activities"
+  }
+ ],
+ "content": "[{\"id\":\"3i-nWqFI0L\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Accouting</span>\",\"col\":12}},{\"id\":\"uQhhr_smk2\",\"type\":\"card\",\"data\":{\"card_name\":\"Settings\",\"col\":11}},{\"id\":\"6FcHdeWMtk\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Chart of Account\",\"col\":3}},{\"id\":\"NHxy6pFwUF\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"General Journal\",\"col\":3}},{\"id\":\"zroN_ophVy\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Pre - Trial Balance\",\"col\":3}},{\"id\":\"40HXcOS78A\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Trial Balance\",\"col\":3}},{\"id\":\"C7d6iw9dBc\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Income Statement\",\"col\":4}},{\"id\":\"C9dZfeJ-Oq\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Balance Sheet\",\"col\":4}},{\"id\":\"4w87ovaZz1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Cash Flow Statement \",\"col\":3}},{\"id\":\"Qki5UWZPQ0\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"S3ZwR9CFg9\",\"type\":\"chart\",\"data\":{\"chart_name\":\"General Ledger Activities\",\"col\":12}}]",
+ "creation": "2023-02-15 20:08:38.799384",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "money-coins-1",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Accouting",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Settings",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Open | Close Day",
+   "link_count": 0,
+   "link_to": "Accounting Period",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Open | Close Month",
+   "link_count": 0,
+   "link_to": "Fiscal Month",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Open | Close Year",
+   "link_count": 0,
+   "link_to": "Fiscal Year",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Chart Of Account",
+   "link_count": 0,
+   "link_to": "Account",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Interim Transaction Access",
+   "link_count": 0,
+   "link_to": "Interim Transaction Access",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-09-21 12:33:23.837944",
+ "modified_by": "Administrator",
+ "module": "Accounts",
+ "name": "Accouting",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Assistant Accountant"
+  },
+  {
+   "role": "General Manager"
+  }
+ ],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Pre - Trial Balance",
+   "link_to": "balance-sheet",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "General Journal",
+   "link_to": "General Ledger II",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Income Statement",
+   "link_to": "income-statement",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Cash Flow Statement ",
+   "link_to": "cash-flow-ii",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Trial Balance",
+   "link_to": "balance-sheet2",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Balance Sheet",
+   "link_to": "trial-balance",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Chart of Account",
+   "link_to": "Account",
+   "type": "DocType"
+  }
+ ],
+ "title": "Accouting"
+}

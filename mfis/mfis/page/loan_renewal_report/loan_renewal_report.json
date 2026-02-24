@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2024-06-06 10:18:19.124362",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-06-06 10:18:19.124362",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-renewal-report",
+ "owner": "Administrator",
+ "page_name": "loan-renewal-report",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Renewal Report"
+}

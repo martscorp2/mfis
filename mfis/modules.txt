@@ -1,0 +1,13 @@
+Mfis
+Setup
+Client
+Savings
+Group
+Charges
+Loan
+Messaging
+Accounts
+Banking
+Api
+Expense
+HR

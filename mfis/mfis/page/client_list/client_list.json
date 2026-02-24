@@ -1,0 +1,24 @@
+{
+ "content": null,
+ "creation": "2023-10-04 09:55:09.310536",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "",
+ "idx": 0,
+ "modified": "2023-10-04 09:55:09.310536",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "client-list",
+ "owner": "Administrator",
+ "page_name": "client-list",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "client-list"
+}

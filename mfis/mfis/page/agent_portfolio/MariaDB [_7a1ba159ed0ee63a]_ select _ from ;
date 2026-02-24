@@ -1,0 +1,391 @@
+MariaDB [_7a1ba159ed0ee63a]> select * from ;
++----------+----------------------------+----------------------------+--------->
+| name     | creation                   | modified                   | modified>
++----------+----------------------------+----------------------------+--------->
+| 03052423 | 2024-05-03 11:49:28.609276 | 2024-05-03 11:49:30.163930 | Administ>
+| 03052424 | 2024-05-03 11:51:19.242213 | 2024-05-03 11:51:20.425418 | agent1@u>
+| 03052426 | 2024-05-03 13:35:50.686328 | 2024-05-03 13:35:51.698303 | agent1@u>
+| 03052428 | 2024-05-03 13:41:36.932413 | 2024-05-03 13:41:37.547364 | agent1@u>
+| 03052430 | 2024-05-03 13:43:32.363902 | 2024-05-03 13:43:32.947735 | agent1@u>
+| 03052432 | 2024-05-03 15:50:41.405185 | 2024-05-03 15:50:41.746784 | agent1@u>
+| 03052434 | 2024-05-03 15:52:36.982722 | 2024-05-03 15:52:37.220718 | agent1@u>
+| 04052440 | 2024-05-04 22:16:39.410860 | 2024-05-04 22:16:41.580316 | agent1@u>
+| 04052442 | 2024-05-04 22:18:22.768410 | 2024-05-04 22:18:23.409939 | agent1@u>
+| 05052444 | 2024-05-05 07:24:44.919621 | 2024-05-05 07:24:45.589258 | agent1@u>
+| 05052446 | 2024-05-05 07:37:19.568099 | 2024-05-05 07:37:20.140238 | agent1@u>
+| 05052448 | 2024-05-05 07:42:04.922057 | 2024-05-05 07:42:05.683320 | agent1@u>
+| 05052450 | 2024-05-05 11:52:01.392849 | 2024-05-05 11:52:01.866659 | agent1@u>
+| 05052452 | 2024-05-05 15:00:45.226930 | 2024-05-05 15:00:45.603598 | hadde@uw>
+| 30042410 | 2024-04-30 16:30:32.122510 | 2024-04-30 16:30:32.286540 | agent1@u>
+| 3004245  | 2024-04-30 16:27:58.288420 | 2024-04-30 16:27:58.575664 | Administ>
+| 3004246  | 2024-04-30 16:29:13.292808 | 2024-04-30 16:29:13.653798 | agent1@u>
+| 3004248  | 2024-04-30 16:30:02.512675 | 2024-04-30 16:30:02.664142 | agent1@u>
++----------+----------------------------+----------------------------+--------->
+(END)...skipping...
++----------+----------------------------+----------------------------+------------------+------------------+-----------+-----+-----------+------->
+| name     | creation                   | modified                   | modified_by      | owner            | docstatus | idx | account   | client>
++----------+----------------------------+----------------------------+------------------+------------------+-----------+-----+-----------+------->
+| 03052423 | 2024-05-03 11:49:28.609276 | 2024-05-03 11:49:30.163930 | Administrator    | Administrator    |         1 |   0 | 106037102 | AZZIAD>
+| 03052424 | 2024-05-03 11:51:19.242213 | 2024-05-03 11:51:20.425418 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 106037102 | AZZIAD>
+| 03052426 | 2024-05-03 13:35:50.686328 | 2024-05-03 13:35:51.698303 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 03052428 | 2024-05-03 13:41:36.932413 | 2024-05-03 13:41:37.547364 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 03052430 | 2024-05-03 13:43:32.363902 | 2024-05-03 13:43:32.947735 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 03052432 | 2024-05-03 15:50:41.405185 | 2024-05-03 15:50:41.746784 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 03052434 | 2024-05-03 15:52:36.982722 | 2024-05-03 15:52:37.220718 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 106037102 | AZZIAD>
+| 04052440 | 2024-05-04 22:16:39.410860 | 2024-05-04 22:16:41.580316 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 04052442 | 2024-05-04 22:18:22.768410 | 2024-05-04 22:18:23.409939 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 05052444 | 2024-05-05 07:24:44.919621 | 2024-05-05 07:24:45.589258 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 05052446 | 2024-05-05 07:37:19.568099 | 2024-05-05 07:37:20.140238 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 05052448 | 2024-05-05 07:42:04.922057 | 2024-05-05 07:42:05.683320 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 05052450 | 2024-05-05 11:52:01.392849 | 2024-05-05 11:52:01.866659 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 05052452 | 2024-05-05 15:00:45.226930 | 2024-05-05 15:00:45.603598 | hadde@uwezo.com  | hadde@uwezo.com  |         1 |   0 | 102523579 | MARTIN>
+| 30042410 | 2024-04-30 16:30:32.122510 | 2024-04-30 16:30:32.286540 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 3004245  | 2024-04-30 16:27:58.288420 | 2024-04-30 16:27:58.575664 | Administrator    | Administrator    |         1 |   0 | 102523579 | MARTIN>
+| 3004246  | 2024-04-30 16:29:13.292808 | 2024-04-30 16:29:13.653798 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
+| 3004248  | 2024-04-30 16:30:02.512675 | 2024-04-30 16:30:02.664142 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN>
++----------+----------------------------+----------------------------+------------------+------------------+-----------+-----+-----------
++----------+----------------------------+----------------------------+------------------+------------------+-----------+-----+-----------+->
+| name     | creation                   | modified                   | modified_by      | owner            | docstatus | idx | account   | >
++----------+----------------------------+----------------------------+------------------+------------------+-----------+-----+-----------+->
+| 03052423 | 2024-05-03 11:49:28.609276 | 2024-05-03 11:49:30.163930 | Administrator    | Administrator    |         1 |   0 | 106037102 | >
+| 03052424 | 2024-05-03 11:51:19.242213 | 2024-05-03 11:51:20.425418 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 106037102 | >
+| 03052426 | 2024-05-03 13:35:50.686328 | 2024-05-03 13:35:51.698303 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 03052428 | 2024-05-03 13:41:36.932413 | 2024-05-03 13:41:37.547364 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 03052430 | 2024-05-03 13:43:32.363902 | 2024-05-03 13:43:32.947735 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 03052432 | 2024-05-03 15:50:41.405185 | 2024-05-03 15:50:41.746784 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 03052434 | 2024-05-03 15:52:36.982722 | 2024-05-03 15:52:37.220718 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 106037102 | >
+| 04052440 | 2024-05-04 22:16:39.410860 | 2024-05-04 22:16:41.580316 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 04052442 | 2024-05-04 22:18:22.768410 | 2024-05-04 22:18:23.409939 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 05052444 | 2024-05-05 07:24:44.919621 | 2024-05-05 07:24:45.589258 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 05052446 | 2024-05-05 07:37:19.568099 | 2024-05-05 07:37:20.140238 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 05052448 | 2024-05-05 07:42:04.922057 | 2024-05-05 07:42:05.683320 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 05052450 | 2024-05-05 11:52:01.392849 | 2024-05-05 11:52:01.866659 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 05052452 | 2024-05-05 15:00:45.226930 | 2024-05-05 15:00:45.603598 | hadde@uwezo.com  | hadde@uwezo.com  |         1 |   0 | 102523579 | >
+| 30042410 | 2024-04-30 16:30:32.122510 | 2024-04-30 16:30:32.286540 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 3004245  | 2024-04-30 16:27:58.288420 | 2024-04-30 16:27:58.575664 | Administrator    | Administrator    |         1 |   0 | 102523579 | >
+| 3004246  | 2024-04-30 16:29:13.292808 | 2024-04-30 16:29:13.653798 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
+| 3004248  | 2024-04-30 16:30:02.512675 | 2024-04-30 16:30:02.664142 | agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | >
++----------+----------------------------+----------------------------+------------------+------------------+-----------+-----+-----------
+------------------+------------------+-----------+-----+-----------+-----------------+--------------+------------------+------------------->
+ modified_by      | owner            | docstatus | idx | account   | client_name     | amended_from | transaction_type | transaction_type_n>
+------------------+------------------+-----------+-----+-----------+-----------------+--------------+------------------+------------------->
+ Administrator    | Administrator    |         1 |   0 | 106037102 | AZZIAD KICONCO  | NULL         | 4                | Apply Charge      >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 106037102 | AZZIAD KICONCO  | NULL         | 1                | Deposit           >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 106037102 | AZZIAD KICONCO  | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 1                | Deposit           >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 1                | Deposit           >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 1                | Deposit           >
+ hadde@uwezo.com  | hadde@uwezo.com  |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 5                | Withdraw          >
+ Administrator    | Administrator    |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 4                | Apply Charge      >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 1                | Deposit           >
+ agent1@uwezo.com | agent1@uwezo.com |         1 |   0 | 102523579 | MARTIN DON BANA | NULL         | 1                | Deposit           >
+------------------+------------------+-----------+-----+-----------+-----------------+--------------+------------------+----------------
+
+
+---------------+--------------+------------------+-----------------------+----------------------------+--------------------+--------+------>
+lient_name     | amended_from | transaction_type | transaction_type_name | posting_date               | company            | branch | paren>
+---------------+--------------+------------------+-----------------------+----------------------------+--------------------+--------+------>
+ZZIAD KICONCO  | NULL         | 4                | Apply Charge          | 2024-05-03 11:49:13.000000 | Uwezo Microfinance | 10     | NULL >
+ZZIAD KICONCO  | NULL         | 1                | Deposit               | 2024-05-03 11:49:52.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-03 13:29:34.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-03 13:40:10.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-03 13:43:05.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-03 18:50:05.000000 | Uwezo Microfinance | 10     | NULL >
+ZZIAD KICONCO  | NULL         | 5                | Withdraw              | 2024-05-03 15:52:15.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-04 22:14:50.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-04 22:17:08.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-05 07:18:32.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 1                | Deposit               | 2024-05-05 07:35:51.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 1                | Deposit               | 2024-05-05 07:41:54.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 1                | Deposit               | 2024-05-05 11:51:46.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-05-05 14:56:07.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 5                | Withdraw              | 2024-04-30 16:30:19.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 4                | Apply Charge          | 2024-04-30 16:27:40.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 1                | Deposit               | 2024-04-30 16:28:16.000000 | Uwezo Microfinance | 10     | NULL >
+ARTIN DON BANA | NULL         | 1                | Deposit               | 2024-04-30 16:29:43.000000 | Uwezo Microfinance | 10     | NULL >
+---------------+--------------+------------------+-----------------------+----------------------------+--------------------+--------+----
+
+---+----------------------------+--------------------+--------+--------------------+------------+-----------------+--------+-------------+->
+me | posting_date               | company            | branch | parent_transaction | to_account | charge_type     | charge | charge_name | >
+---+----------------------------+--------------------+--------+--------------------+------------+-----------------+--------+-------------+->
+   | 2024-05-03 11:49:13.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | 10     | NULL        | >
+   | 2024-05-03 11:49:52.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-03 13:29:34.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-03 13:40:10.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-03 13:43:05.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-03 18:50:05.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-03 15:52:15.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-04 22:14:50.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-04 22:17:08.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-05 07:18:32.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-05 07:35:51.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-05 07:41:54.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-05 11:51:46.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-05-05 14:56:07.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-04-30 16:30:19.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-04-30 16:27:40.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | 10     | NULL        | >
+   | 2024-04-30 16:28:16.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+   | 2024-04-30 16:29:43.000000 | Uwezo Microfinance | 10     | NULL               | NULL       | Savings Charges | NULL   | NULL        | >
+---+----------------------------+--------------------+--------+--------------------+------------+-----------------+--------+-------------
+-------------+------------+-----------------+--------+-------------+-----------------+-------------------+----------------+------------+--->
+_transaction | to_account | charge_type     | charge | charge_name | deposited_by    | is_representative | representative | reversible | re>
+-------------+------------+-----------------+--------+-------------+-----------------+-------------------+----------------+------------+--->
+             | NULL       | Savings Charges | 10     | NULL        | AZZIAD KICONCO  |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | AZZIAD KICONCO  |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | AZZIAD KICONCO  |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | 10     | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+             | NULL       | Savings Charges | NULL   | NULL        | MARTIN DON BANA |                 0 | NULL           |          1 |   >
+-------------+------------+-----------------+--------+-------------+-----------------+-------------------+----------------+------------+-
+
+---------------+-------------------+----------------+------------+----------+-------------------+-------------------+----------------+----->
+eposited_by    | is_representative | representative | reversible | reversed | amount            | credit            | reference      | rece>
+---------------+-------------------+----------------+------------+----------+-------------------+-------------------+----------------+----->
+ZZIAD KICONCO  |                 0 | NULL           |          1 |        0 |   20000.000000000 |       0.000000000 | apply-charge-6 | NULL>
+ZZIAD KICONCO  |                 0 | NULL           |          1 |        0 |  500000.000000000 |  500000.000000000 | deposit-3      | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |    5000.000000000 |       0.000000000 | withdraw-2     | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |   50000.000000000 |       0.000000000 | withdraw-3     | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |   10000.000000000 |       0.000000000 | withdraw-4     | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |    5000.000000000 |       0.000000000 | withdraw-5     | NULL>
+ZZIAD KICONCO  |                 0 | NULL           |          1 |        0 |   50000.000000000 |       0.000000000 | withdraw-6     | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |  500000.000000000 |       0.000000000 | withdraw-8     | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |  100000.000000000 |       0.000000000 | withdraw-9     | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |  250000.000000000 |       0.000000000 | withdraw-12    | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |   74000.000000000 |   74000.000000000 | deposit-4      | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 | 2500000.000000000 | 2500000.000000000 | deposit-5      | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |  240000.000000000 |  240000.000000000 | deposit-6      | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |  200500.000000000 |       0.000000000 | withdraw-13    | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |  500000.000000000 |       0.000000000 | withdraw-1     | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |   20000.000000000 |       0.000000000 | apply-charge-5 | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 |   50000.000000000 |   50000.000000000 | deposit-1      | NULL>
+ARTIN DON BANA |                 0 | NULL           |          1 |        0 | 4000000.000000000 | 4000000.000000000 | deposit-2      | NULL>
+---------------+-------------------+----------------+------------+----------+-------------------+-------------------+----------------+---
+------+-------------------+-------------------+----------------+---------+-------------+-------------+------------------------------------+>
+ersed | amount            | credit            | reference      | receipt | branch_name | fees_total  | description                        |>
+------+-------------------+-------------------+----------------+---------+-------------+-------------+------------------------------------+>
+    0 |   20000.000000000 |       0.000000000 | apply-charge-6 | NULL    | Kikuubo     | 0.000000000 | Apply charge None: 20000           |>
+    0 |  500000.000000000 |  500000.000000000 | deposit-3      | NULL    | Kikuubo     | 0.000000000 | Deposit 500000 by AZZIAD KICONCO   |>
+    0 |    5000.000000000 |       0.000000000 | withdraw-2     | NULL    | Kikuubo     | 0.000000000 | Withdraw 5000                      |>
+    0 |   50000.000000000 |       0.000000000 | withdraw-3     | NULL    | Kikuubo     | 0.000000000 | Withdraw 50000                     |>
+    0 |   10000.000000000 |       0.000000000 | withdraw-4     | NULL    | Kikuubo     | 0.000000000 | Withdraw 10000                     |>
+    0 |    5000.000000000 |       0.000000000 | withdraw-5     | NULL    | Kikuubo     | 0.000000000 | Withdraw 5000                      |>
+    0 |   50000.000000000 |       0.000000000 | withdraw-6     | NULL    | Kikuubo     | 0.000000000 | Withdraw 50000                     |>
+    0 |  500000.000000000 |       0.000000000 | withdraw-8     | NULL    | Kikuubo     | 0.000000000 | Withdraw 500000                    |>
+    0 |  100000.000000000 |       0.000000000 | withdraw-9     | NULL    | Kikuubo     | 0.000000000 | Withdraw 100000                    |>
+    0 |  250000.000000000 |       0.000000000 | withdraw-12    | NULL    | Kikuubo     | 0.000000000 | Withdraw 250000.0                  |>
+    0 |   74000.000000000 |   74000.000000000 | deposit-4      | NULL    | Kikuubo     | 0.000000000 | Deposit 74000 by MARTIN DON BANA   |>
+    0 | 2500000.000000000 | 2500000.000000000 | deposit-5      | NULL    | Kikuubo     | 0.000000000 | Deposit 2500000 by MARTIN DON BANA |>
+    0 |  240000.000000000 |  240000.000000000 | deposit-6      | NULL    | Kikuubo     | 0.000000000 | Deposit 240000 by MARTIN DON BANA  |>
+    0 |  200500.000000000 |       0.000000000 | withdraw-13    | NULL    | Kikuubo     | 0.000000000 | Withdraw 200500.0                  |>
+    0 |  500000.000000000 |       0.000000000 | withdraw-1     | NULL    | Kikuubo     | 0.000000000 | Withdraw 500000                    |>
+    0 |   20000.000000000 |       0.000000000 | apply-charge-5 | NULL    | Kikuubo     | 0.000000000 | Apply charge None: 20000           |>
+    0 |   50000.000000000 |   50000.000000000 | deposit-1      | NULL    | Kikuubo     | 0.000000000 | Deposit 50000 by MARTIN DON BANA   |>
+    0 | 4000000.000000000 | 4000000.000000000 | deposit-2      | NULL    | Kikuubo     | 0.000000000 | Deposit 4000000 by MARTIN DON BANA |>
+------+-------------------+-------------------+----------------+---------+-------------+-------------+-----------------------------------
+
+---+-------------+-------------+------------------------------------+------------------+-------------------+----------+------------------+->
+pt | branch_name | fees_total  | description                        | debit            | balance           | status   | savings_officer  | >
+---+-------------+-------------+------------------------------------+------------------+-------------------+----------+------------------+->
+   | Kikuubo     | 0.000000000 | Apply charge None: 20000           |  20000.000000000 |  -20000.000000000 | Approved | Administrator    | >
+   | Kikuubo     | 0.000000000 | Deposit 500000 by AZZIAD KICONCO   |      0.000000000 |  480000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 5000                      |   5000.000000000 | 3525000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 50000                     |  50000.000000000 | 3475000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 10000                     |  10000.000000000 | 3465000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 5000                      |   5000.000000000 | 3460000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 50000                     |  50000.000000000 |  430000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 500000                    | 500000.000000000 | 2960000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 100000                    | 100000.000000000 | 2860000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 250000.0                  | 250000.000000000 | 2610000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Deposit 74000 by MARTIN DON BANA   |      0.000000000 | 2684000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Deposit 2500000 by MARTIN DON BANA |      0.000000000 | 5184000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Deposit 240000 by MARTIN DON BANA  |      0.000000000 | 5424000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Withdraw 200500.0                  | 200500.000000000 | 5223500.000000000 | Approved | hadde@uwezo.com  | >
+   | Kikuubo     | 0.000000000 | Withdraw 500000                    | 500000.000000000 | 3530000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Apply charge None: 20000           |  20000.000000000 |  -20000.000000000 | Approved | Administrator    | >
+   | Kikuubo     | 0.000000000 | Deposit 50000 by MARTIN DON BANA   |      0.000000000 |   30000.000000000 | Approved | agent1@uwezo.com | >
+   | Kikuubo     | 0.000000000 | Deposit 4000000 by MARTIN DON BANA |      0.000000000 | 4030000.000000000 | Approved | agent1@uwezo.com | >
+---+-------------+-------------+------------------------------------+------------------+-------------------+----------+------------------
+
+-----------------+-------------------+----------+------------------+-----------+---------------+----------------+----------------+--------->
+debit            | balance           | status   | savings_officer  | is_parent | allow_charges | allow_overdraw | is_charge_paid | loan_app>
+-----------------+-------------------+----------+------------------+-----------+---------------+----------------+----------------+--------->
+ 20000.000000000 |  -20000.000000000 | Approved | Administrator    |         1 |             0 |              1 |              0 | NULL    >
+     0.000000000 |  480000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+  5000.000000000 | 3525000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+ 50000.000000000 | 3475000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+ 10000.000000000 | 3465000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+  5000.000000000 | 3460000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+ 50000.000000000 |  430000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+500000.000000000 | 2960000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+100000.000000000 | 2860000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+250000.000000000 | 2610000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+     0.000000000 | 2684000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+     0.000000000 | 5184000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+     0.000000000 | 5424000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+200500.000000000 | 5223500.000000000 | Approved | hadde@uwezo.com  |         1 |             1 |              0 |              0 | NULL    >
+500000.000000000 | 3530000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+ 20000.000000000 |  -20000.000000000 | Approved | Administrator    |         1 |             0 |              1 |              0 | NULL    >
+     0.000000000 |   30000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+     0.000000000 | 4030000.000000000 | Approved | agent1@uwezo.com |         1 |             1 |              0 |              0 | NULL    >
+-----------------+-------------------+----------+------------------+-----------+---------------+----------------+----------------+-------
+
+---------+---------------+----------------+----------------+------------------+------+-------+--------------+------------+---------+------->
+s_parent | allow_charges | allow_overdraw | is_charge_paid | loan_application | loan | email | phone_number | is_opening | deposit | withdr>
+---------+---------------+----------------+----------------+------------------+------+-------+--------------+------------+---------+------->
+       1 |             0 |              1 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | NULL  >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | 3       | NULL  >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 2     >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 3     >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 4     >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 5     >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 6     >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 8     >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 9     >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 12    >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | 4       | NULL  >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | 5       | NULL  >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | 6       | NULL  >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 13    >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | 1     >
+       1 |             0 |              1 |              0 | NULL             | NULL | NULL  | NULL         |          0 | NULL    | NULL  >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | 1       | NULL  >
+       1 |             1 |              0 |              0 | NULL             | NULL | NULL  | NULL         |          0 | 2       | NULL  >
+---------+---------------+----------------+----------------+------------------+------+-------+--------------+------------+---------+-----
+
+
+--------+------+-------+--------------+------------+---------+----------+--------------+----------+------------------+-----------------+--->
+ication | loan | email | phone_number | is_opening | deposit | withdraw | apply_charge | transfer | loan_transaction | overdraft       | ov>
+--------+------+-------+--------------+------------+---------+----------+--------------+----------+------------------+-----------------+--->
+        | NULL | NULL  | NULL         |          0 | NULL    | NULL     | 6            | NULL     | NULL             | 20000.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | 3       | NULL     | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 2        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 3        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 4        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 5        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 6        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 8        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 9        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 12       | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | 4       | NULL     | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | 5       | NULL     | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | 6       | NULL     | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 13       | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | 1        | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | NULL    | NULL     | 5            | NULL     | NULL             | 20000.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | 1       | NULL     | NULL         | NULL     | NULL             |     0.000000000 |   >
+        | NULL | NULL  | NULL         |          0 | 2       | NULL     | NULL         | NULL     | NULL             |     0.000000000 |   >
+--------+------+-------+--------------+------------+---------+----------+--------------+----------+------------------+-----------------+-
+
+
+--+--------------+----------+------------------+-----------------+---------------------+-----------------+----------------+-----------+---->
+w | apply_charge | transfer | loan_transaction | overdraft       | overdraft_recovered | is_inter_branch | account_branch | is_import | is_>
+--+--------------+----------+------------------+-----------------+---------------------+-----------------+----------------+-----------+---->
+  | 6            | NULL     | NULL             | 20000.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |     20000.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | 5            | NULL     | NULL             | 20000.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |     20000.000000000 |               0 | 10             |         0 |    >
+  | NULL         | NULL     | NULL             |     0.000000000 |         0.000000000 |               0 | 10             |         0 |    >
+--+--------------+----------+------------------+-----------------+---------------------+-----------------+----------------+-----------+--
+
+
+-----------------+-----------------+----------------+-----------+--------------+-------------+------------+-----------+---------+---------->
+rdraft_recovered | is_inter_branch | account_branch | is_import | is_cancelled | external_id | _user_tags | _comments | _assign | _liked_by>
+-----------------+-----------------+----------------+-----------+--------------+-------------+------------+-----------+---------+---------->
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+ 20000.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+ 20000.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+     0.000000000 |               0 | 10             |         0 |            0 | NULL        | NULL       | NULL      | NULL    | NULL     >
+-----------------+-----------------+----------------+-----------+--------------+-------------+------------+-----------+---------+--------
+
+---------+-------------+------------+-----------+---------+-----------+
+ancelled | external_id | _user_tags | _comments | _assign | _liked_by |
+---------+-------------+------------+-----------+---------+-----------+
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+---------+-------------+------------+-----------+---------+-----------+
+
+---------+-------------+------------+-----------+---------+-----------+
+ancelled | external_id | _user_tags | _comments | _assign | _liked_by |
+---------+-------------+------------+-----------+---------+-----------+
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+       0 | NULL        | NULL       | NULL      | NULL    | NULL      |
+---------+-------------+------------+-----------+---------+-----------+

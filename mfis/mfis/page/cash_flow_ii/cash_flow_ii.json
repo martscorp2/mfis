@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2024-09-28 09:47:49.250824",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-03-25 14:00:23.731823",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "cash-flow-ii",
+ "owner": "Administrator",
+ "page_name": "cash-flow-ii",
+ "roles": [
+  {
+   "role": "Branch Manager"
+  },
+  {
+   "role": "Assistant Accountant"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Cash flow II"
+}

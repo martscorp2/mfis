@@ -1,0 +1,22 @@
+{
+ "creation": "2025-04-05 16:04:49.165508",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "filters_json": "{\"branch\":\"10\",\"loan\":\"991003944\",\"from_date\":\"2025-01-05\",\"to_date\":\"2025-04-12\"}",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "label": "Sum of Credit",
+ "modified": "2025-04-05 16:04:49.188133",
+ "modified_by": "Administrator",
+ "module": "Client",
+ "name": "Sum of Credit",
+ "owner": "Administrator",
+ "report_field": "credit",
+ "report_function": "Sum",
+ "report_name": "Loan Statement",
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Report"
+}

@@ -1,0 +1,23 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2025-08-18 11:10:12.861400",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letter_head": "Loan Statement",
+ "modified": "2025-08-18 11:10:12.861400",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Outrep",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Loan Application Plus",
+ "report_name": "Outrep",
+ "report_type": "Script Report",
+ "roles": []
+}

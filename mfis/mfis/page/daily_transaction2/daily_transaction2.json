@@ -1,0 +1,22 @@
+{
+ "content": null,
+ "creation": "2024-11-01 10:43:54.661350",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-11-01 10:43:54.661350",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "daily-transaction2",
+ "owner": "Administrator",
+ "page_name": "daily-transaction2",
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

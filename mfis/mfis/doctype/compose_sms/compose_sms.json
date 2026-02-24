@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:C-SMS{####}",
+ "creation": "2024-06-01 12:21:26.721456",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cltypes",
+  "recipient",
+  "add_to_list",
+  "sending_to",
+  "message",
+  "send",
+  "column_break_g6ftu",
+  "sms_log"
+ ],
+ "fields": [
+  {
+   "fieldname": "cltypes",
+   "fieldtype": "Select",
+   "label": "Recipient Type",
+   "options": "Sms Group\nClient"
+  },
+  {
+   "fieldname": "add_to_list",
+   "fieldtype": "Button",
+   "label": "Add To List"
+  },
+  {
+   "fieldname": "recipient",
+   "fieldtype": "Dynamic Link",
+   "label": "Recipient",
+   "options": "cltypes"
+  },
+  {
+   "fieldname": "sending_to",
+   "fieldtype": "Data",
+   "label": "Sending To "
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Text",
+   "label": "Message"
+  },
+  {
+   "fieldname": "send",
+   "fieldtype": "Button",
+   "label": "Send"
+  },
+  {
+   "fieldname": "column_break_g6ftu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sms_log",
+   "fieldtype": "Table",
+   "label": "Sms Log",
+   "options": "Sms Log"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-06-01 12:22:25.113217",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Compose Sms",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

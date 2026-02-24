@@ -1,0 +1,202 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2023-03-04 12:10:28.097963",
+ "default_view": "List",
+ "description": "Transfer Transaction Form",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "account",
+  "account_branch",
+  "saving_product",
+  "charge_type",
+  "charge",
+  "charge_name",
+  "currency",
+  "column_break_4",
+  "amount",
+  "posting_date",
+  "branch",
+  "company",
+  "amended_from",
+  "transaction"
+ ],
+ "fields": [
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Account",
+   "options": "Savings Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "charge_type",
+   "fieldtype": "Select",
+   "label": "Charge Type",
+   "options": "Savings Charges",
+   "reqd": 1
+  },
+  {
+   "fieldname": "charge",
+   "fieldtype": "Dynamic Link",
+   "label": "Charge",
+   "options": "charge_type"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "options": "currency",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Datetime",
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Apply Charge",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Apply Charge",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.saving_product",
+   "fieldname": "saving_product",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Saving Product",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "charge.charge_name",
+   "fieldname": "charge_name",
+   "fieldtype": "Data",
+   "label": "Charge Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account.branch",
+   "fieldname": "account_branch",
+   "fieldtype": "Link",
+   "label": "Account Branch",
+   "options": "Branch"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "transaction",
+   "fieldtype": "Data",
+   "label": "Transaction",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "account_branch.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-08-18 09:57:35.390752",
+ "modified_by": "Administrator",
+ "module": "Savings",
+ "name": "Apply Charge",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Teller",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Agent",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Relationship Officer",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2023-11-18 17:50:47.449437",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-11-18 17:50:47.449437",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "client-statement2",
+ "owner": "Administrator",
+ "page_name": "client-statement2",
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Client statement"
+}

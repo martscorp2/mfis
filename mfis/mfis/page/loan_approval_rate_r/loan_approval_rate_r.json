@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2024-06-06 10:18:42.582891",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-06-06 10:18:42.582891",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-approval-rate-r",
+ "owner": "Administrator",
+ "page_name": "loan-approval-rate-r",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Approval Rate Report"
+}

@@ -1,0 +1,59 @@
+{
+ "add_total_row": 1,
+ "columns": [],
+ "creation": "2024-05-27 15:11:24.995588",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "fromm",
+   "fieldtype": "Datetime",
+   "label": "From",
+   "mandatory": 1,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "too",
+   "fieldtype": "Datetime",
+   "label": "To",
+   "mandatory": 1,
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "Employee",
+   "fieldtype": "Link",
+   "label": "Agent",
+   "mandatory": 1,
+   "options": "Employee",
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2024-05-27 15:24:12.589284",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Float Purchase Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "select * from `tabFloat Purchase` as ps where  ps.creation between %(fromm)s and %(too)s ",
+ "ref_doctype": "Float Purchase",
+ "report_name": "Float Purchase Report",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Teller"
+  },
+  {
+   "role": "Supervisor"
+  },
+  {
+   "role": "Agent"
+  }
+ ]
+}

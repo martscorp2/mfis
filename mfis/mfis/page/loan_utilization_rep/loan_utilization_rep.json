@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2024-06-06 10:20:13.835497",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-06-06 10:20:13.835497",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-utilization-rep",
+ "owner": "Administrator",
+ "page_name": "loan-utilization-rep",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Utilization Report"
+}

@@ -1,0 +1,39 @@
+{
+ "add_total_row": 1,
+ "columns": [],
+ "creation": "2023-02-28 12:29:32.533766",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "mandatory": 0,
+   "options": "Branch",
+   "wildcard_filter": 0
+  },
+  {
+   "fieldname": "vouncher_no",
+   "fieldtype": "Data",
+   "label": "Voucher",
+   "mandatory": 0,
+   "wildcard_filter": 0
+  }
+ ],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2023-07-22 16:32:53.122856",
+ "modified_by": "Administrator",
+ "module": "Accounts",
+ "name": "Trial Balance Simple",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "select fiscal_year as \"Fiscal Year:Data:80\",\n\tbranch as \"Branch:Data:220\",\n\tposting_date as \"Posting Date:Date:100\",\n\taccount as \"Account:Data:380\",\n\tsum(debit) as \"Debit:Currency:140\",\n\tsum(credit) as \"Credit:Currency:140\"\nfrom `tabGL Entry`\ngroup by fiscal_year, branch, posting_date, account\norder by fiscal_year, branch, posting_date, account",
+ "ref_doctype": "GL Entry",
+ "report_name": "Trial Balance Simple",
+ "report_type": "Query Report",
+ "roles": []
+}

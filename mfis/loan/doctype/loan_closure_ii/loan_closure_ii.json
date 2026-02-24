@@ -1,0 +1,277 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:LN-WI-{loan}-{#####}",
+ "creation": "2024-06-28 13:33:30.372104",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "loan",
+  "branch",
+  "amount",
+  "principle_outstanding",
+  "principle_written_off",
+  "pro",
+  "column_break_2",
+  "days_in_arrears",
+  "interests",
+  "interest_outstanding",
+  "interest_waived",
+  "interest_written_off",
+  "interest_in_arrears",
+  "interest_in_arreas",
+  "column_break_ewvw",
+  "penalties",
+  "penalties_paid",
+  "penalties_waived",
+  "penalties_not_yet_paid",
+  "created_on",
+  "cash_collateral",
+  "minimum_balance",
+  "savings_balance",
+  "paid_amount",
+  "section_break_5",
+  "notes",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "loan",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Loan",
+   "options": "Loan Application Plus",
+   "reqd": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "default": "0",
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Pricinple Issued",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "default": "0",
+   "fieldname": "interests",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Interest Expected",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "default": "0",
+   "fieldname": "penalties",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Penalties Expected",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "days_in_arrears",
+   "fieldtype": "Data",
+   "label": "Loan Term",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "created_on",
+   "fieldtype": "Date",
+   "label": "Date",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "principle_outstanding",
+   "fieldtype": "Float",
+   "label": "Principle Paid",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_outstanding",
+   "fieldtype": "Float",
+   "label": "Interest paid",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "paid_amount",
+   "fieldtype": "Float",
+   "label": "Amount Required To close",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "cash_collateral",
+   "fieldtype": "Float",
+   "label": "Cash Collateral",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Loan Closure II",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ewvw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_in_arreas",
+   "fieldtype": "Float",
+   "label": "Interest Due",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "pro",
+   "fieldtype": "Float",
+   "label": "Principle Outstanding",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_waived",
+   "fieldtype": "Float",
+   "label": "Interest Waived",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "principle_written_off",
+   "fieldtype": "Float",
+   "label": "Principle Written Off",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "penalties_waived",
+   "fieldtype": "Float",
+   "label": "Penalties Waived",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_written_off",
+   "fieldtype": "Float",
+   "label": "Interest Written Off",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "savings_balance",
+   "fieldtype": "Float",
+   "label": "Balance on Savings Account",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "minimum_balance",
+   "fieldtype": "Float",
+   "label": "Minimum Balance",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "interest_in_arrears",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Interest In Arrears",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "penalties_paid",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Penalties Paid",
+   "read_only": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "default": "0",
+   "fieldname": "penalties_not_yet_paid",
+   "fieldtype": "Float",
+   "label": "Penalties Not paid"
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-01 20:36:37.686242",
+ "modified_by": "Administrator",
+ "module": "Loan",
+ "name": "Loan Closure II",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

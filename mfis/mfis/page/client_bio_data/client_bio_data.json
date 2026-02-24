@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:43:21.791007",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:43:21.791007",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "client-bio-data",
+ "owner": "Administrator",
+ "page_name": "client-bio-data",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Client bio data"
+}

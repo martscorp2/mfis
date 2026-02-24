@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:48:27.335828",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:48:27.335828",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "teller-account-statu",
+ "owner": "Administrator",
+ "page_name": "teller-account-statu",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Teller account Status"
+}

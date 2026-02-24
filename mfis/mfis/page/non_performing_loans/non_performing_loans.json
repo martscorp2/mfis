@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2024-06-06 10:16:53.701791",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2024-06-06 10:16:53.701791",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "non-performing-loans",
+ "owner": "Administrator",
+ "page_name": "non-performing-loans",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Non-Performing Loans (NPL) Report"
+}

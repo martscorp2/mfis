@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-09-15 11:00:59.073493",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-09-15 11:00:59.073493",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "loan-portfolio-new",
+ "owner": "Administrator",
+ "page_name": "loan-portfolio-new",
+ "roles": [
+  {
+   "role": "Credit Manager"
+  },
+  {
+   "role": "Credit Officer"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Loan Portfolio New"
+}

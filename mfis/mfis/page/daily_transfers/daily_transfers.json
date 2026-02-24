@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2023-11-09 13:58:28.903967",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-11-09 13:58:28.903967",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "daily-transfers",
+ "owner": "Administrator",
+ "page_name": "daily-transfers",
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Daily Transfers"
+}

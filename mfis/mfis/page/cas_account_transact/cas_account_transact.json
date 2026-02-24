@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:18:00.227646",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:18:00.227646",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "cas-account-transact",
+ "owner": "Administrator",
+ "page_name": "cas-account-transact",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Cas Account Transaction"
+}

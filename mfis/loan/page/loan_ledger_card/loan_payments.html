@@ -1,0 +1,18 @@
+<div class="row">
+    <div class="col-md-6">
+        {% if principal_paid %}
+        <p> <strong>{%=__("Principle Paid: ") %}</strong> {{ principal_paid }}</p>
+        {% endif %}
+        {% if interest_paid %}
+        <p> <strong>{%=__("Interest Paid: ") %}</strong> {{ interest_paid }}</p>
+        {% endif %}
+    </div>
+    <div class="col-md-6">
+        {%  if principal_outstanding %}
+        <p> <strong>{%=__("Principle Bal: ") %}</strong> {{ principal_outstanding }}</p>
+        {% endif %}
+        {% if interest_outstanding %}
+        <p> <strong>{%=__("Cheagable Interest Bal: ") %}</strong> {{ interest_outstanding }}</p>
+        {% endif %}
+    </div>
+</div>

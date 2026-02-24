@@ -1,0 +1,340 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2025-09-21 14:08:22.202981",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "api__provider_settings_tab",
+  "sms_api_provider",
+  "api_url__endpoint",
+  "api_key__token",
+  "column_break_e0dxj",
+  "sender_id__from",
+  "email_provider",
+  "push_notification_provider",
+  "global_notification_rules_tab",
+  "default_message_priority",
+  "enable_birthday_notifications",
+  "enable_grace_period_reminders",
+  "enable_loan_arrears_notifications",
+  "delivery_settings_tab",
+  "from_time",
+  "stop_time",
+  "default_queue_enabled",
+  "default_send_delay_seconds",
+  "retry_on_failure",
+  "column_break_9wfdb",
+  "max_retry_attempts",
+  "retry_interval_minutes",
+  "concurrent_sends_limit",
+  "logging_and_tracking_tab",
+  "enable_message_logs",
+  "log_retention_period_days",
+  "column_break_rfhjt",
+  "enable_delivery_status_tracking",
+  "default_log_level",
+  "archiving__cleanup_tab",
+  "auto_archive_messages",
+  "archive_frequency",
+  "column_break_kal4k",
+  "archive_location__table",
+  "delete_old_messages",
+  "fallback__error_handling_tab",
+  "fallback_api_provider",
+  "notify_admin_on_failure",
+  "admin_email__phone",
+  "system_behavior_tab",
+  "queue_interval__cron",
+  "max_messages_per_batch",
+  "enable_multi_language_support",
+  "default_language",
+  "miscellaneous_tab",
+  "allow_manual_override",
+  "enable_test_mode",
+  "default_message_template_variables"
+ ],
+ "fields": [
+  {
+   "fieldname": "api__provider_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "API / Provider Settings"
+  },
+  {
+   "fieldname": "delivery_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Delivery Settings"
+  },
+  {
+   "fieldname": "logging_and_tracking_tab",
+   "fieldtype": "Tab Break",
+   "label": " Logging and Tracking"
+  },
+  {
+   "fieldname": "archiving__cleanup_tab",
+   "fieldtype": "Tab Break",
+   "label": "Archiving / Cleanup"
+  },
+  {
+   "fieldname": "global_notification_rules_tab",
+   "fieldtype": "Tab Break",
+   "label": "Global Notification Rules"
+  },
+  {
+   "fieldname": "fallback__error_handling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Fallback / Error Handling"
+  },
+  {
+   "fieldname": "system_behavior_tab",
+   "fieldtype": "Tab Break",
+   "label": "System Behavior"
+  },
+  {
+   "fieldname": "miscellaneous_tab",
+   "fieldtype": "Tab Break",
+   "label": "Miscellaneous"
+  },
+  {
+   "fieldname": "sms_api_provider",
+   "fieldtype": "Data",
+   "label": "SMS API Provider"
+  },
+  {
+   "fieldname": "api_url__endpoint",
+   "fieldtype": "Data",
+   "label": "API URL / Endpoint"
+  },
+  {
+   "fieldname": "api_key__token",
+   "fieldtype": "Data",
+   "label": "API Key / Token"
+  },
+  {
+   "fieldname": "sender_id__from",
+   "fieldtype": "Data",
+   "label": "Sender ID / From"
+  },
+  {
+   "fieldname": "email_provider",
+   "fieldtype": "Data",
+   "label": "Email Provider"
+  },
+  {
+   "fieldname": "push_notification_provider",
+   "fieldtype": "Data",
+   "label": "Push Notification Provider"
+  },
+  {
+   "fieldname": "column_break_e0dxj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "default_queue_enabled",
+   "fieldtype": "Check",
+   "label": "Default Queue Enabled"
+  },
+  {
+   "default": "1",
+   "fieldname": "default_send_delay_seconds",
+   "fieldtype": "Float",
+   "label": "Default Send Delay (seconds)"
+  },
+  {
+   "default": "0",
+   "fieldname": "retry_on_failure",
+   "fieldtype": "Check",
+   "label": "Retry on Failure"
+  },
+  {
+   "fieldname": "max_retry_attempts",
+   "fieldtype": "Float",
+   "label": "Max Retry Attempts"
+  },
+  {
+   "fieldname": "retry_interval_minutes",
+   "fieldtype": "Float",
+   "label": "Retry Interval (minutes)"
+  },
+  {
+   "fieldname": "concurrent_sends_limit",
+   "fieldtype": "Data",
+   "label": "Concurrent Sends Limit"
+  },
+  {
+   "fieldname": "column_break_9wfdb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_message_logs",
+   "fieldtype": "Check",
+   "label": "Enable Message Logs"
+  },
+  {
+   "fieldname": "log_retention_period_days",
+   "fieldtype": "Float",
+   "label": "Log Retention Period (Days)"
+  },
+  {
+   "fieldname": "column_break_rfhjt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_delivery_status_tracking",
+   "fieldtype": "Check",
+   "label": "Enable Delivery Status Tracking"
+  },
+  {
+   "fieldname": "default_log_level",
+   "fieldtype": "Select",
+   "label": "Default Log Level",
+   "options": "Error\nInfo\nDebug"
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_archive_messages",
+   "fieldtype": "Check",
+   "label": "Auto Archive Messages"
+  },
+  {
+   "fieldname": "archive_frequency",
+   "fieldtype": "Select",
+   "label": "Archive Frequency",
+   "options": "Daily\nWeekly\nMonthly"
+  },
+  {
+   "fieldname": "column_break_kal4k",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "archive_location__table",
+   "fieldtype": "Data",
+   "label": "Archive Location / Table"
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_old_messages",
+   "fieldtype": "Check",
+   "label": "Delete Old Messages "
+  },
+  {
+   "default": "0",
+   "fieldname": "default_message_priority",
+   "fieldtype": "Check",
+   "label": "Default Message Priority"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_birthday_notifications",
+   "fieldtype": "Check",
+   "label": "Enable Birthday Notifications"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_grace_period_reminders",
+   "fieldtype": "Check",
+   "label": "Enable Grace Period Reminders"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_loan_arrears_notifications",
+   "fieldtype": "Check",
+   "label": "Enable Loan Arrears Notifications"
+  },
+  {
+   "fieldname": "fallback_api_provider",
+   "fieldtype": "Select",
+   "label": "Fallback API Provider"
+  },
+  {
+   "default": "0",
+   "fieldname": "notify_admin_on_failure",
+   "fieldtype": "Check",
+   "label": "Notify Admin on Failure"
+  },
+  {
+   "fieldname": "admin_email__phone",
+   "fieldtype": "Data",
+   "label": "Admin Email / Phone"
+  },
+  {
+   "fieldname": "queue_interval__cron",
+   "fieldtype": "Float",
+   "label": "Queue Interval / Cron"
+  },
+  {
+   "fieldname": "max_messages_per_batch",
+   "fieldtype": "Float",
+   "label": "Max Messages Per Batch"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_multi_language_support",
+   "fieldtype": "Check",
+   "label": "Enable Multi Language Support"
+  },
+  {
+   "fieldname": "default_language",
+   "fieldtype": "Select",
+   "label": "Default Language",
+   "options": "English"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_manual_override",
+   "fieldtype": "Check",
+   "label": "Allow Manual Override"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_test_mode",
+   "fieldtype": "Check",
+   "label": "Enable Test Mode"
+  },
+  {
+   "fieldname": "default_message_template_variables",
+   "fieldtype": "Small Text",
+   "label": "Default Message Template Variables"
+  },
+  {
+   "fieldname": "from_time",
+   "fieldtype": "Time",
+   "label": "Start Time "
+  },
+  {
+   "fieldname": "stop_time",
+   "fieldtype": "Time",
+   "label": "Stop Time "
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-01-13 11:37:21.149432",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Message Archive Settings",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

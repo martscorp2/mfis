@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2023-11-18 07:56:25.514433",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-11-18 07:56:25.514433",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "cash-book",
+ "owner": "Administrator",
+ "page_name": "cash-book",
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Cash Book"
+}

@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2023-10-02 15:07:18.279713",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-02 15:07:18.279713",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "test",
+ "owner": "Administrator",
+ "page_name": "test",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Desk User"
+  },
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "ghfghfgh"
+}

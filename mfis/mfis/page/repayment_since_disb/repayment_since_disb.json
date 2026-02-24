@@ -1,0 +1,19 @@
+{
+ "content": null,
+ "creation": "2023-10-07 10:20:40.643982",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-10-07 10:20:40.643982",
+ "modified_by": "Administrator",
+ "module": "My Custom App",
+ "name": "repayment-since-disb",
+ "owner": "Administrator",
+ "page_name": "repayment-since-disb",
+ "roles": [],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Repayment Since Disbursment"
+}

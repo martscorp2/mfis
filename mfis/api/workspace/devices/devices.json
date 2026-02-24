@@ -1,0 +1,42 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"p6U2itl5OQ\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Devices</span>\",\"col\":12}},{\"id\":\"5YSrLfoquj\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Devices\",\"col\":3}},{\"id\":\"R7X4CFXkwP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Add Device\",\"col\":3}}]",
+ "creation": "2023-05-19 11:25:20.604612",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Devices",
+ "links": [],
+ "modified": "2025-09-21 12:33:24.411582",
+ "modified_by": "Administrator",
+ "module": "Api",
+ "name": "Devices",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 13.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Devices",
+   "link_to": "Device",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Add Device",
+   "link_to": "Device",
+   "type": "DocType"
+  }
+ ],
+ "title": "Devices"
+}

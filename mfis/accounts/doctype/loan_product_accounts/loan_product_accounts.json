@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2023-02-22 19:52:28.312420",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "branch",
+  "loan_account",
+  "principal_outstanding",
+  "income_from_interest",
+  "interest_outstanding",
+  "interest_receivable",
+  "income_from_fees",
+  "fees_outstanding",
+  "losses_written_off",
+  "column_break_t9wiz",
+  "suspended_income",
+  "income_from_penalties",
+  "penalties_outstanding",
+  "income_from_recovery",
+  "interest_written_off",
+  "active"
+ ],
+ "fields": [
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "suspended_income",
+   "fieldtype": "Link",
+   "label": "Suspended Income",
+   "options": "Account"
+  },
+  {
+   "fieldname": "income_from_interest",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Income from Interest",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "income_from_penalties",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Income from penalties",
+   "options": "Account"
+  },
+  {
+   "fieldname": "income_from_fees",
+   "fieldtype": "Link",
+   "label": "Income from fees",
+   "options": "Account"
+  },
+  {
+   "fieldname": "income_from_recovery",
+   "fieldtype": "Link",
+   "label": "Income from recovery",
+   "options": "Account"
+  },
+  {
+   "fieldname": "losses_written_off",
+   "fieldtype": "Link",
+   "label": "Losses Written Off",
+   "options": "Account"
+  },
+  {
+   "fieldname": "interest_written_off",
+   "fieldtype": "Link",
+   "label": "Interest Written Off",
+   "options": "Account"
+  },
+  {
+   "default": "1",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "principal_outstanding",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Principal Outstanding",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fees_outstanding",
+   "fieldtype": "Link",
+   "label": "Fees Outstanding",
+   "options": "Account"
+  },
+  {
+   "fieldname": "penalties_outstanding",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Penalties Outstanding",
+   "options": "Account"
+  },
+  {
+   "fieldname": "interest_outstanding",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Interest Outstanding",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_t9wiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "loan_account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Loan Account",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "interest_receivable",
+   "fieldtype": "Link",
+   "label": "Interest Receivable",
+   "options": "Account"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-03-04 12:39:58.318865",
+ "modified_by": "Administrator",
+ "module": "Accounts",
+ "name": "Loan Product Accounts",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

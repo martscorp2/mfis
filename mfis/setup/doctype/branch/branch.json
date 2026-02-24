@@ -1,0 +1,274 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:branch_code",
+ "creation": "2022-11-08 17:36:19.644831",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "details_section",
+  "company",
+  "branch_name",
+  "open_date",
+  "default_currency",
+  "country",
+  "branch_code",
+  "existing_company",
+  "cost_center",
+  "default_cash_account",
+  "default_opening_balances",
+  "create_accounts",
+  "column_break_2",
+  "parent_branch",
+  "abbr",
+  "notes",
+  "active",
+  "lft",
+  "rgt",
+  "is_group",
+  "old_parent",
+  "expense_account",
+  "default_bank_account",
+  "system_vault",
+  "loan_fund_account",
+  "sharedcapital",
+  "provision_for_bad_loans",
+  "salary_payable",
+  "salary_accounts",
+  "salary_expenses"
+ ],
+ "fields": [
+  {
+   "fieldname": "branch_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "options": "Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "branch_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Branch Code",
+   "options": "Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "open_date",
+   "fieldtype": "Date",
+   "label": "Open Date "
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "fieldname": "abbr",
+   "fieldtype": "Data",
+   "label": "Abbreviation"
+  },
+  {
+   "fieldname": "lft",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Left",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rgt",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Right",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "old_parent",
+   "fieldtype": "Link",
+   "label": "Old Parent",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "parent_branch",
+   "fieldtype": "Link",
+   "label": "Parent Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "depends_on": "eval:doc.create_chart_of_accounts_based_on===\"Existing Company\"",
+   "fieldname": "existing_company",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Existing Branch",
+   "no_copy": 1,
+   "options": "Branch"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_cash_account",
+   "fieldtype": "Link",
+   "label": "Default Cash Account",
+   "options": "Account"
+  },
+  {
+   "default": "0",
+   "fieldname": "create_accounts",
+   "fieldtype": "Check",
+   "label": "Create Accounts"
+  },
+  {
+   "fieldname": "default_opening_balances",
+   "fieldtype": "Link",
+   "label": "Default Opening Balances",
+   "options": "Account"
+  },
+  {
+   "fieldname": "expense_account",
+   "fieldtype": "Link",
+   "label": "Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_bank_account",
+   "fieldtype": "Link",
+   "label": "Default Bank Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "system_vault",
+   "fieldtype": "Link",
+   "label": "System Vault Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "loan_fund_account",
+   "fieldtype": "Link",
+   "label": "Loan Fund Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "sharedcapital",
+   "fieldtype": "Link",
+   "label": "Share Capital",
+   "options": "Account"
+  },
+  {
+   "fieldname": "provision_for_bad_loans",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Provision for Bad Loans",
+   "options": "Account"
+  },
+  {
+   "fieldname": "salary_payable",
+   "fieldtype": "Link",
+   "label": "Salary Payable",
+   "options": "Account"
+  },
+  {
+   "fieldname": "salary_accounts",
+   "fieldtype": "Link",
+   "label": "Salary Accounts",
+   "options": "Account"
+  },
+  {
+   "fieldname": "salary_expenses",
+   "fieldtype": "Link",
+   "label": "Salary Expenses",
+   "options": "Account"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_tree": 1,
+ "links": [],
+ "modified": "2025-09-20 10:49:45.207503",
+ "modified_by": "Administrator",
+ "module": "Setup",
+ "name": "Branch",
+ "naming_rule": "By fieldname",
+ "nsm_parent_field": "parent_branch",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "search_fields": "branch_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "branch_name"
+}

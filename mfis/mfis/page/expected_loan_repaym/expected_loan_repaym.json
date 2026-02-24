@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2023-11-09 14:00:12.685461",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2023-11-09 14:00:12.685461",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "expected-loan-repaym",
+ "owner": "Administrator",
+ "page_name": "expected-loan-repaym",
+ "roles": [
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Expected Loan Repayment"
+}

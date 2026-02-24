@@ -1,0 +1,242 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{#######}",
+ "creation": "2024-09-14 16:05:00.427141",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "branch",
+  "section_break_tbc2n",
+  "employee_name",
+  "approval_status",
+  "column_break_xu87k",
+  "payment_mode",
+  "cost_center",
+  "posting_date",
+  "expense_approver_name",
+  "is_paid",
+  "payment_account",
+  "expense_details",
+  "expenses",
+  "totals",
+  "grand_total",
+  "get_total",
+  "amount_in_words",
+  "section_break_r370t",
+  "payment_analysis_dimension",
+  "others_tab",
+  "status",
+  "company",
+  "flagged",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_tbc2n",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "from_employee.full_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Payee Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "approval_status",
+   "fieldtype": "Data",
+   "label": "Contact",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_xu87k",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Data",
+   "label": "Voucher No",
+   "mandatory_depends_on": "eval:doc.is_paid == 1",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "branch.cost_center",
+   "fetch_if_empty": 1,
+   "fieldname": "cost_center",
+   "fieldtype": "Data",
+   "label": "Voucher Type",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "expense_approver.full_name",
+   "fieldname": "expense_approver_name",
+   "fieldtype": "Column Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "is_paid",
+   "fieldtype": "Select",
+   "label": "Mode of Payment",
+   "options": "\nCash\nBank",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "payment_mode.chart_of_account",
+   "fieldname": "payment_account",
+   "fieldtype": "Data",
+   "label": "Cheque No.",
+   "reqd": 1
+  },
+  {
+   "fieldname": "expense_details",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "expenses",
+   "fieldtype": "Table",
+   "in_standard_filter": 1,
+   "label": "Expenses",
+   "options": "Expense Detail",
+   "reqd": 1
+  },
+  {
+   "fieldname": "totals",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "grand_total",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Grand Total",
+   "reqd": 1
+  },
+  {
+   "fieldname": "get_total",
+   "fieldtype": "Button",
+   "in_preview": 1,
+   "label": "Get Total"
+  },
+  {
+   "fieldname": "amount_in_words",
+   "fieldtype": "Data",
+   "label": "Amount In Words ",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_r370t",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "payment_analysis_dimension",
+   "fieldtype": "Table",
+   "label": "Payment Analysis Dimension",
+   "options": "Payment Analysis Dimension"
+  },
+  {
+   "fieldname": "others_tab",
+   "fieldtype": "Tab Break",
+   "label": "Others"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nSubmitted"
+  },
+  {
+   "default": "UWEZO FINANCIAL SERVICES LTD",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "flagged",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Flagged"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Cash Receipt",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-04-14 10:47:35.869794",
+ "modified_by": "Administrator",
+ "module": "Expense",
+ "name": "Cash Receipt",
+ "name_case": "Title Case",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Branch Manager",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "show_preview_popup": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

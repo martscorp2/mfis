@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2024-07-16 22:34:03.452207",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "min",
+  "max",
+  "securitydeposit",
+  "checkd"
+ ],
+ "fields": [
+  {
+   "fieldname": "max",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Max",
+   "reqd": 1
+  },
+  {
+   "fieldname": "min",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Min",
+   "reqd": 1
+  },
+  {
+   "fieldname": "securitydeposit",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Loan Amount"
+  },
+  {
+   "default": "0",
+   "fieldname": "checkd",
+   "fieldtype": "Check",
+   "label": "Org Amount"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-03-25 21:33:58.638395",
+ "modified_by": "Administrator",
+ "module": "Mfis",
+ "name": "Security_deposit",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
